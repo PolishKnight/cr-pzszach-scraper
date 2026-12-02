@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-01T18:27:38.623Z",
+  "createdAt": "2026-12-02T23:42:16.029Z",
   "totalRecords": 10,
   "data": [
     {
@@ -7,7 +7,7 @@
       "id_pzszach": "3187",
       "nazwisko_imie": "DUDA Jan-Krzysztof",
       "tytul_kategoria": "GM",
-      "rank_fide": "2741",
+      "rank_fide": "2740",
       "klub": "MKS MOS Wieliczka",
       "wojewodztwo_zwiazek": "MP"
     },
@@ -16,7 +16,7 @@
       "id_pzszach": "4888",
       "nazwisko_imie": "WOJTASZEK Radosław",
       "tytul_kategoria": "GM",
-      "rank_fide": "2654",
+      "rank_fide": "2655",
       "klub": "KS GWIAZDA Bydgoszcz",
       "wojewodztwo_zwiazek": "KP"
     },
@@ -25,14 +25,14 @@
       "id_pzszach": "5950",
       "nazwisko_imie": "NAVARA David",
       "tytul_kategoria": "GM",
-      "rank_fide": "2619",
+      "rank_fide": "2611",
       "klub": "KSz HETMAN Katowice",
       "wojewodztwo_zwiazek": "SL"
     },
     {
       "id": "4",
-      "id_pzszach": "29659",
-      "nazwisko_imie": "GUMULARZ Szymon",
+      "id_pzszach": "61585",
+      "nazwisko_imie": "MALEK Jan",
       "tytul_kategoria": "GM",
       "rank_fide": "2608",
       "klub": "KSz Polonia Wrocław",
@@ -40,30 +40,30 @@
     },
     {
       "id": "5",
-      "id_pzszach": "61585",
-      "nazwisko_imie": "MALEK Jan",
+      "id_pzszach": "29659",
+      "nazwisko_imie": "GUMULARZ Szymon",
       "tytul_kategoria": "GM",
-      "rank_fide": "2598",
+      "rank_fide": "2607",
       "klub": "KSz Polonia Wrocław",
       "wojewodztwo_zwiazek": "DS"
     },
     {
       "id": "6",
-      "id_pzszach": "21423",
-      "nazwisko_imie": "FEDORCHUK Sergey A",
-      "tytul_kategoria": "GM",
-      "rank_fide": "2585",
-      "klub": "MCKiS Jaworzno",
-      "wojewodztwo_zwiazek": "SL"
-    },
-    {
-      "id": "7",
       "id_pzszach": "6123",
       "nazwisko_imie": "ŚWIERCZ Dariusz",
       "tytul_kategoria": "GM",
       "rank_fide": "2579",
       "klub": "KSz Polonia Wrocław",
       "wojewodztwo_zwiazek": "DS"
+    },
+    {
+      "id": "7",
+      "id_pzszach": "27071",
+      "nazwisko_imie": "TECLAF Paweł",
+      "tytul_kategoria": "GM",
+      "rank_fide": "2579",
+      "klub": "KKS ORMUZD Kartuzy",
+      "wojewodztwo_zwiazek": "PO"
     },
     {
       "id": "8",
@@ -76,21 +76,21 @@
     },
     {
       "id": "9",
-      "id_pzszach": "27071",
-      "nazwisko_imie": "TECLAF Paweł",
-      "tytul_kategoria": "GM",
-      "rank_fide": "2571",
-      "klub": "KKS ORMUZD Kartuzy",
-      "wojewodztwo_zwiazek": "PO"
-    },
-    {
-      "id": "10",
       "id_pzszach": "2844",
       "nazwisko_imie": "MITOŃ Kamil",
       "tytul_kategoria": "GM",
       "rank_fide": "2568",
       "klub": "KSz HETMAN Katowice",
       "wojewodztwo_zwiazek": "SL"
+    },
+    {
+      "id": "10",
+      "id_pzszach": "59619",
+      "nazwisko_imie": "OLEKSIENKO Mikhailo",
+      "tytul_kategoria": "",
+      "rank_fide": "2558",
+      "klub": "",
+      "wojewodztwo_zwiazek": "PK"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-11-30T10:56:21.453Z",
+  "createdAt": "2026-12-02T23:43:14.684Z",
   "totalRecords": 10,
   "data": [
     {
@@ -40,15 +40,6 @@
     },
     {
       "id": "5",
-      "id_pzszach": "17650",
-      "nazwisko_imie": "ANTOLAK Julia",
-      "tytul_kategoria": "WGM",
-      "rank_fide": "2292",
-      "klub": "GKSz SOLNY Grzybowo",
-      "wojewodztwo_zwiazek": "ZP"
-    },
-    {
-      "id": "6",
       "id_pzszach": "7480",
       "nazwisko_imie": "KULA Robert",
       "tytul_kategoria": "FM",
@@ -57,12 +48,21 @@
       "wojewodztwo_zwiazek": "ZP"
     },
     {
-      "id": "7",
+      "id": "6",
       "id_pzszach": "7427",
       "nazwisko_imie": "CHOCHULSKI Artur",
       "tytul_kategoria": "K",
       "rank_fide": "2280",
       "klub": "",
+      "wojewodztwo_zwiazek": "ZP"
+    },
+    {
+      "id": "7",
+      "id_pzszach": "17650",
+      "nazwisko_imie": "ANTOLAK Julia",
+      "tytul_kategoria": "WGM",
+      "rank_fide": "2268",
+      "klub": "GKSz SOLNY Grzybowo",
       "wojewodztwo_zwiazek": "ZP"
     },
     {
