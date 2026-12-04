@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-01T18:27:51.453Z",
+  "createdAt": "2026-12-04T02:46:15.488Z",
   "totalRecords": 381,
   "data": [
     {
@@ -3262,6 +3262,15 @@
     },
     {
       "id": "363",
+      "id_pzszach": "116955",
+      "nazwisko_imie": "CIEŚLIK Kacper",
+      "klasa_sedziowska": "III",
+      "licencja_sedziowska": "01300162",
+      "data_oplaty_licencji": "2026-01-10",
+      "wojewodztwo_zwiazek": "DS"
+    },
+    {
+      "id": "364",
       "id_pzszach": "119168",
       "nazwisko_imie": "LESZKOWICZ Jan",
       "klasa_sedziowska": "III",
@@ -3270,7 +3279,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "364",
+      "id": "365",
       "id_pzszach": "69151",
       "nazwisko_imie": "CZECZENKO Tymoteusz",
       "klasa_sedziowska": "MłODZIEŻOW",
@@ -3279,7 +3288,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "365",
+      "id": "366",
       "id_pzszach": "89273",
       "nazwisko_imie": "MATYKA Karol",
       "klasa_sedziowska": "MłODZIEŻOW",
@@ -3288,20 +3297,11 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "366",
+      "id": "367",
       "id_pzszach": "115971",
       "nazwisko_imie": "WOŹNIAK Bartosz",
       "klasa_sedziowska": "MłODZIEŻOW",
       "licencja_sedziowska": "",
-      "data_oplaty_licencji": "",
-      "wojewodztwo_zwiazek": "DS"
-    },
-    {
-      "id": "367",
-      "id_pzszach": "116955",
-      "nazwisko_imie": "CIEŚLIK Kacper",
-      "klasa_sedziowska": "MłODZIEŻOW",
-      "licencja_sedziowska": "01300162",
       "data_oplaty_licencji": "",
       "wojewodztwo_zwiazek": "DS"
     },

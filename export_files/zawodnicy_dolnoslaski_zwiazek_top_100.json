@@ -1,11 +1,11 @@
 {
-  "createdAt": "2026-12-01T18:27:48.214Z",
+  "createdAt": "2026-12-04T02:46:12.198Z",
   "totalRecords": 100,
   "data": [
     {
       "id": "1",
-      "id_pzszach": "29659",
-      "nazwisko_imie": "GUMULARZ Szymon",
+      "id_pzszach": "61585",
+      "nazwisko_imie": "MALEK Jan",
       "tytul_kategoria": "GM",
       "rank_fide": "2608",
       "klub": "KSz Polonia Wrocław",
@@ -13,10 +13,10 @@
     },
     {
       "id": "2",
-      "id_pzszach": "61585",
-      "nazwisko_imie": "MALEK Jan",
+      "id_pzszach": "29659",
+      "nazwisko_imie": "GUMULARZ Szymon",
       "tytul_kategoria": "GM",
-      "rank_fide": "2598",
+      "rank_fide": "2607",
       "klub": "KSz Polonia Wrocław",
       "wojewodztwo_zwiazek": "DS"
     },
@@ -49,6 +49,15 @@
     },
     {
       "id": "6",
+      "id_pzszach": "27934",
+      "nazwisko_imie": "KOSAKOWSKI Jakub",
+      "tytul_kategoria": "GM",
+      "rank_fide": "2531",
+      "klub": "KSz. WIEŻA Pęgów",
+      "wojewodztwo_zwiazek": "DS"
+    },
+    {
+      "id": "7",
       "id_pzszach": "49998",
       "nazwisko_imie": "MASTROVASILIS Dimitrios",
       "tytul_kategoria": "GM",
@@ -57,20 +66,11 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "7",
-      "id_pzszach": "27934",
-      "nazwisko_imie": "KOSAKOWSKI Jakub",
-      "tytul_kategoria": "GM",
-      "rank_fide": "2523",
-      "klub": "KSz. WIEŻA Pęgów",
-      "wojewodztwo_zwiazek": "DS"
-    },
-    {
       "id": "8",
       "id_pzszach": "5028",
       "nazwisko_imie": "MORANDA Wojciech",
       "tytul_kategoria": "GM",
-      "rank_fide": "2509",
+      "rank_fide": "2516",
       "klub": "KSz. WIEŻA Pęgów",
       "wojewodztwo_zwiazek": "DS"
     },
@@ -79,7 +79,7 @@
       "id_pzszach": "1050",
       "nazwisko_imie": "LICZNERSKI Łukasz",
       "tytul_kategoria": "IM",
-      "rank_fide": "2500",
+      "rank_fide": "2505",
       "klub": "Biały Król Wisznia Mała",
       "wojewodztwo_zwiazek": "DS"
     },
@@ -97,7 +97,7 @@
       "id_pzszach": "2998",
       "nazwisko_imie": "TAZBIR Marcin",
       "tytul_kategoria": "GM",
-      "rank_fide": "2489",
+      "rank_fide": "2484",
       "klub": "KSz Polonia Wrocław",
       "wojewodztwo_zwiazek": "DS"
     },
@@ -106,21 +106,12 @@
       "id_pzszach": "64505",
       "nazwisko_imie": "RACZEK Krzysztof",
       "tytul_kategoria": "IM",
-      "rank_fide": "2485",
+      "rank_fide": "2483",
       "klub": "Fundacja KSz Polonia Wrocław",
       "wojewodztwo_zwiazek": "DS"
     },
     {
       "id": "13",
-      "id_pzszach": "50004",
-      "nazwisko_imie": "SIVUK Vitaly",
-      "tytul_kategoria": "",
-      "rank_fide": "2481",
-      "klub": "KSz. WIEŻA Pęgów",
-      "wojewodztwo_zwiazek": "DS"
-    },
-    {
-      "id": "14",
       "id_pzszach": "2801",
       "nazwisko_imie": "LENIART Arkadiusz",
       "tytul_kategoria": "GM",
@@ -129,12 +120,21 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "15",
+      "id": "14",
       "id_pzszach": "68002",
       "nazwisko_imie": "SOWIŃSKI Paweł",
       "tytul_kategoria": "IM",
       "rank_fide": "2473",
       "klub": "Fundacja KSz Polonia Wrocław",
+      "wojewodztwo_zwiazek": "DS"
+    },
+    {
+      "id": "15",
+      "id_pzszach": "50004",
+      "nazwisko_imie": "SIVUK Vitaly",
+      "tytul_kategoria": "",
+      "rank_fide": "2464",
+      "klub": "KSz. WIEŻA Pęgów",
       "wojewodztwo_zwiazek": "DS"
     },
     {
@@ -175,15 +175,6 @@
     },
     {
       "id": "20",
-      "id_pzszach": "85837",
-      "nazwisko_imie": "GIBAŁA Adam",
-      "tytul_kategoria": "FM",
-      "rank_fide": "2442",
-      "klub": "MUKS MDK Śródmieście Wrocław",
-      "wojewodztwo_zwiazek": "DS"
-    },
-    {
-      "id": "21",
       "id_pzszach": "41913",
       "nazwisko_imie": "CZOPOR Maciej",
       "tytul_kategoria": "IM",
@@ -192,16 +183,16 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "22",
-      "id_pzszach": "21398",
-      "nazwisko_imie": "SULYPA Aleksander",
-      "tytul_kategoria": "",
-      "rank_fide": "2436",
-      "klub": "",
+      "id": "21",
+      "id_pzszach": "85837",
+      "nazwisko_imie": "GIBAŁA Adam",
+      "tytul_kategoria": "FM",
+      "rank_fide": "2438",
+      "klub": "MUKS MDK Śródmieście Wrocław",
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "23",
+      "id": "22",
       "id_pzszach": "1735",
       "nazwisko_imie": "KOŁOSOWSKI Mateusz",
       "tytul_kategoria": "IM",
@@ -210,12 +201,21 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "24",
+      "id": "23",
       "id_pzszach": "5581",
       "nazwisko_imie": "BOBRAS Piotr",
       "tytul_kategoria": "GM",
       "rank_fide": "2435",
       "klub": "KSz MIEDŹ Legnica",
+      "wojewodztwo_zwiazek": "DS"
+    },
+    {
+      "id": "24",
+      "id_pzszach": "21398",
+      "nazwisko_imie": "SULYPA Aleksander",
+      "tytul_kategoria": "",
+      "rank_fide": "2435",
+      "klub": "",
       "wojewodztwo_zwiazek": "DS"
     },
     {
@@ -238,15 +238,6 @@
     },
     {
       "id": "27",
-      "id_pzszach": "21639",
-      "nazwisko_imie": "KIOŁBASA Oliwia",
-      "tytul_kategoria": "IM",
-      "rank_fide": "2405",
-      "klub": "KSz Polonia Wrocław",
-      "wojewodztwo_zwiazek": "DS"
-    },
-    {
-      "id": "28",
       "id_pzszach": "3948",
       "nazwisko_imie": "FRĄCZEK Daniel",
       "tytul_kategoria": "IM",
@@ -255,16 +246,16 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "29",
+      "id": "28",
       "id_pzszach": "50840",
       "nazwisko_imie": "KEJNA Piotr",
       "tytul_kategoria": "FM",
-      "rank_fide": "2394",
+      "rank_fide": "2402",
       "klub": "UKS GIECEK Radków",
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "30",
+      "id": "29",
       "id_pzszach": "3277",
       "nazwisko_imie": "WCISŁO Damian",
       "tytul_kategoria": "K+",
@@ -273,7 +264,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "31",
+      "id": "30",
       "id_pzszach": "24110",
       "nazwisko_imie": "TALLA Vladimir",
       "tytul_kategoria": "IM",
@@ -282,7 +273,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "32",
+      "id": "31",
       "id_pzszach": "298",
       "nazwisko_imie": "KRZESAJ Robert",
       "tytul_kategoria": "FM",
@@ -291,7 +282,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "33",
+      "id": "32",
       "id_pzszach": "7079",
       "nazwisko_imie": "LUBCZYŃSKI Rafał",
       "tytul_kategoria": "IM",
@@ -300,21 +291,30 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "34",
-      "id_pzszach": "407",
-      "nazwisko_imie": "STACHOWIAK Kamil",
+      "id": "33",
+      "id_pzszach": "21639",
+      "nazwisko_imie": "KIOŁBASA Oliwia",
       "tytul_kategoria": "IM",
-      "rank_fide": "2385",
-      "klub": "Fundacja KSz Polonia Wrocław",
+      "rank_fide": "2389",
+      "klub": "KSz Polonia Wrocław",
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "35",
+      "id": "34",
       "id_pzszach": "426",
       "nazwisko_imie": "TYPEK Konrad",
       "tytul_kategoria": "IM",
       "rank_fide": "2385",
       "klub": "KSz MIEDŹ Legnica",
+      "wojewodztwo_zwiazek": "DS"
+    },
+    {
+      "id": "35",
+      "id_pzszach": "407",
+      "nazwisko_imie": "STACHOWIAK Kamil",
+      "tytul_kategoria": "IM",
+      "rank_fide": "2380",
+      "klub": "Fundacja KSz Polonia Wrocław",
       "wojewodztwo_zwiazek": "DS"
     },
     {
@@ -391,6 +391,15 @@
     },
     {
       "id": "44",
+      "id_pzszach": "2812",
+      "nazwisko_imie": "LUCH Michał",
+      "tytul_kategoria": "IM",
+      "rank_fide": "2345",
+      "klub": "Biały Król Wisznia Mała",
+      "wojewodztwo_zwiazek": "DS"
+    },
+    {
+      "id": "45",
       "id_pzszach": "3893",
       "nazwisko_imie": "KOZIAK Vitali",
       "tytul_kategoria": "IM",
@@ -399,21 +408,12 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "45",
+      "id": "46",
       "id_pzszach": "189",
       "nazwisko_imie": "DZIENISZEWSKI Andrzej",
       "tytul_kategoria": "FM",
       "rank_fide": "2340",
       "klub": "",
-      "wojewodztwo_zwiazek": "DS"
-    },
-    {
-      "id": "46",
-      "id_pzszach": "2812",
-      "nazwisko_imie": "LUCH Michał",
-      "tytul_kategoria": "IM",
-      "rank_fide": "2340",
-      "klub": "Biały Król Wisznia Mała",
       "wojewodztwo_zwiazek": "DS"
     },
     {
@@ -463,15 +463,6 @@
     },
     {
       "id": "52",
-      "id_pzszach": "46302",
-      "nazwisko_imie": "OCHĘDZAN Tymon",
-      "tytul_kategoria": "FM",
-      "rank_fide": "2316",
-      "klub": "Fundacja KSz Polonia Wrocław",
-      "wojewodztwo_zwiazek": "DS"
-    },
-    {
-      "id": "53",
       "id_pzszach": "451",
       "nazwisko_imie": "ZAWADZKA Jolanta",
       "tytul_kategoria": "WGM",
@@ -480,43 +471,34 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
+      "id": "53",
+      "id_pzszach": "73313",
+      "nazwisko_imie": "OCHĘDZAN Filip",
+      "tytul_kategoria": "FM",
+      "rank_fide": "2313",
+      "klub": "Fundacja KSz Polonia Wrocław",
+      "wojewodztwo_zwiazek": "DS"
+    },
+    {
       "id": "54",
       "id_pzszach": "71208",
       "nazwisko_imie": "SZOTKOWSKI Jakub",
       "tytul_kategoria": "IM",
-      "rank_fide": "2313",
+      "rank_fide": "2309",
       "klub": "WKS Kopernik",
       "wojewodztwo_zwiazek": "DS"
     },
     {
       "id": "55",
-      "id_pzszach": "390",
-      "nazwisko_imie": "SABUK Piotr",
-      "tytul_kategoria": "IM",
-      "rank_fide": "2312",
-      "klub": "Biały Król Wisznia Mała",
-      "wojewodztwo_zwiazek": "DS"
-    },
-    {
-      "id": "56",
       "id_pzszach": "55314",
       "nazwisko_imie": "GROT Błażej",
       "tytul_kategoria": "FM",
-      "rank_fide": "2308",
+      "rank_fide": "2303",
       "klub": "Fundacja KSz Polonia Wrocław",
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "57",
-      "id_pzszach": "66406",
-      "nazwisko_imie": "KŁYS Kacper",
-      "tytul_kategoria": "FM",
-      "rank_fide": "2306",
-      "klub": "MUKS MDK Śródmieście Wrocław",
-      "wojewodztwo_zwiazek": "DS"
-    },
-    {
-      "id": "58",
+      "id": "56",
       "id_pzszach": "201",
       "nazwisko_imie": "GRATKA Krzysztof",
       "tytul_kategoria": "FM",
@@ -525,7 +507,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "59",
+      "id": "57",
       "id_pzszach": "323",
       "nazwisko_imie": "ŁOPUSIEWICZ Piotr",
       "tytul_kategoria": "FM",
@@ -534,7 +516,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "60",
+      "id": "58",
       "id_pzszach": "1057",
       "nazwisko_imie": "MACIEJEWSKI Andrzej",
       "tytul_kategoria": "IM",
@@ -543,12 +525,30 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "61",
-      "id_pzszach": "73313",
-      "nazwisko_imie": "OCHĘDZAN Filip",
+      "id": "59",
+      "id_pzszach": "46302",
+      "nazwisko_imie": "OCHĘDZAN Tymon",
       "tytul_kategoria": "FM",
       "rank_fide": "2300",
       "klub": "Fundacja KSz Polonia Wrocław",
+      "wojewodztwo_zwiazek": "DS"
+    },
+    {
+      "id": "60",
+      "id_pzszach": "390",
+      "nazwisko_imie": "SABUK Piotr",
+      "tytul_kategoria": "IM",
+      "rank_fide": "2298",
+      "klub": "Biały Król Wisznia Mała",
+      "wojewodztwo_zwiazek": "DS"
+    },
+    {
+      "id": "61",
+      "id_pzszach": "66406",
+      "nazwisko_imie": "KŁYS Kacper",
+      "tytul_kategoria": "FM",
+      "rank_fide": "2296",
+      "klub": "MUKS MDK Śródmieście Wrocław",
       "wojewodztwo_zwiazek": "DS"
     },
     {
@@ -571,20 +571,20 @@
     },
     {
       "id": "64",
+      "id_pzszach": "67585",
+      "nazwisko_imie": "WILGOSZ Szczepan",
+      "tytul_kategoria": "K",
+      "rank_fide": "2281",
+      "klub": "MGLKS PARNAS Oława",
+      "wojewodztwo_zwiazek": "DS"
+    },
+    {
+      "id": "65",
       "id_pzszach": "345",
       "nazwisko_imie": "MORCINEK Marian",
       "tytul_kategoria": "K",
       "rank_fide": "2277",
       "klub": "",
-      "wojewodztwo_zwiazek": "DS"
-    },
-    {
-      "id": "65",
-      "id_pzszach": "67585",
-      "nazwisko_imie": "WILGOSZ Szczepan",
-      "tytul_kategoria": "K",
-      "rank_fide": "2271",
-      "klub": "MGLKS PARNAS Oława",
       "wojewodztwo_zwiazek": "DS"
     },
     {
@@ -733,6 +733,15 @@
     },
     {
       "id": "82",
+      "id_pzszach": "100634",
+      "nazwisko_imie": "KISZKIEL Oskar",
+      "tytul_kategoria": "CM",
+      "rank_fide": "2243",
+      "klub": "Fundacja KSz Polonia Wrocław",
+      "wojewodztwo_zwiazek": "DS"
+    },
+    {
+      "id": "83",
       "id_pzszach": "169",
       "nazwisko_imie": "BURZYNSKI Krzysztof",
       "tytul_kategoria": "K",
@@ -741,7 +750,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "83",
+      "id": "84",
       "id_pzszach": "84179",
       "nazwisko_imie": "LECHOWSKI Witold",
       "tytul_kategoria": "FM",
@@ -750,7 +759,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "84",
+      "id": "85",
       "id_pzszach": "344",
       "nazwisko_imie": "MONDRZYCKI Bartłomiej",
       "tytul_kategoria": "CM",
@@ -759,7 +768,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "85",
+      "id": "86",
       "id_pzszach": "23928",
       "nazwisko_imie": "NOWAK Kamil",
       "tytul_kategoria": "M",
@@ -768,7 +777,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "86",
+      "id": "87",
       "id_pzszach": "315",
       "nazwisko_imie": "LERCEL Michał",
       "tytul_kategoria": "K",
@@ -777,7 +786,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "87",
+      "id": "88",
       "id_pzszach": "417",
       "nazwisko_imie": "SZUMILAS Piotr",
       "tytul_kategoria": "I++",
@@ -786,7 +795,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "88",
+      "id": "89",
       "id_pzszach": "373",
       "nazwisko_imie": "POPEK Tomasz",
       "tytul_kategoria": "K",
@@ -795,7 +804,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "89",
+      "id": "90",
       "id_pzszach": "580",
       "nazwisko_imie": "KOWALCZYK Paweł",
       "tytul_kategoria": "M",
@@ -804,21 +813,12 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "90",
+      "id": "91",
       "id_pzszach": "359",
       "nazwisko_imie": "PANKIEWICZ Tomasz",
       "tytul_kategoria": "K",
       "rank_fide": "2224",
       "klub": "KSz. WIEŻA Pęgów",
-      "wojewodztwo_zwiazek": "DS"
-    },
-    {
-      "id": "91",
-      "id_pzszach": "100634",
-      "nazwisko_imie": "KISZKIEL Oskar",
-      "tytul_kategoria": "CM",
-      "rank_fide": "2223",
-      "klub": "Fundacja KSz Polonia Wrocław",
       "wojewodztwo_zwiazek": "DS"
     },
     {

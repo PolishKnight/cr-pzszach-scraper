@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-01T18:27:52.812Z",
+  "createdAt": "2026-12-04T02:46:16.872Z",
   "totalRecords": 10,
   "data": [
     {
@@ -7,7 +7,7 @@
       "id_pzszach": "4888",
       "nazwisko_imie": "WOJTASZEK Radosław",
       "tytul_kategoria": "GM",
-      "rank_fide": "2654",
+      "rank_fide": "2655",
       "klub": "KS GWIAZDA Bydgoszcz",
       "wojewodztwo_zwiazek": "KP"
     },
@@ -76,20 +76,20 @@
     },
     {
       "id": "9",
+      "id_pzszach": "76357",
+      "nazwisko_imie": "SIMANTSEV Mikhail",
+      "tytul_kategoria": "GM",
+      "rank_fide": "2386",
+      "klub": "ŻTMS BASZTA Żnin",
+      "wojewodztwo_zwiazek": "KP"
+    },
+    {
+      "id": "10",
       "id_pzszach": "5621",
       "nazwisko_imie": "CIEMNIAK Robert",
       "tytul_kategoria": "IM",
       "rank_fide": "2383",
       "klub": "UKS MDK Nr 1 - Hetman Bydgoszcz",
-      "wojewodztwo_zwiazek": "KP"
-    },
-    {
-      "id": "10",
-      "id_pzszach": "76357",
-      "nazwisko_imie": "SIMANTSEV Mikhail",
-      "tytul_kategoria": "GM",
-      "rank_fide": "2382",
-      "klub": "ŻTMS BASZTA Żnin",
       "wojewodztwo_zwiazek": "KP"
     }
   ]
