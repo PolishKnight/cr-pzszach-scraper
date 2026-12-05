@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-11-30T10:56:07.659Z",
+  "createdAt": "2026-12-05T10:04:02.909Z",
   "totalRecords": 10,
   "data": [
     {
@@ -7,21 +7,12 @@
       "id_pzszach": "5950",
       "nazwisko_imie": "NAVARA David",
       "tytul_kategoria": "GM",
-      "rank_fide": "2619",
+      "rank_fide": "2611",
       "klub": "KSz HETMAN Katowice",
       "wojewodztwo_zwiazek": "SL"
     },
     {
       "id": "2",
-      "id_pzszach": "21423",
-      "nazwisko_imie": "FEDORCHUK Sergey A",
-      "tytul_kategoria": "GM",
-      "rank_fide": "2585",
-      "klub": "MCKiS Jaworzno",
-      "wojewodztwo_zwiazek": "SL"
-    },
-    {
-      "id": "3",
       "id_pzszach": "2844",
       "nazwisko_imie": "MITOŃ Kamil",
       "tytul_kategoria": "GM",
@@ -30,12 +21,21 @@
       "wojewodztwo_zwiazek": "SL"
     },
     {
-      "id": "4",
+      "id": "3",
       "id_pzszach": "2966",
       "nazwisko_imie": "SOĆKO Bartosz",
       "tytul_kategoria": "GM",
       "rank_fide": "2557",
       "klub": "KSz HETMAN Katowice",
+      "wojewodztwo_zwiazek": "SL"
+    },
+    {
+      "id": "4",
+      "id_pzszach": "21423",
+      "nazwisko_imie": "FEDORCHUK Sergey A",
+      "tytul_kategoria": "GM",
+      "rank_fide": "2552",
+      "klub": "MCKiS Jaworzno",
       "wojewodztwo_zwiazek": "SL"
     },
     {
@@ -61,7 +61,7 @@
       "id_pzszach": "7250",
       "nazwisko_imie": "TOMCZAK Jacek",
       "tytul_kategoria": "GM",
-      "rank_fide": "2545",
+      "rank_fide": "2546",
       "klub": "Akademia Szachowa Gliwice",
       "wojewodztwo_zwiazek": "SL"
     },
@@ -70,7 +70,7 @@
       "id_pzszach": "4396",
       "nazwisko_imie": "WARAKOMSKI Tomasz",
       "tytul_kategoria": "GM",
-      "rank_fide": "2536",
+      "rank_fide": "2532",
       "klub": "Akademia Szachowa Gliwice",
       "wojewodztwo_zwiazek": "SL"
     },
@@ -79,7 +79,7 @@
       "id_pzszach": "1778",
       "nazwisko_imie": "PIORUN Kacper",
       "tytul_kategoria": "GM",
-      "rank_fide": "2532",
+      "rank_fide": "2529",
       "klub": "KSz HETMAN Katowice",
       "wojewodztwo_zwiazek": "SL"
     },
@@ -88,7 +88,7 @@
       "id_pzszach": "27232",
       "nazwisko_imie": "HRACEK Zbynek",
       "tytul_kategoria": "GM",
-      "rank_fide": "2532",
+      "rank_fide": "2525",
       "klub": "",
       "wojewodztwo_zwiazek": "SL"
     }

@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-01T18:28:05.237Z",
+  "createdAt": "2026-12-05T10:03:34.445Z",
   "totalRecords": 100,
   "data": [
     {
@@ -34,7 +34,7 @@
       "id_pzszach": "2013",
       "nazwisko_imie": "DOBOSZ Henryk",
       "tytul_kategoria": "IM",
-      "rank_fide": "2303",
+      "rank_fide": "2299",
       "klub": "",
       "wojewodztwo_zwiazek": "LU"
     },
@@ -157,6 +157,15 @@
     },
     {
       "id": "18",
+      "id_pzszach": "47233",
+      "nazwisko_imie": "IWAŃCZUK Krzysztof",
+      "tytul_kategoria": "K",
+      "rank_fide": "2174",
+      "klub": "MKS AGROS Chełm",
+      "wojewodztwo_zwiazek": "LU"
+    },
+    {
+      "id": "19",
       "id_pzszach": "2043",
       "nazwisko_imie": "JUSIAK Grzegorz",
       "tytul_kategoria": "K",
@@ -165,7 +174,7 @@
       "wojewodztwo_zwiazek": "LU"
     },
     {
-      "id": "19",
+      "id": "20",
       "id_pzszach": "4340",
       "nazwisko_imie": "KOZAK Magdalena",
       "tytul_kategoria": "WIM",
@@ -174,7 +183,7 @@
       "wojewodztwo_zwiazek": "LU"
     },
     {
-      "id": "20",
+      "id": "21",
       "id_pzszach": "39430",
       "nazwisko_imie": "WASZCZUK Patrycja",
       "tytul_kategoria": "WFM",
@@ -183,7 +192,7 @@
       "wojewodztwo_zwiazek": "LU"
     },
     {
-      "id": "21",
+      "id": "22",
       "id_pzszach": "4230",
       "nazwisko_imie": "KAMYS Stanislaw",
       "tytul_kategoria": "K",
@@ -192,21 +201,12 @@
       "wojewodztwo_zwiazek": "LU"
     },
     {
-      "id": "22",
+      "id": "23",
       "id_pzszach": "2057",
       "nazwisko_imie": "KOPEĆ Zenon",
       "tytul_kategoria": "I",
       "rank_fide": "2155",
       "klub": "",
-      "wojewodztwo_zwiazek": "LU"
-    },
-    {
-      "id": "23",
-      "id_pzszach": "47233",
-      "nazwisko_imie": "IWAŃCZUK Krzysztof",
-      "tytul_kategoria": "K",
-      "rank_fide": "2150",
-      "klub": "MKS AGROS Chełm",
       "wojewodztwo_zwiazek": "LU"
     },
     {
@@ -526,15 +526,6 @@
     },
     {
       "id": "59",
-      "id_pzszach": "1924",
-      "nazwisko_imie": "DZIUBIŃSKI Paweł",
-      "tytul_kategoria": "I++",
-      "rank_fide": "1991",
-      "klub": "SSz Cebularz Lublin",
-      "wojewodztwo_zwiazek": "LU"
-    },
-    {
-      "id": "60",
       "id_pzszach": "17403",
       "nazwisko_imie": "SIEDLANOWSKI Łukasz",
       "tytul_kategoria": "I+",
@@ -543,7 +534,7 @@
       "wojewodztwo_zwiazek": "LU"
     },
     {
-      "id": "61",
+      "id": "60",
       "id_pzszach": "1918",
       "nazwisko_imie": "BARTCZAK Krzysztof",
       "tytul_kategoria": "I",
@@ -552,7 +543,7 @@
       "wojewodztwo_zwiazek": "LU"
     },
     {
-      "id": "62",
+      "id": "61",
       "id_pzszach": "1953",
       "nazwisko_imie": "SZURGOT Dominik",
       "tytul_kategoria": "I",
@@ -561,7 +552,7 @@
       "wojewodztwo_zwiazek": "LU"
     },
     {
-      "id": "63",
+      "id": "62",
       "id_pzszach": "139554",
       "nazwisko_imie": "NOHIN Ernest",
       "tytul_kategoria": "II+",
@@ -570,12 +561,21 @@
       "wojewodztwo_zwiazek": "LU"
     },
     {
-      "id": "64",
+      "id": "63",
       "id_pzszach": "1534",
       "nazwisko_imie": "DYMEK Magdalena",
       "tytul_kategoria": "K",
       "rank_fide": "1950",
       "klub": "SSz Cebularz Lublin",
+      "wojewodztwo_zwiazek": "LU"
+    },
+    {
+      "id": "64",
+      "id_pzszach": "139115",
+      "nazwisko_imie": "KOŹMALA Michał",
+      "tytul_kategoria": "I",
+      "rank_fide": "1949",
+      "klub": "LKSz Lublin",
       "wojewodztwo_zwiazek": "LU"
     },
     {
@@ -607,6 +607,15 @@
     },
     {
       "id": "68",
+      "id_pzszach": "1924",
+      "nazwisko_imie": "DZIUBIŃSKI Paweł",
+      "tytul_kategoria": "I++",
+      "rank_fide": "1942",
+      "klub": "SSz Cebularz Lublin",
+      "wojewodztwo_zwiazek": "LU"
+    },
+    {
+      "id": "69",
       "id_pzszach": "7908",
       "nazwisko_imie": "PĘKAŁA Adam",
       "tytul_kategoria": "I+",
@@ -615,7 +624,7 @@
       "wojewodztwo_zwiazek": "LU"
     },
     {
-      "id": "69",
+      "id": "70",
       "id_pzszach": "24298",
       "nazwisko_imie": "CYMBAŁA Ireneusz",
       "tytul_kategoria": "I",
@@ -624,7 +633,7 @@
       "wojewodztwo_zwiazek": "LU"
     },
     {
-      "id": "70",
+      "id": "71",
       "id_pzszach": "1973",
       "nazwisko_imie": "KOWALCZYK Marian",
       "tytul_kategoria": "I++",
@@ -633,7 +642,7 @@
       "wojewodztwo_zwiazek": "LU"
     },
     {
-      "id": "71",
+      "id": "72",
       "id_pzszach": "24315",
       "nazwisko_imie": "DERUŚ Jerzy",
       "tytul_kategoria": "II+",
@@ -642,7 +651,7 @@
       "wojewodztwo_zwiazek": "LU"
     },
     {
-      "id": "72",
+      "id": "73",
       "id_pzszach": "1894",
       "nazwisko_imie": "SZPAKIEWICZ Andrzej",
       "tytul_kategoria": "II+",
@@ -651,21 +660,12 @@
       "wojewodztwo_zwiazek": "LU"
     },
     {
-      "id": "73",
+      "id": "74",
       "id_pzszach": "10566",
       "nazwisko_imie": "ŻĄDŁO Maciej",
       "tytul_kategoria": "I",
       "rank_fide": "1927",
       "klub": "UKS GIM DWÓJKA Tomaszów Lubelski",
-      "wojewodztwo_zwiazek": "LU"
-    },
-    {
-      "id": "74",
-      "id_pzszach": "139115",
-      "nazwisko_imie": "KOŹMALA Michał",
-      "tytul_kategoria": "I",
-      "rank_fide": "1918",
-      "klub": "LKSz Lublin",
       "wojewodztwo_zwiazek": "LU"
     },
     {
