@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-05T10:03:11.766Z",
+  "createdAt": "2026-12-06T09:46:07.341Z",
   "totalRecords": 500,
   "data": [
     {
@@ -70,7 +70,7 @@
       "id_pzszach": "50017",
       "nazwisko_imie": "ALIAUDZIN Mikołaj",
       "tytul_kategoria": "IM",
-      "rank_fide": "2356",
+      "rank_fide": "2357",
       "klub": "HARCOWNIK Zielona Góra",
       "wojewodztwo_zwiazek": "LB"
     },
@@ -832,6 +832,15 @@
     },
     {
       "id": "93",
+      "id_pzszach": "125218",
+      "nazwisko_imie": "MATYSIAK Szymon",
+      "tytul_kategoria": "I+",
+      "rank_fide": "1955",
+      "klub": "KSz ODRODZENIE Kożuchów",
+      "wojewodztwo_zwiazek": "LB"
+    },
+    {
+      "id": "94",
       "id_pzszach": "24193",
       "nazwisko_imie": "GAJDECKI Ryszard",
       "tytul_kategoria": "II+",
@@ -840,7 +849,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "94",
+      "id": "95",
       "id_pzszach": "25635",
       "nazwisko_imie": "SZYMAŃSKI Jarosław",
       "tytul_kategoria": "II",
@@ -849,7 +858,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "95",
+      "id": "96",
       "id_pzszach": "1280",
       "nazwisko_imie": "STAŃKOWSKI Aleksander",
       "tytul_kategoria": "I++",
@@ -858,7 +867,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "96",
+      "id": "97",
       "id_pzszach": "1422",
       "nazwisko_imie": "PIEKAŁKIEWICZ Leon",
       "tytul_kategoria": "I",
@@ -867,7 +876,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "97",
+      "id": "98",
       "id_pzszach": "1394",
       "nazwisko_imie": "MAŁECKI Eugeniusz",
       "tytul_kategoria": "I++",
@@ -876,7 +885,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "98",
+      "id": "99",
       "id_pzszach": "7867",
       "nazwisko_imie": "MISZTELA Michał",
       "tytul_kategoria": "II",
@@ -885,7 +894,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "99",
+      "id": "100",
       "id_pzszach": "94620",
       "nazwisko_imie": "MATACZYNA Aleksandra",
       "tytul_kategoria": "WCM",
@@ -894,7 +903,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "100",
+      "id": "101",
       "id_pzszach": "6965",
       "nazwisko_imie": "GĄBKA Paweł",
       "tytul_kategoria": "I+",
@@ -903,7 +912,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "101",
+      "id": "102",
       "id_pzszach": "1281",
       "nazwisko_imie": "STÓJ Dariusz",
       "tytul_kategoria": "I",
@@ -912,7 +921,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "102",
+      "id": "103",
       "id_pzszach": "1447",
       "nazwisko_imie": "SZEWCZUK Mariola",
       "tytul_kategoria": "I",
@@ -921,7 +930,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "103",
+      "id": "104",
       "id_pzszach": "7974",
       "nazwisko_imie": "STATUCKI Maciej",
       "tytul_kategoria": "I",
@@ -930,7 +939,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "104",
+      "id": "105",
       "id_pzszach": "1389",
       "nazwisko_imie": "ŁABĘDZKA Marta",
       "tytul_kategoria": "I++",
@@ -939,7 +948,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "105",
+      "id": "106",
       "id_pzszach": "1355",
       "nazwisko_imie": "DEMIDOWICZ Alicja",
       "tytul_kategoria": "I++",
@@ -948,7 +957,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "106",
+      "id": "107",
       "id_pzszach": "1306",
       "nazwisko_imie": "ŚWITAŁA Stefan",
       "tytul_kategoria": "II",
@@ -957,7 +966,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "107",
+      "id": "108",
       "id_pzszach": "38161",
       "nazwisko_imie": "RACZYKOWSKA Paulina",
       "tytul_kategoria": "K",
@@ -966,7 +975,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "108",
+      "id": "109",
       "id_pzszach": "1291",
       "nazwisko_imie": "KORPAN Kasjan",
       "tytul_kategoria": "II+",
@@ -975,7 +984,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "109",
+      "id": "110",
       "id_pzszach": "1350",
       "nazwisko_imie": "CHOMSKI Maciej",
       "tytul_kategoria": "I",
@@ -984,7 +993,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "110",
+      "id": "111",
       "id_pzszach": "1363",
       "nazwisko_imie": "FRĄCKOWIAK Andrzej",
       "tytul_kategoria": "I",
@@ -993,7 +1002,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "111",
+      "id": "112",
       "id_pzszach": "1386",
       "nazwisko_imie": "KUCHARSKI Mariusz",
       "tytul_kategoria": "I",
@@ -1002,7 +1011,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "112",
+      "id": "113",
       "id_pzszach": "1403",
       "nazwisko_imie": "MIECHOWICZ Witold",
       "tytul_kategoria": "I",
@@ -1011,7 +1020,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "113",
+      "id": "114",
       "id_pzszach": "110237",
       "nazwisko_imie": "KOCH Maciej",
       "tytul_kategoria": "I",
@@ -1020,7 +1029,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "114",
+      "id": "115",
       "id_pzszach": "1320",
       "nazwisko_imie": "DUNAJ Konrad",
       "tytul_kategoria": "II+",
@@ -1029,7 +1038,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "115",
+      "id": "116",
       "id_pzszach": "1408",
       "nazwisko_imie": "NUN Grzegorz",
       "tytul_kategoria": "I",
@@ -1038,7 +1047,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "116",
+      "id": "117",
       "id_pzszach": "1309",
       "nazwisko_imie": "WOJCIECHOWSKI Filip",
       "tytul_kategoria": "II+",
@@ -1047,7 +1056,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "117",
+      "id": "118",
       "id_pzszach": "56195",
       "nazwisko_imie": "LEMAŃSKI Piotr",
       "tytul_kategoria": "II",
@@ -1056,7 +1065,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "118",
+      "id": "119",
       "id_pzszach": "1353",
       "nazwisko_imie": "CZYŻ Andrzej",
       "tytul_kategoria": "I++",
@@ -1065,7 +1074,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "119",
+      "id": "120",
       "id_pzszach": "1497",
       "nazwisko_imie": "GYŻA Bogusław",
       "tytul_kategoria": "I",
@@ -1074,7 +1083,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "120",
+      "id": "121",
       "id_pzszach": "1267",
       "nazwisko_imie": "WILCZEWSKI Piotr",
       "tytul_kategoria": "I",
@@ -1083,7 +1092,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "121",
+      "id": "122",
       "id_pzszach": "8860",
       "nazwisko_imie": "RAWSKI Adam",
       "tytul_kategoria": "II",
@@ -1092,7 +1101,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "122",
+      "id": "123",
       "id_pzszach": "62466",
       "nazwisko_imie": "ŁOCHIŃSKI Paweł",
       "tytul_kategoria": "I",
@@ -1101,7 +1110,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "123",
+      "id": "124",
       "id_pzszach": "1248",
       "nazwisko_imie": "GIGOŁA Jacek",
       "tytul_kategoria": "I+",
@@ -1110,7 +1119,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "124",
+      "id": "125",
       "id_pzszach": "1359",
       "nazwisko_imie": "DUTCZAK Robert",
       "tytul_kategoria": "I",
@@ -1119,7 +1128,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "125",
+      "id": "126",
       "id_pzszach": "27591",
       "nazwisko_imie": "WITCZAK Jakub",
       "tytul_kategoria": "I",
@@ -1128,7 +1137,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "126",
+      "id": "127",
       "id_pzszach": "10880",
       "nazwisko_imie": "NOWICKI Piotr",
       "tytul_kategoria": "I",
@@ -1137,7 +1146,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "127",
+      "id": "128",
       "id_pzszach": "97637",
       "nazwisko_imie": "BUCZKO Krzysztof",
       "tytul_kategoria": "I",
@@ -1146,7 +1155,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "128",
+      "id": "129",
       "id_pzszach": "1277",
       "nazwisko_imie": "CZEPCZYŃSKI Bogusław",
       "tytul_kategoria": "I+",
@@ -1155,7 +1164,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "129",
+      "id": "130",
       "id_pzszach": "5731",
       "nazwisko_imie": "HADRYŚ Bogdan",
       "tytul_kategoria": "I+",
@@ -1164,7 +1173,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "130",
+      "id": "131",
       "id_pzszach": "1341",
       "nazwisko_imie": "BOROWIAK Aleksander",
       "tytul_kategoria": "I",
@@ -1173,7 +1182,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "131",
+      "id": "132",
       "id_pzszach": "8816",
       "nazwisko_imie": "DĘBSKI Błażej",
       "tytul_kategoria": "II",
@@ -1182,21 +1191,12 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "132",
+      "id": "133",
       "id_pzszach": "24194",
       "nazwisko_imie": "TWAROGIEL Tadeusz",
       "tytul_kategoria": "I++",
       "rank_fide": "1872",
       "klub": "GZSN START Gorzów Wlkp.",
-      "wojewodztwo_zwiazek": "LB"
-    },
-    {
-      "id": "133",
-      "id_pzszach": "125218",
-      "nazwisko_imie": "MATYSIAK Szymon",
-      "tytul_kategoria": "I+",
-      "rank_fide": "1871",
-      "klub": "KSz ODRODZENIE Kożuchów",
       "wojewodztwo_zwiazek": "LB"
     },
     {
@@ -1879,7 +1879,7 @@
       "id_pzszach": "22835",
       "nazwisko_imie": "KULCZYCKI Robert",
       "tytul_kategoria": "II",
-      "rank_fide": "1736",
+      "rank_fide": "1735",
       "klub": "",
       "wojewodztwo_zwiazek": "LB"
     },
@@ -2110,15 +2110,6 @@
     },
     {
       "id": "235",
-      "id_pzszach": "114187",
-      "nazwisko_imie": "CINCIO Franciszek",
-      "tytul_kategoria": "II",
-      "rank_fide": "1694",
-      "klub": "HARCOWNIK Zielona Góra",
-      "wojewodztwo_zwiazek": "LB"
-    },
-    {
-      "id": "236",
       "id_pzszach": "8567",
       "nazwisko_imie": "RYGIELSKI Zdzisław",
       "tytul_kategoria": "III",
@@ -2127,7 +2118,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "237",
+      "id": "236",
       "id_pzszach": "22826",
       "nazwisko_imie": "BACHTA Adrian",
       "tytul_kategoria": "II",
@@ -2136,7 +2127,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "238",
+      "id": "237",
       "id_pzszach": "97620",
       "nazwisko_imie": "Paszke Mikołaj",
       "tytul_kategoria": "II+",
@@ -2145,7 +2136,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "239",
+      "id": "238",
       "id_pzszach": "58207",
       "nazwisko_imie": "GUGUŁA Czesław",
       "tytul_kategoria": "I",
@@ -2154,7 +2145,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "240",
+      "id": "239",
       "id_pzszach": "91823",
       "nazwisko_imie": "TYTUS Daniel",
       "tytul_kategoria": "III",
@@ -2163,7 +2154,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "241",
+      "id": "240",
       "id_pzszach": "78083",
       "nazwisko_imie": "Urbanowicz Wojciech",
       "tytul_kategoria": "I",
@@ -2172,7 +2163,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "242",
+      "id": "241",
       "id_pzszach": "25702",
       "nazwisko_imie": "WORONA Michał",
       "tytul_kategoria": "II",
@@ -2181,7 +2172,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "243",
+      "id": "242",
       "id_pzszach": "120339",
       "nazwisko_imie": "FESZYK Piotr",
       "tytul_kategoria": "II",
@@ -2190,7 +2181,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "244",
+      "id": "243",
       "id_pzszach": "143639",
       "nazwisko_imie": "BARTKOWICZ Małgorzata",
       "tytul_kategoria": "II+",
@@ -2199,7 +2190,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "245",
+      "id": "244",
       "id_pzszach": "118198",
       "nazwisko_imie": "TUCZYŃSKI Antoni",
       "tytul_kategoria": "II",
@@ -2208,7 +2199,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "246",
+      "id": "245",
       "id_pzszach": "10879",
       "nazwisko_imie": "SŁOWIK Grzegorz",
       "tytul_kategoria": "III",
@@ -2217,7 +2208,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "247",
+      "id": "246",
       "id_pzszach": "104925",
       "nazwisko_imie": "Janiak Paweł",
       "tytul_kategoria": "II",
@@ -2226,7 +2217,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "248",
+      "id": "247",
       "id_pzszach": "69392",
       "nazwisko_imie": "NAJDEK Stanisław",
       "tytul_kategoria": "II",
@@ -2235,7 +2226,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "249",
+      "id": "248",
       "id_pzszach": "1356",
       "nazwisko_imie": "DOMAGAŁA Paweł",
       "tytul_kategoria": "II",
@@ -2244,7 +2235,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "250",
+      "id": "249",
       "id_pzszach": "9850",
       "nazwisko_imie": "CZOPEK Ryszard",
       "tytul_kategoria": "II",
@@ -2253,7 +2244,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "251",
+      "id": "250",
       "id_pzszach": "23452",
       "nazwisko_imie": "ROJ Mateusz",
       "tytul_kategoria": "II",
@@ -2262,7 +2253,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "252",
+      "id": "251",
       "id_pzszach": "43546",
       "nazwisko_imie": "Olencewicz Lech",
       "tytul_kategoria": "II",
@@ -2271,7 +2262,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "253",
+      "id": "252",
       "id_pzszach": "78896",
       "nazwisko_imie": "GRINING Sławomir",
       "tytul_kategoria": "II",
@@ -2280,7 +2271,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "254",
+      "id": "253",
       "id_pzszach": "1300",
       "nazwisko_imie": "MARKOWSKI Jerzy",
       "tytul_kategoria": "I",
@@ -2289,7 +2280,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "255",
+      "id": "254",
       "id_pzszach": "89353",
       "nazwisko_imie": "STADNIK Wiktor",
       "tytul_kategoria": "II",
@@ -2298,7 +2289,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "256",
+      "id": "255",
       "id_pzszach": "146804",
       "nazwisko_imie": "DECHNIK Marcel",
       "tytul_kategoria": "II+",
@@ -2307,7 +2298,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "257",
+      "id": "256",
       "id_pzszach": "2168",
       "nazwisko_imie": "ŻYGALSKI Adam",
       "tytul_kategoria": "I",
@@ -2316,7 +2307,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "258",
+      "id": "257",
       "id_pzszach": "28718",
       "nazwisko_imie": "BORTNOWSKI Makary",
       "tytul_kategoria": "II",
@@ -2325,7 +2316,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "259",
+      "id": "258",
       "id_pzszach": "94605",
       "nazwisko_imie": "Hołyński Łukasz",
       "tytul_kategoria": "III",
@@ -2334,7 +2325,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "260",
+      "id": "259",
       "id_pzszach": "8256",
       "nazwisko_imie": "GRUSZECKI Andrzej",
       "tytul_kategoria": "II",
@@ -2343,7 +2334,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "261",
+      "id": "260",
       "id_pzszach": "89038",
       "nazwisko_imie": "RAGUNATH BABU Pranav Sharath",
       "tytul_kategoria": "I",
@@ -2352,7 +2343,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "262",
+      "id": "261",
       "id_pzszach": "9782",
       "nazwisko_imie": "SOKOŁOWSKA Joanna",
       "tytul_kategoria": "II",
@@ -2361,7 +2352,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "263",
+      "id": "262",
       "id_pzszach": "9857",
       "nazwisko_imie": "SAMSON Stefan",
       "tytul_kategoria": "II",
@@ -2370,7 +2361,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "264",
+      "id": "263",
       "id_pzszach": "63718",
       "nazwisko_imie": "MARKOWSKA Kalina",
       "tytul_kategoria": "I",
@@ -2379,7 +2370,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "265",
+      "id": "264",
       "id_pzszach": "67300",
       "nazwisko_imie": "Świercz Henryk",
       "tytul_kategoria": "III",
@@ -2388,7 +2379,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "266",
+      "id": "265",
       "id_pzszach": "8903",
       "nazwisko_imie": "SOWA Błażej",
       "tytul_kategoria": "III",
@@ -2397,7 +2388,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "267",
+      "id": "266",
       "id_pzszach": "22070",
       "nazwisko_imie": "PIECHACZEK Dominik",
       "tytul_kategoria": "II",
@@ -2406,7 +2397,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "268",
+      "id": "267",
       "id_pzszach": "8749",
       "nazwisko_imie": "PATLA Bartosz",
       "tytul_kategoria": "II",
@@ -2415,7 +2406,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "269",
+      "id": "268",
       "id_pzszach": "70905",
       "nazwisko_imie": "BURCZYŃSKI Kamil",
       "tytul_kategoria": "II",
@@ -2424,7 +2415,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "270",
+      "id": "269",
       "id_pzszach": "28828",
       "nazwisko_imie": "WILCZYŃSKI Dariusz",
       "tytul_kategoria": "III",
@@ -2433,7 +2424,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "271",
+      "id": "270",
       "id_pzszach": "104957",
       "nazwisko_imie": "SADKOWSKI Kuba",
       "tytul_kategoria": "II+",
@@ -2442,12 +2433,21 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "272",
+      "id": "271",
       "id_pzszach": "130802",
       "nazwisko_imie": "NAWROT Damian",
       "tytul_kategoria": "II",
       "rank_fide": "1650",
       "klub": "KSz ODRODZENIE Kożuchów",
+      "wojewodztwo_zwiazek": "LB"
+    },
+    {
+      "id": "272",
+      "id_pzszach": "114187",
+      "nazwisko_imie": "CINCIO Franciszek",
+      "tytul_kategoria": "II",
+      "rank_fide": "1648",
+      "klub": "HARCOWNIK Zielona Góra",
       "wojewodztwo_zwiazek": "LB"
     },
     {
@@ -4018,6 +4018,15 @@
     },
     {
       "id": "447",
+      "id_pzszach": "144097",
+      "nazwisko_imie": "SOCHACKA Julia",
+      "tytul_kategoria": "II",
+      "rank_fide": "1444",
+      "klub": "KSz ODRODZENIE Kożuchów",
+      "wojewodztwo_zwiazek": "LB"
+    },
+    {
+      "id": "448",
       "id_pzszach": "118796",
       "nazwisko_imie": "FRANKIEWICZ Alicja",
       "tytul_kategoria": "II",
@@ -4026,7 +4035,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "448",
+      "id": "449",
       "id_pzszach": "90622",
       "nazwisko_imie": "STRZELCZYK Mateusz",
       "tytul_kategoria": "III",
@@ -4035,7 +4044,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "449",
+      "id": "450",
       "id_pzszach": "123148",
       "nazwisko_imie": "KIECANA Maciej",
       "tytul_kategoria": "III",
@@ -4044,7 +4053,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "450",
+      "id": "451",
       "id_pzszach": "139169",
       "nazwisko_imie": "ŚWIEBODA Marcin",
       "tytul_kategoria": "IV",
@@ -4053,7 +4062,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "451",
+      "id": "452",
       "id_pzszach": "64326",
       "nazwisko_imie": "BODNAR Maria",
       "tytul_kategoria": "II",
@@ -4062,7 +4071,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "452",
+      "id": "453",
       "id_pzszach": "63726",
       "nazwisko_imie": "BEZDZICZEK Szymon",
       "tytul_kategoria": "III",
@@ -4071,7 +4080,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "453",
+      "id": "454",
       "id_pzszach": "67361",
       "nazwisko_imie": "HASZCZYC Wojciech",
       "tytul_kategoria": "III",
@@ -4080,7 +4089,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "454",
+      "id": "455",
       "id_pzszach": "71666",
       "nazwisko_imie": "MIŁOSTAN Oliwier",
       "tytul_kategoria": "III",
@@ -4089,7 +4098,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "455",
+      "id": "456",
       "id_pzszach": "82258",
       "nazwisko_imie": "KARAŚ Paweł",
       "tytul_kategoria": "IV",
@@ -4098,7 +4107,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "456",
+      "id": "457",
       "id_pzszach": "71342",
       "nazwisko_imie": "JASIK Jan",
       "tytul_kategoria": "II",
@@ -4107,7 +4116,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "457",
+      "id": "458",
       "id_pzszach": "71477",
       "nazwisko_imie": "GÓRSKA Marcelina",
       "tytul_kategoria": "II",
@@ -4116,7 +4125,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "458",
+      "id": "459",
       "id_pzszach": "8398",
       "nazwisko_imie": "ŚWIGOŃ Grzegorz",
       "tytul_kategoria": "II",
@@ -4125,7 +4134,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "459",
+      "id": "460",
       "id_pzszach": "61399",
       "nazwisko_imie": "PIWKO Aleksander",
       "tytul_kategoria": "IV",
@@ -4134,7 +4143,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "460",
+      "id": "461",
       "id_pzszach": "67355",
       "nazwisko_imie": "ZBOROWSKI Jakub",
       "tytul_kategoria": "III",
@@ -4143,7 +4152,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "461",
+      "id": "462",
       "id_pzszach": "125063",
       "nazwisko_imie": "Koc Krzysztof",
       "tytul_kategoria": "II",
@@ -4152,7 +4161,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "462",
+      "id": "463",
       "id_pzszach": "124195",
       "nazwisko_imie": "PARTYKA Maciej",
       "tytul_kategoria": "II",
@@ -4161,7 +4170,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "463",
+      "id": "464",
       "id_pzszach": "61112",
       "nazwisko_imie": "Bohdanowicz Urszula",
       "tytul_kategoria": "I",
@@ -4170,7 +4179,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "464",
+      "id": "465",
       "id_pzszach": "54246",
       "nazwisko_imie": "ŚWIĄTEK Maria",
       "tytul_kategoria": "II",
@@ -4179,7 +4188,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "465",
+      "id": "466",
       "id_pzszach": "9849",
       "nazwisko_imie": "DARNOWSKI Paweł",
       "tytul_kategoria": "II",
@@ -4188,7 +4197,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "466",
+      "id": "467",
       "id_pzszach": "80856",
       "nazwisko_imie": "MURAWSKI Gabriel",
       "tytul_kategoria": "III",
@@ -4197,7 +4206,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "467",
+      "id": "468",
       "id_pzszach": "83081",
       "nazwisko_imie": "GRUSZEWSKA Daria",
       "tytul_kategoria": "II",
@@ -4206,7 +4215,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "468",
+      "id": "469",
       "id_pzszach": "102076",
       "nazwisko_imie": "ZAJĄC Michał",
       "tytul_kategoria": "III",
@@ -4215,7 +4224,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "469",
+      "id": "470",
       "id_pzszach": "109664",
       "nazwisko_imie": "GOŁĄB Wojciech",
       "tytul_kategoria": "III",
@@ -4224,7 +4233,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "470",
+      "id": "471",
       "id_pzszach": "119134",
       "nazwisko_imie": "RIABOKON Oleksandr",
       "tytul_kategoria": "III",
@@ -4233,7 +4242,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "471",
+      "id": "472",
       "id_pzszach": "61402",
       "nazwisko_imie": "SADOWSKI Krzysztof",
       "tytul_kategoria": "IV",
@@ -4242,7 +4251,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "472",
+      "id": "473",
       "id_pzszach": "76176",
       "nazwisko_imie": "PADUSZYŃSKI Hubert",
       "tytul_kategoria": "IV",
@@ -4251,7 +4260,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "473",
+      "id": "474",
       "id_pzszach": "77086",
       "nazwisko_imie": "Wolyniec Tymoteusz",
       "tytul_kategoria": "III",
@@ -4260,7 +4269,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "474",
+      "id": "475",
       "id_pzszach": "63620",
       "nazwisko_imie": "KRZYSTOŃ Katarzyna",
       "tytul_kategoria": "II",
@@ -4269,7 +4278,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "475",
+      "id": "476",
       "id_pzszach": "177",
       "nazwisko_imie": "CHWOJNICKI Lucjan",
       "tytul_kategoria": "I",
@@ -4278,7 +4287,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "476",
+      "id": "477",
       "id_pzszach": "539",
       "nazwisko_imie": "DZIUBA Witold",
       "tytul_kategoria": "I",
@@ -4287,7 +4296,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "477",
+      "id": "478",
       "id_pzszach": "540",
       "nazwisko_imie": "MICHALIK Franciszek",
       "tytul_kategoria": "I",
@@ -4296,7 +4305,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "478",
+      "id": "479",
       "id_pzszach": "1238",
       "nazwisko_imie": "JACH Henryk",
       "tytul_kategoria": "I",
@@ -4305,7 +4314,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "479",
+      "id": "480",
       "id_pzszach": "1239",
       "nazwisko_imie": "KELLER Marek",
       "tytul_kategoria": "I",
@@ -4314,7 +4323,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "480",
+      "id": "481",
       "id_pzszach": "1240",
       "nazwisko_imie": "PILICHOWSKI Mieczysław",
       "tytul_kategoria": "I",
@@ -4323,7 +4332,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "481",
+      "id": "482",
       "id_pzszach": "1249",
       "nazwisko_imie": "KADŁUBOWSKI Piotr",
       "tytul_kategoria": "I",
@@ -4332,7 +4341,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "482",
+      "id": "483",
       "id_pzszach": "1250",
       "nazwisko_imie": "KAPŁAN Zbigniew",
       "tytul_kategoria": "I",
@@ -4341,7 +4350,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "483",
+      "id": "484",
       "id_pzszach": "1255",
       "nazwisko_imie": "KURYŁO Andrzej",
       "tytul_kategoria": "I",
@@ -4350,7 +4359,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "484",
+      "id": "485",
       "id_pzszach": "1256",
       "nazwisko_imie": "KURYŁO Witold",
       "tytul_kategoria": "I",
@@ -4359,7 +4368,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "485",
+      "id": "486",
       "id_pzszach": "1264",
       "nazwisko_imie": "SŁODOWSKA Nelly",
       "tytul_kategoria": "I",
@@ -4368,7 +4377,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "486",
+      "id": "487",
       "id_pzszach": "1268",
       "nazwisko_imie": "WILMIŃSKA Joanna",
       "tytul_kategoria": "II",
@@ -4377,7 +4386,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "487",
+      "id": "488",
       "id_pzszach": "1270",
       "nazwisko_imie": "WOJTCZAK Kazimierz",
       "tytul_kategoria": "I",
@@ -4386,7 +4395,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "488",
+      "id": "489",
       "id_pzszach": "1271",
       "nazwisko_imie": "ZAWADZKA Kamila",
       "tytul_kategoria": "I",
@@ -4395,7 +4404,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "489",
+      "id": "490",
       "id_pzszach": "1272",
       "nazwisko_imie": "ZIĘTEK Jerzy",
       "tytul_kategoria": "K",
@@ -4404,7 +4413,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "490",
+      "id": "491",
       "id_pzszach": "1274",
       "nazwisko_imie": "KOŁTUNIAK Renata",
       "tytul_kategoria": "I",
@@ -4413,7 +4422,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "491",
+      "id": "492",
       "id_pzszach": "1275",
       "nazwisko_imie": "MAZIEC Piotr",
       "tytul_kategoria": "I",
@@ -4422,7 +4431,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "492",
+      "id": "493",
       "id_pzszach": "1279",
       "nazwisko_imie": "PACZĄTEK Tadeusz",
       "tytul_kategoria": "I",
@@ -4431,7 +4440,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "493",
+      "id": "494",
       "id_pzszach": "1284",
       "nazwisko_imie": "ZDANOWICZ Żaneta",
       "tytul_kategoria": "I",
@@ -4440,7 +4449,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "494",
+      "id": "495",
       "id_pzszach": "1285",
       "nazwisko_imie": "KULIK Arkadiusz",
       "tytul_kategoria": "II+",
@@ -4449,7 +4458,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "495",
+      "id": "496",
       "id_pzszach": "1288",
       "nazwisko_imie": "KARCZEWSKI Krzysztof",
       "tytul_kategoria": "II",
@@ -4458,7 +4467,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "496",
+      "id": "497",
       "id_pzszach": "1289",
       "nazwisko_imie": "PAWLAK Anna",
       "tytul_kategoria": "II",
@@ -4467,7 +4476,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "497",
+      "id": "498",
       "id_pzszach": "1293",
       "nazwisko_imie": "NOWACKI Damian",
       "tytul_kategoria": "II",
@@ -4476,7 +4485,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "498",
+      "id": "499",
       "id_pzszach": "1301",
       "nazwisko_imie": "SZAFRAN Jerzy",
       "tytul_kategoria": "I",
@@ -4485,21 +4494,12 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "499",
+      "id": "500",
       "id_pzszach": "1302",
       "nazwisko_imie": "ZAKRZEWSKI Wiesław",
       "tytul_kategoria": "I",
       "rank_fide": "0",
       "klub": "GZSN START Gorzów Wlkp.",
-      "wojewodztwo_zwiazek": "LB"
-    },
-    {
-      "id": "500",
-      "id_pzszach": "1314",
-      "nazwisko_imie": "JAGODZIŃSKI Tadeusz",
-      "tytul_kategoria": "I",
-      "rank_fide": "0",
-      "klub": "",
       "wojewodztwo_zwiazek": "LB"
     }
   ]

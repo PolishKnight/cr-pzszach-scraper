@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-05T10:03:11.766Z",
+  "createdAt": "2026-12-06T09:46:07.340Z",
   "totalRecords": 100,
   "data": [
     {
@@ -70,7 +70,7 @@
       "id_pzszach": "50017",
       "nazwisko_imie": "ALIAUDZIN Mikołaj",
       "tytul_kategoria": "IM",
-      "rank_fide": "2356",
+      "rank_fide": "2357",
       "klub": "HARCOWNIK Zielona Góra",
       "wojewodztwo_zwiazek": "LB"
     },
@@ -832,6 +832,15 @@
     },
     {
       "id": "93",
+      "id_pzszach": "125218",
+      "nazwisko_imie": "MATYSIAK Szymon",
+      "tytul_kategoria": "I+",
+      "rank_fide": "1955",
+      "klub": "KSz ODRODZENIE Kożuchów",
+      "wojewodztwo_zwiazek": "LB"
+    },
+    {
+      "id": "94",
       "id_pzszach": "24193",
       "nazwisko_imie": "GAJDECKI Ryszard",
       "tytul_kategoria": "II+",
@@ -840,7 +849,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "94",
+      "id": "95",
       "id_pzszach": "25635",
       "nazwisko_imie": "SZYMAŃSKI Jarosław",
       "tytul_kategoria": "II",
@@ -849,7 +858,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "95",
+      "id": "96",
       "id_pzszach": "1280",
       "nazwisko_imie": "STAŃKOWSKI Aleksander",
       "tytul_kategoria": "I++",
@@ -858,7 +867,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "96",
+      "id": "97",
       "id_pzszach": "1422",
       "nazwisko_imie": "PIEKAŁKIEWICZ Leon",
       "tytul_kategoria": "I",
@@ -867,7 +876,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "97",
+      "id": "98",
       "id_pzszach": "1394",
       "nazwisko_imie": "MAŁECKI Eugeniusz",
       "tytul_kategoria": "I++",
@@ -876,7 +885,7 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "98",
+      "id": "99",
       "id_pzszach": "7867",
       "nazwisko_imie": "MISZTELA Michał",
       "tytul_kategoria": "II",
@@ -885,21 +894,12 @@
       "wojewodztwo_zwiazek": "LB"
     },
     {
-      "id": "99",
+      "id": "100",
       "id_pzszach": "94620",
       "nazwisko_imie": "MATACZYNA Aleksandra",
       "tytul_kategoria": "WCM",
       "rank_fide": "1944",
       "klub": "KSz Stilon Gorzów Wlkp.",
-      "wojewodztwo_zwiazek": "LB"
-    },
-    {
-      "id": "100",
-      "id_pzszach": "6965",
-      "nazwisko_imie": "GĄBKA Paweł",
-      "tytul_kategoria": "I+",
-      "rank_fide": "1941",
-      "klub": "S.I.S.G. OBRA-WARTA",
       "wojewodztwo_zwiazek": "LB"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-01T18:28:09.472Z",
+  "createdAt": "2026-12-06T09:46:19.534Z",
   "totalRecords": 100,
   "data": [
     {
@@ -34,7 +34,7 @@
       "id_pzszach": "5739",
       "nazwisko_imie": "HEBERLA Bartłomiej",
       "tytul_kategoria": "GM",
-      "rank_fide": "2500",
+      "rank_fide": "2497",
       "klub": "UKS TWIERDZA Mokotów",
       "wojewodztwo_zwiazek": "MA"
     },
@@ -43,7 +43,7 @@
       "id_pzszach": "4353",
       "nazwisko_imie": "NASUTA Grzegorz",
       "tytul_kategoria": "GM",
-      "rank_fide": "2487",
+      "rank_fide": "2490",
       "klub": "UKS TWIERDZA Mokotów",
       "wojewodztwo_zwiazek": "MA"
     },
@@ -61,7 +61,7 @@
       "id_pzszach": "5807",
       "nazwisko_imie": "KLEKOWSKI Maciej",
       "tytul_kategoria": "GM",
-      "rank_fide": "2470",
+      "rank_fide": "2474",
       "klub": "ZUGZWANG Radom",
       "wojewodztwo_zwiazek": "MA"
     },
@@ -79,7 +79,7 @@
       "id_pzszach": "5551",
       "nazwisko_imie": "ANTONIEWSKI Rafał",
       "tytul_kategoria": "GM",
-      "rank_fide": "2454",
+      "rank_fide": "2453",
       "klub": "LKS WRZOS Międzyborów",
       "wojewodztwo_zwiazek": "MA"
     },
@@ -88,7 +88,7 @@
       "id_pzszach": "2009",
       "nazwisko_imie": "CYBOROWSKI Łukasz",
       "tytul_kategoria": "GM",
-      "rank_fide": "2439",
+      "rank_fide": "2440",
       "klub": "LKS WRZOS Międzyborów",
       "wojewodztwo_zwiazek": "MA"
     },
@@ -97,7 +97,7 @@
       "id_pzszach": "506",
       "nazwisko_imie": "CUKROWSKI Filip",
       "tytul_kategoria": "IM",
-      "rank_fide": "2401",
+      "rank_fide": "2400",
       "klub": "UKS SPARTA Białołęka",
       "wojewodztwo_zwiazek": "MA"
     },
@@ -139,6 +139,15 @@
     },
     {
       "id": "16",
+      "id_pzszach": "7481",
+      "nazwisko_imie": "KULON Klaudia",
+      "tytul_kategoria": "IM",
+      "rank_fide": "2392",
+      "klub": "KS Gambit Niedźwiedzia",
+      "wojewodztwo_zwiazek": "MA"
+    },
+    {
+      "id": "17",
       "id_pzszach": "4855",
       "nazwisko_imie": "SZNAPIK Aleksander",
       "tytul_kategoria": "IM",
@@ -147,7 +156,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "17",
+      "id": "18",
       "id_pzszach": "26451",
       "nazwisko_imie": "KOWALSKI Igor",
       "tytul_kategoria": "IM",
@@ -156,7 +165,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "18",
+      "id": "19",
       "id_pzszach": "34071",
       "nazwisko_imie": "PACAN-MILEJ Kosma",
       "tytul_kategoria": "IM",
@@ -165,7 +174,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "19",
+      "id": "20",
       "id_pzszach": "4388",
       "nazwisko_imie": "SZYMAŃSKI Marcin",
       "tytul_kategoria": "IM",
@@ -174,21 +183,12 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "20",
-      "id_pzszach": "17073",
-      "nazwisko_imie": "EGGINK Ryszard",
-      "tytul_kategoria": "FM",
-      "rank_fide": "2387",
-      "klub": "UKS ŁADY Raszyn",
-      "wojewodztwo_zwiazek": "MA"
-    },
-    {
       "id": "21",
-      "id_pzszach": "7481",
-      "nazwisko_imie": "KULON Klaudia",
-      "tytul_kategoria": "IM",
-      "rank_fide": "2385",
-      "klub": "KS Gambit Niedźwiedzia",
+      "id_pzszach": "46732",
+      "nazwisko_imie": "KOZIOROWICZ Michał",
+      "tytul_kategoria": "FM",
+      "rank_fide": "2383",
+      "klub": "UKS TWIERDZA Mokotów",
       "wojewodztwo_zwiazek": "MA"
     },
     {
@@ -214,7 +214,7 @@
       "id_pzszach": "17319",
       "nazwisko_imie": "PASZEWSKI Mateusz",
       "tytul_kategoria": "IM",
-      "rank_fide": "2379",
+      "rank_fide": "2378",
       "klub": "UKS SPARTA Białołęka",
       "wojewodztwo_zwiazek": "MA"
     },
@@ -229,20 +229,20 @@
     },
     {
       "id": "26",
-      "id_pzszach": "46732",
-      "nazwisko_imie": "KOZIOROWICZ Michał",
-      "tytul_kategoria": "FM",
-      "rank_fide": "2377",
-      "klub": "UKS TWIERDZA Mokotów",
-      "wojewodztwo_zwiazek": "MA"
-    },
-    {
-      "id": "27",
       "id_pzszach": "2186",
       "nazwisko_imie": "NGUYEN Piotr",
       "tytul_kategoria": "IM",
       "rank_fide": "2376",
       "klub": "KSz Hetman Płock",
+      "wojewodztwo_zwiazek": "MA"
+    },
+    {
+      "id": "27",
+      "id_pzszach": "17073",
+      "nazwisko_imie": "EGGINK Ryszard",
+      "tytul_kategoria": "FM",
+      "rank_fide": "2372",
+      "klub": "UKS ŁADY Raszyn",
       "wojewodztwo_zwiazek": "MA"
     },
     {
@@ -265,20 +265,20 @@
     },
     {
       "id": "30",
+      "id_pzszach": "2859",
+      "nazwisko_imie": "NURKIEWICZ Maciej",
+      "tytul_kategoria": "IM",
+      "rank_fide": "2354",
+      "klub": "LKS WRZOS Międzyborów",
+      "wojewodztwo_zwiazek": "MA"
+    },
+    {
+      "id": "31",
       "id_pzszach": "1190",
       "nazwisko_imie": "VOLOSHIN Leon",
       "tytul_kategoria": "GM",
       "rank_fide": "2351",
       "klub": "KSz SKOCZEK TROJAŃSKI",
-      "wojewodztwo_zwiazek": "MA"
-    },
-    {
-      "id": "31",
-      "id_pzszach": "2859",
-      "nazwisko_imie": "NURKIEWICZ Maciej",
-      "tytul_kategoria": "IM",
-      "rank_fide": "2349",
-      "klub": "LKS WRZOS Międzyborów",
       "wojewodztwo_zwiazek": "MA"
     },
     {
@@ -400,6 +400,15 @@
     },
     {
       "id": "45",
+      "id_pzszach": "17034",
+      "nazwisko_imie": "CHOMCZYK Marek",
+      "tytul_kategoria": "FM",
+      "rank_fide": "2317",
+      "klub": "KSz ZUGZWANG Warszawa",
+      "wojewodztwo_zwiazek": "MA"
+    },
+    {
+      "id": "46",
       "id_pzszach": "33850",
       "nazwisko_imie": "CHYLEWSKI Patryk",
       "tytul_kategoria": "IM",
@@ -408,7 +417,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "46",
+      "id": "47",
       "id_pzszach": "2282",
       "nazwisko_imie": "GIERUSZYŃSKI Jerzy",
       "tytul_kategoria": "K",
@@ -417,21 +426,12 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "47",
+      "id": "48",
       "id_pzszach": "2660",
       "nazwisko_imie": "GDAŃSKI Przemysław",
       "tytul_kategoria": "FM",
       "rank_fide": "2310",
       "klub": "",
-      "wojewodztwo_zwiazek": "MA"
-    },
-    {
-      "id": "48",
-      "id_pzszach": "17034",
-      "nazwisko_imie": "CHOMCZYK Marek",
-      "tytul_kategoria": "FM",
-      "rank_fide": "2310",
-      "klub": "KSz ZUGZWANG Warszawa",
       "wojewodztwo_zwiazek": "MA"
     },
     {
@@ -511,7 +511,7 @@
       "id_pzszach": "2672",
       "nazwisko_imie": "GRABARCZYK Mirosław",
       "tytul_kategoria": "GM",
-      "rank_fide": "2281",
+      "rank_fide": "2285",
       "klub": "KSz Hetman Płock",
       "wojewodztwo_zwiazek": "MA"
     },
@@ -553,6 +553,15 @@
     },
     {
       "id": "62",
+      "id_pzszach": "50215",
+      "nazwisko_imie": "ĆWIEK Ryszard",
+      "tytul_kategoria": "CM",
+      "rank_fide": "2272",
+      "klub": "UKS TSz Zieloni Zielonka",
+      "wojewodztwo_zwiazek": "MA"
+    },
+    {
+      "id": "63",
       "id_pzszach": "2570",
       "nazwisko_imie": "BARTEL Michał",
       "tytul_kategoria": "FM",
@@ -561,7 +570,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "63",
+      "id": "64",
       "id_pzszach": "2992",
       "nazwisko_imie": "SZWIER Eugeniusz",
       "tytul_kategoria": "K++",
@@ -570,30 +579,21 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "64",
+      "id": "65",
       "id_pzszach": "64345",
       "nazwisko_imie": "BARTODZIEJ Bartosz",
       "tytul_kategoria": "FM",
-      "rank_fide": "2268",
+      "rank_fide": "2269",
       "klub": "KSz POLONIA Warszawa",
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "65",
+      "id": "66",
       "id_pzszach": "159",
       "nazwisko_imie": "BEBEL Arkadiusz",
       "tytul_kategoria": "FM",
       "rank_fide": "2267",
       "klub": "FWCI KS Mogalo Warszawa",
-      "wojewodztwo_zwiazek": "MA"
-    },
-    {
-      "id": "66",
-      "id_pzszach": "17133",
-      "nazwisko_imie": "KARWOWSKI Kacper",
-      "tytul_kategoria": "FM",
-      "rank_fide": "2267",
-      "klub": "UKS SPARTA Białołęka",
       "wojewodztwo_zwiazek": "MA"
     },
     {
@@ -670,6 +670,24 @@
     },
     {
       "id": "75",
+      "id_pzszach": "27314",
+      "nazwisko_imie": "RUDZIŃSKA Michalina",
+      "tytul_kategoria": "WGM",
+      "rank_fide": "2250",
+      "klub": "KS Gambit Niedźwiedzia",
+      "wojewodztwo_zwiazek": "MA"
+    },
+    {
+      "id": "76",
+      "id_pzszach": "17133",
+      "nazwisko_imie": "KARWOWSKI Kacper",
+      "tytul_kategoria": "FM",
+      "rank_fide": "2248",
+      "klub": "UKS SPARTA Białołęka",
+      "wojewodztwo_zwiazek": "MA"
+    },
+    {
+      "id": "77",
       "id_pzszach": "2568",
       "nazwisko_imie": "BARTEL Marek",
       "tytul_kategoria": "K",
@@ -678,7 +696,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "76",
+      "id": "78",
       "id_pzszach": "2677",
       "nazwisko_imie": "GRYCIUK Wojciech",
       "tytul_kategoria": "K",
@@ -687,7 +705,16 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "77",
+      "id": "79",
+      "id_pzszach": "81472",
+      "nazwisko_imie": "RUTKOWSKI Feliks",
+      "tytul_kategoria": "K",
+      "rank_fide": "2245",
+      "klub": "KS LAURA Chylice",
+      "wojewodztwo_zwiazek": "MA"
+    },
+    {
+      "id": "80",
       "id_pzszach": "6929",
       "nazwisko_imie": "DELEKTA Piotr",
       "tytul_kategoria": "FM",
@@ -696,7 +723,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "78",
+      "id": "81",
       "id_pzszach": "2852",
       "nazwisko_imie": "MYĆ Marcin",
       "tytul_kategoria": "M",
@@ -705,16 +732,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "79",
-      "id_pzszach": "50215",
-      "nazwisko_imie": "ĆWIEK Ryszard",
-      "tytul_kategoria": "CM",
-      "rank_fide": "2238",
-      "klub": "UKS TSz Zieloni Zielonka",
-      "wojewodztwo_zwiazek": "MA"
-    },
-    {
-      "id": "80",
+      "id": "82",
       "id_pzszach": "1009",
       "nazwisko_imie": "KOS Paweł",
       "tytul_kategoria": "K",
@@ -723,7 +741,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "81",
+      "id": "83",
       "id_pzszach": "7502",
       "nazwisko_imie": "MICKIEWICZ Piotr",
       "tytul_kategoria": "M",
@@ -732,7 +750,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "82",
+      "id": "84",
       "id_pzszach": "2322",
       "nazwisko_imie": "PAĆKO-MOLĘCKI Krzysztof",
       "tytul_kategoria": "K",
@@ -741,16 +759,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "83",
-      "id_pzszach": "27314",
-      "nazwisko_imie": "RUDZIŃSKA Michalina",
-      "tytul_kategoria": "WGM",
-      "rank_fide": "2228",
-      "klub": "KS Gambit Niedźwiedzia",
-      "wojewodztwo_zwiazek": "MA"
-    },
-    {
-      "id": "84",
+      "id": "85",
       "id_pzszach": "2679",
       "nazwisko_imie": "GRZELAK Rafał",
       "tytul_kategoria": "K",
@@ -759,7 +768,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "85",
+      "id": "86",
       "id_pzszach": "2743",
       "nazwisko_imie": "KOPCZYŃSKI Michał",
       "tytul_kategoria": "CM",
@@ -768,7 +777,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "86",
+      "id": "87",
       "id_pzszach": "2805",
       "nazwisko_imie": "LIPIŃSKI Andrzej",
       "tytul_kategoria": "K",
@@ -777,7 +786,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "87",
+      "id": "88",
       "id_pzszach": "2561",
       "nazwisko_imie": "BABIK Tomasz",
       "tytul_kategoria": "K",
@@ -786,7 +795,16 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "88",
+      "id": "89",
+      "id_pzszach": "67340",
+      "nazwisko_imie": "JANECZKO Jakub",
+      "tytul_kategoria": "M",
+      "rank_fide": "2223",
+      "klub": "UKS CZTERNASTKA Warszawa",
+      "wojewodztwo_zwiazek": "MA"
+    },
+    {
+      "id": "90",
       "id_pzszach": "155807",
       "nazwisko_imie": "SIAGODNIK Anton",
       "tytul_kategoria": "FM",
@@ -795,7 +813,25 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "89",
+      "id": "91",
+      "id_pzszach": "128260",
+      "nazwisko_imie": "SIENNICKI Ludwik",
+      "tytul_kategoria": "K",
+      "rank_fide": "2221",
+      "klub": "KSz Król Batory Otwock",
+      "wojewodztwo_zwiazek": "MA"
+    },
+    {
+      "id": "92",
+      "id_pzszach": "2889",
+      "nazwisko_imie": "PAZDERSKI Ziemowit",
+      "tytul_kategoria": "K+",
+      "rank_fide": "2220",
+      "klub": "UKS TSz Zieloni Zielonka",
+      "wojewodztwo_zwiazek": "MA"
+    },
+    {
+      "id": "93",
       "id_pzszach": "4363",
       "nazwisko_imie": "BARTEL Marta",
       "tytul_kategoria": "WGM",
@@ -804,7 +840,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "90",
+      "id": "94",
       "id_pzszach": "2657",
       "nazwisko_imie": "GAWLIŃSKI Michał",
       "tytul_kategoria": "K",
@@ -813,7 +849,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "91",
+      "id": "95",
       "id_pzszach": "2768",
       "nazwisko_imie": "KRAUZE Dariusz",
       "tytul_kategoria": "K",
@@ -822,7 +858,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "92",
+      "id": "96",
       "id_pzszach": "2995",
       "nazwisko_imie": "SZYMAŃSKI Andrzej",
       "tytul_kategoria": "CM",
@@ -831,7 +867,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "93",
+      "id": "97",
       "id_pzszach": "3030",
       "nazwisko_imie": "ZAKRZEWSKI Marcin",
       "tytul_kategoria": "I+",
@@ -840,7 +876,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "94",
+      "id": "98",
       "id_pzszach": "23209",
       "nazwisko_imie": "SULIBORSKI Jakub",
       "tytul_kategoria": "K",
@@ -849,7 +885,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "95",
+      "id": "99",
       "id_pzszach": "3191",
       "nazwisko_imie": "DUMAŃSKI Aleksander",
       "tytul_kategoria": "K",
@@ -858,48 +894,12 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "96",
+      "id": "100",
       "id_pzszach": "25375",
       "nazwisko_imie": "WINIARSKI Mikołaj",
       "tytul_kategoria": "FM",
       "rank_fide": "2213",
       "klub": "KS LAURA Chylice",
-      "wojewodztwo_zwiazek": "MA"
-    },
-    {
-      "id": "97",
-      "id_pzszach": "138199",
-      "nazwisko_imie": "SILICH Yahor",
-      "tytul_kategoria": "FM",
-      "rank_fide": "2211",
-      "klub": "",
-      "wojewodztwo_zwiazek": "MA"
-    },
-    {
-      "id": "98",
-      "id_pzszach": "2621",
-      "nazwisko_imie": "DESZCZYŃSKI Adam",
-      "tytul_kategoria": "M",
-      "rank_fide": "2210",
-      "klub": "",
-      "wojewodztwo_zwiazek": "MA"
-    },
-    {
-      "id": "99",
-      "id_pzszach": "107458",
-      "nazwisko_imie": "FUKS Serhij",
-      "tytul_kategoria": "CM",
-      "rank_fide": "2210",
-      "klub": "",
-      "wojewodztwo_zwiazek": "MA"
-    },
-    {
-      "id": "100",
-      "id_pzszach": "2889",
-      "nazwisko_imie": "PAZDERSKI Ziemowit",
-      "tytul_kategoria": "K+",
-      "rank_fide": "2209",
-      "klub": "UKS TSz Zieloni Zielonka",
       "wojewodztwo_zwiazek": "MA"
     }
   ]
