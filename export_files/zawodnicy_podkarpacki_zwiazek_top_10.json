@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-01T18:28:22.730Z",
+  "createdAt": "2026-12-07T10:53:12.650Z",
   "totalRecords": 10,
   "data": [
     {
@@ -34,7 +34,7 @@
       "id_pzszach": "2736",
       "nazwisko_imie": "KEMPIŃSKI Robert",
       "tytul_kategoria": "GM",
-      "rank_fide": "2507",
+      "rank_fide": "2502",
       "klub": "KSz OZ Rzeszów",
       "wojewodztwo_zwiazek": "PK"
     },
@@ -43,7 +43,7 @@
       "id_pzszach": "30627",
       "nazwisko_imie": "FUS Jakub",
       "tytul_kategoria": "IM",
-      "rank_fide": "2452",
+      "rank_fide": "2455",
       "klub": "KSz OZ Rzeszów",
       "wojewodztwo_zwiazek": "PK"
     },
@@ -60,22 +60,13 @@
       "id": "7",
       "id_pzszach": "43029",
       "nazwisko_imie": "CZERNEK Tymon",
-      "tytul_kategoria": "FM",
+      "tytul_kategoria": "IM",
       "rank_fide": "2432",
       "klub": "LKSz GCKiP Czarna",
       "wojewodztwo_zwiazek": "PK"
     },
     {
       "id": "8",
-      "id_pzszach": "68423",
-      "nazwisko_imie": "ZIELONKA Adam",
-      "tytul_kategoria": "IM",
-      "rank_fide": "2406",
-      "klub": "KSz OZ Rzeszów",
-      "wojewodztwo_zwiazek": "PK"
-    },
-    {
-      "id": "9",
       "id_pzszach": "45824",
       "nazwisko_imie": "TURSKI Bartłomiej",
       "tytul_kategoria": "FM",
@@ -84,12 +75,21 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "10",
+      "id": "9",
       "id_pzszach": "87285",
       "nazwisko_imie": "RADZIMSKI Antoni",
       "tytul_kategoria": "IM",
-      "rank_fide": "2392",
+      "rank_fide": "2395",
       "klub": "LKSz GCKiP Czarna",
+      "wojewodztwo_zwiazek": "PK"
+    },
+    {
+      "id": "10",
+      "id_pzszach": "68423",
+      "nazwisko_imie": "ZIELONKA Adam",
+      "tytul_kategoria": "IM",
+      "rank_fide": "2385",
+      "klub": "KSz OZ Rzeszów",
       "wojewodztwo_zwiazek": "PK"
     }
   ]

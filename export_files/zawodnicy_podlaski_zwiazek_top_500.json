@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-01T18:28:27.484Z",
+  "createdAt": "2026-12-07T10:53:17.420Z",
   "totalRecords": 500,
   "data": [
     {
@@ -16,7 +16,7 @@
       "id_pzszach": "2834",
       "nazwisko_imie": "MARKOWSKI Tomasz",
       "tytul_kategoria": "GM",
-      "rank_fide": "2475",
+      "rank_fide": "2466",
       "klub": "MUKS STOCZEK 45 Białystok",
       "wojewodztwo_zwiazek": "PL"
     },
@@ -34,30 +34,21 @@
       "id_pzszach": "51610",
       "nazwisko_imie": "KAROLCZUK Iwo",
       "tytul_kategoria": "IM",
-      "rank_fide": "2389",
+      "rank_fide": "2375",
       "klub": "MUKS STOCZEK 45 Białystok",
       "wojewodztwo_zwiazek": "PL"
     },
     {
       "id": "5",
-      "id_pzszach": "74620",
-      "nazwisko_imie": "TERKIEWICZ Bruno",
-      "tytul_kategoria": "CM",
-      "rank_fide": "2353",
-      "klub": "MUKS STOCZEK 45 Białystok",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "6",
-      "id_pzszach": "79030",
-      "nazwisko_imie": "BUTKIEWICZ Jan",
+      "id_pzszach": "68948",
+      "nazwisko_imie": "JASIULEWICZ Dawid",
       "tytul_kategoria": "FM",
-      "rank_fide": "2350",
+      "rank_fide": "2358",
       "klub": "KSz HAŃCZA Suwałki",
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "7",
+      "id": "6",
       "id_pzszach": "4322",
       "nazwisko_imie": "JAKUBOWSKI Maciej",
       "tytul_kategoria": "FM",
@@ -66,12 +57,21 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "8",
+      "id": "7",
       "id_pzszach": "4359",
       "nazwisko_imie": "OSTROWSKI Leszek",
       "tytul_kategoria": "IM",
       "rank_fide": "2335",
       "klub": "",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "8",
+      "id_pzszach": "74620",
+      "nazwisko_imie": "TERKIEWICZ Bruno",
+      "tytul_kategoria": "CM",
+      "rank_fide": "2331",
+      "klub": "MUKS STOCZEK 45 Białystok",
       "wojewodztwo_zwiazek": "PL"
     },
     {
@@ -85,6 +85,15 @@
     },
     {
       "id": "10",
+      "id_pzszach": "79030",
+      "nazwisko_imie": "BUTKIEWICZ Jan",
+      "tytul_kategoria": "FM",
+      "rank_fide": "2302",
+      "klub": "KSz HAŃCZA Suwałki",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "11",
       "id_pzszach": "4307",
       "nazwisko_imie": "DRZEMICKI Dariusz",
       "tytul_kategoria": "M",
@@ -93,7 +102,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "11",
+      "id": "12",
       "id_pzszach": "4334",
       "nazwisko_imie": "KOŚCIUK Jan",
       "tytul_kategoria": "K",
@@ -102,7 +111,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "12",
+      "id": "13",
       "id_pzszach": "4192",
       "nazwisko_imie": "SPIRYDONSKI Michal",
       "tytul_kategoria": "K",
@@ -111,7 +120,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "13",
+      "id": "14",
       "id_pzszach": "73484",
       "nazwisko_imie": "CHISZKO Oskar",
       "tytul_kategoria": "FM",
@@ -120,7 +129,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "14",
+      "id": "15",
       "id_pzszach": "17280",
       "nazwisko_imie": "SOCHACKI Wojtek",
       "tytul_kategoria": "",
@@ -129,7 +138,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "15",
+      "id": "16",
       "id_pzszach": "4369",
       "nazwisko_imie": "ROSZKOWSKI Rafał",
       "tytul_kategoria": "K",
@@ -138,7 +147,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "16",
+      "id": "17",
+      "id_pzszach": "74435",
+      "nazwisko_imie": "REKUĆ Patryk",
+      "tytul_kategoria": "FM",
+      "rank_fide": "2266",
+      "klub": "MUKS STOCZEK 45 Białystok",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "18",
       "id_pzszach": "81763",
       "nazwisko_imie": "OBRYCKI Tomasz",
       "tytul_kategoria": "CM",
@@ -147,7 +165,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "17",
+      "id": "19",
+      "id_pzszach": "54487",
+      "nazwisko_imie": "BACKIEL Hubert",
+      "tytul_kategoria": "K",
+      "rank_fide": "2259",
+      "klub": "MUKS STOCZEK 45 Białystok",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "20",
       "id_pzszach": "4282",
       "nazwisko_imie": "ANUSZKIEWICZ Konrad",
       "tytul_kategoria": "K",
@@ -156,7 +183,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "18",
+      "id": "21",
       "id_pzszach": "4326",
       "nazwisko_imie": "KAMINSKI Viktor",
       "tytul_kategoria": "I",
@@ -165,7 +192,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "19",
+      "id": "22",
       "id_pzszach": "4351",
       "nazwisko_imie": "MORCHAT Mirosław",
       "tytul_kategoria": "K",
@@ -174,7 +201,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "20",
+      "id": "23",
       "id_pzszach": "4284",
       "nazwisko_imie": "BATRUCH Kazimierz",
       "tytul_kategoria": "K",
@@ -183,39 +210,12 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "21",
-      "id_pzszach": "68948",
-      "nazwisko_imie": "JASIULEWICZ Dawid",
-      "tytul_kategoria": "FM",
-      "rank_fide": "2243",
-      "klub": "KSz HAŃCZA Suwałki",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "22",
-      "id_pzszach": "54487",
-      "nazwisko_imie": "BACKIEL Hubert",
-      "tytul_kategoria": "K",
-      "rank_fide": "2240",
-      "klub": "MUKS STOCZEK 45 Białystok",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "23",
+      "id": "24",
       "id_pzszach": "4346",
       "nazwisko_imie": "ŁAPIŃSKI Krzysztof",
       "tytul_kategoria": "K",
       "rank_fide": "2229",
       "klub": "",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "24",
-      "id_pzszach": "74435",
-      "nazwisko_imie": "REKUĆ Patryk",
-      "tytul_kategoria": "FM",
-      "rank_fide": "2225",
-      "klub": "MUKS STOCZEK 45 Białystok",
       "wojewodztwo_zwiazek": "PL"
     },
     {
@@ -274,6 +274,15 @@
     },
     {
       "id": "31",
+      "id_pzszach": "79034",
+      "nazwisko_imie": "SAWICKI Dorian",
+      "tytul_kategoria": "K",
+      "rank_fide": "2207",
+      "klub": "KSz HAŃCZA Suwałki",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "32",
       "id_pzszach": "56789",
       "nazwisko_imie": "KRÓL Jan",
       "tytul_kategoria": "K",
@@ -282,7 +291,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "32",
+      "id": "33",
+      "id_pzszach": "116117",
+      "nazwisko_imie": "OBUKHAVA Anastasiya",
+      "tytul_kategoria": "WFM",
+      "rank_fide": "2204",
+      "klub": "MUKS STOCZEK 45 Białystok",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "34",
       "id_pzszach": "4336",
       "nazwisko_imie": "KOSTYRA Stanisław",
       "tytul_kategoria": "IM",
@@ -291,7 +309,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "33",
+      "id": "35",
       "id_pzszach": "4161",
       "nazwisko_imie": "OLSZEWSKI Andrzej",
       "tytul_kategoria": "K",
@@ -300,7 +318,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "34",
+      "id": "36",
       "id_pzszach": "4335",
       "nazwisko_imie": "KOSMOWSKI Przemysław",
       "tytul_kategoria": "K",
@@ -309,7 +327,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "35",
+      "id": "37",
       "id_pzszach": "11443",
       "nazwisko_imie": "JAROCH Paweł",
       "tytul_kategoria": "K",
@@ -318,16 +336,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "36",
-      "id_pzszach": "79034",
-      "nazwisko_imie": "SAWICKI Dorian",
-      "tytul_kategoria": "K",
-      "rank_fide": "2150",
-      "klub": "KSz HAŃCZA Suwałki",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "37",
+      "id": "38",
       "id_pzszach": "4399",
       "nazwisko_imie": "WINSKI Łukasz",
       "tytul_kategoria": "K",
@@ -336,7 +345,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "38",
+      "id": "39",
+      "id_pzszach": "57038",
+      "nazwisko_imie": "SZCZOTKA Klara",
+      "tytul_kategoria": "WFM",
+      "rank_fide": "2137",
+      "klub": "MUKS STOCZEK 45 Białystok",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "40",
       "id_pzszach": "4182",
       "nazwisko_imie": "KLUSOWSKI Marek",
       "tytul_kategoria": "K",
@@ -345,7 +363,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "39",
+      "id": "41",
       "id_pzszach": "4344",
       "nazwisko_imie": "KWIATKOWSKI Maciej",
       "tytul_kategoria": "I++",
@@ -354,7 +372,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "40",
+      "id": "42",
       "id_pzszach": "126430",
       "nazwisko_imie": "SZUMIŃSKI Jakub",
       "tytul_kategoria": "K",
@@ -363,7 +381,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "41",
+      "id": "43",
+      "id_pzszach": "94628",
+      "nazwisko_imie": "BUKŁAHO Ignacy",
+      "tytul_kategoria": "K",
+      "rank_fide": "2115",
+      "klub": "MUKS STOCZEK 45 Białystok",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "44",
       "id_pzszach": "4279",
       "nazwisko_imie": "ALIJEV Boris",
       "tytul_kategoria": "II+",
@@ -372,16 +399,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "42",
-      "id_pzszach": "94628",
-      "nazwisko_imie": "BUKŁAHO Ignacy",
-      "tytul_kategoria": "K",
-      "rank_fide": "2104",
-      "klub": "MUKS STOCZEK 45 Białystok",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "43",
+      "id": "45",
       "id_pzszach": "65832",
       "nazwisko_imie": "PTASZYŃSKI Szymon",
       "tytul_kategoria": "K",
@@ -390,7 +408,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "44",
+      "id": "46",
       "id_pzszach": "4352",
       "nazwisko_imie": "NALIWAJKO Wojciech",
       "tytul_kategoria": "I++",
@@ -399,7 +417,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "45",
+      "id": "47",
       "id_pzszach": "4343",
       "nazwisko_imie": "KUJAWA Jacek",
       "tytul_kategoria": "I",
@@ -408,7 +426,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "46",
+      "id": "48",
       "id_pzszach": "4681",
       "nazwisko_imie": "ZDZIECHOWSKA Maja",
       "tytul_kategoria": "M",
@@ -417,7 +435,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "47",
+      "id": "49",
       "id_pzszach": "4281",
       "nazwisko_imie": "ANDREJCZUK Maciej",
       "tytul_kategoria": "I+",
@@ -426,7 +444,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "48",
+      "id": "50",
       "id_pzszach": "4394",
       "nazwisko_imie": "WALEWSKI Wojciech",
       "tytul_kategoria": "K",
@@ -435,7 +453,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "49",
+      "id": "51",
       "id_pzszach": "58857",
       "nazwisko_imie": "BOROWIK Wojciech",
       "tytul_kategoria": "CM",
@@ -444,7 +462,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "50",
+      "id": "52",
+      "id_pzszach": "84833",
+      "nazwisko_imie": "RACIS Weronika",
+      "tytul_kategoria": "K+",
+      "rank_fide": "2079",
+      "klub": "KSz HAŃCZA Suwałki",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "53",
       "id_pzszach": "4177",
       "nazwisko_imie": "HACKIEWICZ Wlodzimierz",
       "tytul_kategoria": "I",
@@ -453,7 +480,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "51",
+      "id": "54",
       "id_pzszach": "4341",
       "nazwisko_imie": "KOZŁOWSKI Tomasz",
       "tytul_kategoria": "I",
@@ -462,7 +489,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "52",
+      "id": "55",
       "id_pzszach": "70057",
       "nazwisko_imie": "RACIS Michał",
       "tytul_kategoria": "K",
@@ -471,7 +498,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "53",
+      "id": "56",
       "id_pzszach": "4156",
       "nazwisko_imie": "JABLONSKI Zenon",
       "tytul_kategoria": "K",
@@ -480,7 +507,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "54",
+      "id": "57",
       "id_pzszach": "36627",
       "nazwisko_imie": "KALINOWSKA Zuzanna",
       "tytul_kategoria": "WFM",
@@ -489,7 +516,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "55",
+      "id": "58",
       "id_pzszach": "28793",
       "nazwisko_imie": "KOZŁOWSKI Paweł",
       "tytul_kategoria": "K",
@@ -498,7 +525,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "56",
+      "id": "59",
       "id_pzszach": "4333",
       "nazwisko_imie": "KORECKI Lukasz",
       "tytul_kategoria": "I",
@@ -507,7 +534,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "57",
+      "id": "60",
       "id_pzszach": "4330",
       "nazwisko_imie": "KLIMASZEWSKI Dariusz",
       "tytul_kategoria": "FM",
@@ -516,7 +543,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "58",
+      "id": "61",
       "id_pzszach": "27319",
       "nazwisko_imie": "FILEWICZ Przemysław",
       "tytul_kategoria": "K",
@@ -525,25 +552,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "59",
-      "id_pzszach": "116117",
-      "nazwisko_imie": "OBUKHAVA Anastasiya",
-      "tytul_kategoria": "WFM",
-      "rank_fide": "2055",
-      "klub": "MUKS STOCZEK 45 Białystok",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "60",
-      "id_pzszach": "6368",
-      "nazwisko_imie": "CHOJNOWSKI Marcin",
-      "tytul_kategoria": "K+",
-      "rank_fide": "2050",
-      "klub": "MUKS STOCZEK 45 Białystok",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "61",
+      "id": "62",
       "id_pzszach": "21487",
       "nazwisko_imie": "KIOŁBASA Damian",
       "tytul_kategoria": "I++",
@@ -552,7 +561,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "62",
+      "id": "63",
       "id_pzszach": "4293",
       "nazwisko_imie": "BUKOWSKI Wojciech",
       "tytul_kategoria": "I+",
@@ -561,7 +570,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "63",
+      "id": "64",
       "id_pzszach": "4299",
       "nazwisko_imie": "CIOLEK Marcin",
       "tytul_kategoria": "I++",
@@ -570,7 +579,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "64",
+      "id": "65",
       "id_pzszach": "4201",
       "nazwisko_imie": "JANKOWSKI Zbigniew",
       "tytul_kategoria": "I",
@@ -579,7 +588,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "65",
+      "id": "66",
       "id_pzszach": "21271",
       "nazwisko_imie": "HASANOV Sahib",
       "tytul_kategoria": "II+",
@@ -588,21 +597,12 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "66",
+      "id": "67",
       "id_pzszach": "4301",
       "nazwisko_imie": "CYLUK Krzysztof",
       "tytul_kategoria": "I",
       "rank_fide": "2035",
       "klub": "",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "67",
-      "id_pzszach": "57038",
-      "nazwisko_imie": "SZCZOTKA Klara",
-      "tytul_kategoria": "WFM",
-      "rank_fide": "2034",
-      "klub": "MUKS STOCZEK 45 Białystok",
       "wojewodztwo_zwiazek": "PL"
     },
     {
@@ -625,11 +625,11 @@
     },
     {
       "id": "70",
-      "id_pzszach": "84833",
-      "nazwisko_imie": "RACIS Weronika",
+      "id_pzszach": "6368",
+      "nazwisko_imie": "CHOJNOWSKI Marcin",
       "tytul_kategoria": "K+",
-      "rank_fide": "2024",
-      "klub": "KSz HAŃCZA Suwałki",
+      "rank_fide": "2030",
+      "klub": "MUKS STOCZEK 45 Białystok",
       "wojewodztwo_zwiazek": "PL"
     },
     {
@@ -724,6 +724,15 @@
     },
     {
       "id": "81",
+      "id_pzszach": "22847",
+      "nazwisko_imie": "SZALKO Maciej",
+      "tytul_kategoria": "I++",
+      "rank_fide": "1988",
+      "klub": "MUKS STOCZEK 45 Białystok",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "82",
       "id_pzszach": "90881",
       "nazwisko_imie": "WNOROWSKI Wiktor",
       "tytul_kategoria": "I+",
@@ -732,21 +741,12 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "82",
+      "id": "83",
       "id_pzszach": "9835",
       "nazwisko_imie": "MAKSIMIUK Jaroslaw",
       "tytul_kategoria": "I",
       "rank_fide": "1986",
       "klub": "",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "83",
-      "id_pzszach": "22847",
-      "nazwisko_imie": "SZALKO Maciej",
-      "tytul_kategoria": "I++",
-      "rank_fide": "1984",
-      "klub": "MUKS STOCZEK 45 Białystok",
       "wojewodztwo_zwiazek": "PL"
     },
     {
@@ -1066,15 +1066,6 @@
     },
     {
       "id": "119",
-      "id_pzszach": "22360",
-      "nazwisko_imie": "KAMIŃSKI Maciej",
-      "tytul_kategoria": "I++",
-      "rank_fide": "1907",
-      "klub": "MUKS STOCZEK 45 Białystok",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "120",
       "id_pzszach": "22426",
       "nazwisko_imie": "PYTEL Przemysław",
       "tytul_kategoria": "I",
@@ -1083,7 +1074,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "121",
+      "id": "120",
       "id_pzszach": "75741",
       "nazwisko_imie": "WASILUK Mateusz",
       "tytul_kategoria": "I",
@@ -1092,16 +1083,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "122",
-      "id_pzszach": "73556",
-      "nazwisko_imie": "PIEKUTOWSKA Lena",
-      "tytul_kategoria": "I++",
-      "rank_fide": "1899",
-      "klub": "MUKS STOCZEK 45 Białystok",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "123",
+      "id": "121",
       "id_pzszach": "9809",
       "nazwisko_imie": "JAŚKIEWICZ Kamila",
       "tytul_kategoria": "I++",
@@ -1110,7 +1092,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "124",
+      "id": "122",
       "id_pzszach": "4376",
       "nazwisko_imie": "SIELIWONIK Piotr",
       "tytul_kategoria": "I",
@@ -1119,7 +1101,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "125",
+      "id": "123",
       "id_pzszach": "4146",
       "nazwisko_imie": "KONOPKO Łukasz",
       "tytul_kategoria": "II+",
@@ -1128,7 +1110,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "126",
+      "id": "124",
       "id_pzszach": "4298",
       "nazwisko_imie": "CHILKIEWICZ Jan",
       "tytul_kategoria": "I",
@@ -1137,7 +1119,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "127",
+      "id": "125",
+      "id_pzszach": "22360",
+      "nazwisko_imie": "KAMIŃSKI Maciej",
+      "tytul_kategoria": "I++",
+      "rank_fide": "1892",
+      "klub": "MUKS STOCZEK 45 Białystok",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "126",
       "id_pzszach": "4207",
       "nazwisko_imie": "OBIEDZIŃSKI Piotr",
       "tytul_kategoria": "I",
@@ -1146,7 +1137,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "128",
+      "id": "127",
       "id_pzszach": "4277",
       "nazwisko_imie": "RANT Marcin",
       "tytul_kategoria": "II",
@@ -1155,7 +1146,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "129",
+      "id": "128",
       "id_pzszach": "4234",
       "nazwisko_imie": "CHILKIEWICZ Marek",
       "tytul_kategoria": "II",
@@ -1164,7 +1155,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "130",
+      "id": "129",
       "id_pzszach": "4139",
       "nazwisko_imie": "KOZŁOWSKI Bogdan",
       "tytul_kategoria": "I++",
@@ -1173,7 +1164,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "131",
+      "id": "130",
       "id_pzszach": "20869",
       "nazwisko_imie": "TYLENDA Krzysztof",
       "tytul_kategoria": "I",
@@ -1182,7 +1173,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "132",
+      "id": "131",
       "id_pzszach": "4355",
       "nazwisko_imie": "OBIEDZIŃSKI Paweł",
       "tytul_kategoria": "I++",
@@ -1191,7 +1182,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "133",
+      "id": "132",
       "id_pzszach": "45352",
       "nazwisko_imie": "KOPEĆ Norbert",
       "tytul_kategoria": "I",
@@ -1200,7 +1191,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "134",
+      "id": "133",
       "id_pzszach": "10509",
       "nazwisko_imie": "MURAWKO Julia",
       "tytul_kategoria": "I++",
@@ -1209,7 +1200,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "135",
+      "id": "134",
       "id_pzszach": "67228",
       "nazwisko_imie": "JASZCZUK Piotr",
       "tytul_kategoria": "I+",
@@ -1218,7 +1209,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "136",
+      "id": "135",
       "id_pzszach": "10816",
       "nazwisko_imie": "ZOCH Tomasz",
       "tytul_kategoria": "I",
@@ -1227,7 +1218,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "137",
+      "id": "136",
       "id_pzszach": "61220",
       "nazwisko_imie": "POJAWA Jakub",
       "tytul_kategoria": "I",
@@ -1236,7 +1227,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "138",
+      "id": "137",
       "id_pzszach": "4278",
       "nazwisko_imie": "RANT Paweł",
       "tytul_kategoria": "I",
@@ -1245,12 +1236,21 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "139",
+      "id": "138",
       "id_pzszach": "61236",
       "nazwisko_imie": "PIECZULIS Hubert",
       "tytul_kategoria": "I",
       "rank_fide": "1865",
       "klub": "Klub Szachowy Jaćwież Suwałki",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "139",
+      "id_pzszach": "73556",
+      "nazwisko_imie": "PIEKUTOWSKA Lena",
+      "tytul_kategoria": "I++",
+      "rank_fide": "1865",
+      "klub": "MUKS STOCZEK 45 Białystok",
       "wojewodztwo_zwiazek": "PL"
     },
     {
@@ -1313,7 +1313,7 @@
       "nazwisko_imie": "BARTOSZEWICZ Marcin",
       "tytul_kategoria": "I++",
       "rank_fide": "1856",
-      "klub": "UKS Augustovia Augustów",
+      "klub": "KS Zaszachowani",
       "wojewodztwo_zwiazek": "PL"
     },
     {
@@ -1534,6 +1534,24 @@
     },
     {
       "id": "171",
+      "id_pzszach": "93985",
+      "nazwisko_imie": "SMÓŁKO Piotr",
+      "tytul_kategoria": "II+",
+      "rank_fide": "1807",
+      "klub": "MUKS STOCZEK 45 Białystok",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "172",
+      "id_pzszach": "124937",
+      "nazwisko_imie": "SALIUK Maryia",
+      "tytul_kategoria": "I",
+      "rank_fide": "1805",
+      "klub": "MUKS STOCZEK 45 Białystok",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "173",
       "id_pzszach": "96029",
       "nazwisko_imie": "CZACHURSKI Ignacy",
       "tytul_kategoria": "I",
@@ -1542,7 +1560,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "172",
+      "id": "174",
       "id_pzszach": "98136",
       "nazwisko_imie": "WNOROWSKI Łukasz",
       "tytul_kategoria": "I",
@@ -1551,7 +1569,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "173",
+      "id": "175",
       "id_pzszach": "31330",
       "nazwisko_imie": "SZULC Filip",
       "tytul_kategoria": "I",
@@ -1560,7 +1578,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "174",
+      "id": "176",
       "id_pzszach": "4291",
       "nazwisko_imie": "BRZEK Damian",
       "tytul_kategoria": "II+",
@@ -1569,7 +1587,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "175",
+      "id": "177",
       "id_pzszach": "10274",
       "nazwisko_imie": "GORBACZ Filip",
       "tytul_kategoria": "II",
@@ -1578,7 +1596,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "176",
+      "id": "178",
       "id_pzszach": "10230",
       "nazwisko_imie": "DACIUK Jarosław",
       "tytul_kategoria": "II+",
@@ -1587,7 +1605,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "177",
+      "id": "179",
       "id_pzszach": "4241",
       "nazwisko_imie": "SIELIWONIK Katarzyna",
       "tytul_kategoria": "I",
@@ -1596,7 +1614,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "178",
+      "id": "180",
       "id_pzszach": "75712",
       "nazwisko_imie": "ETEL Szymon",
       "tytul_kategoria": "I",
@@ -1605,7 +1623,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "179",
+      "id": "181",
       "id_pzszach": "10285",
       "nazwisko_imie": "GROCHOWSKI Robert",
       "tytul_kategoria": "II+",
@@ -1614,7 +1632,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "180",
+      "id": "182",
       "id_pzszach": "61535",
       "nazwisko_imie": "BOROWIK Monika",
       "tytul_kategoria": "I++",
@@ -1623,7 +1641,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "181",
+      "id": "183",
       "id_pzszach": "4269",
       "nazwisko_imie": "FRYZOWSKI Grzegorz",
       "tytul_kategoria": "II+",
@@ -1632,7 +1650,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "182",
+      "id": "184",
       "id_pzszach": "10190",
       "nazwisko_imie": "BUCKO Adam",
       "tytul_kategoria": "II",
@@ -1641,7 +1659,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "183",
+      "id": "185",
       "id_pzszach": "62404",
       "nazwisko_imie": "MAKAREC Anna",
       "tytul_kategoria": "I+",
@@ -1650,7 +1668,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "184",
+      "id": "186",
       "id_pzszach": "22334",
       "nazwisko_imie": "DARGIEWICZ Michał",
       "tytul_kategoria": "II",
@@ -1659,7 +1677,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "185",
+      "id": "187",
       "id_pzszach": "64090",
       "nazwisko_imie": "GERASIMIUK Michał",
       "tytul_kategoria": "II",
@@ -1668,7 +1686,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "186",
+      "id": "188",
       "id_pzszach": "38451",
       "nazwisko_imie": "JANOWICZ Mateusz",
       "tytul_kategoria": "I",
@@ -1677,7 +1695,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "187",
+      "id": "189",
       "id_pzszach": "10197",
       "nazwisko_imie": "BUŁATOW Witali",
       "tytul_kategoria": "II",
@@ -1686,7 +1704,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "188",
+      "id": "190",
       "id_pzszach": "67909",
       "nazwisko_imie": "PĘKSA Piotr",
       "tytul_kategoria": "II+",
@@ -1695,7 +1713,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "189",
+      "id": "191",
       "id_pzszach": "4211",
       "nazwisko_imie": "SOLIWODA Aleksandra",
       "tytul_kategoria": "I",
@@ -1704,7 +1722,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "190",
+      "id": "192",
       "id_pzszach": "10273",
       "nazwisko_imie": "GORBACZ Dominika",
       "tytul_kategoria": "I",
@@ -1713,7 +1731,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "191",
+      "id": "193",
       "id_pzszach": "23056",
       "nazwisko_imie": "TROFIMIUK Tomasz",
       "tytul_kategoria": "II+",
@@ -1722,7 +1740,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "192",
+      "id": "194",
       "id_pzszach": "4188",
       "nazwisko_imie": "RACZYNSKI Miłosz",
       "tytul_kategoria": "II+",
@@ -1731,7 +1749,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "193",
+      "id": "195",
       "id_pzszach": "39983",
       "nazwisko_imie": "JASZCZUK Hubert",
       "tytul_kategoria": "I",
@@ -1740,7 +1758,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "194",
+      "id": "196",
       "id_pzszach": "56364",
       "nazwisko_imie": "PAŁEJKO Maria",
       "tytul_kategoria": "I",
@@ -1749,7 +1767,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "195",
+      "id": "197",
       "id_pzszach": "23100",
       "nazwisko_imie": "ZIZIUK Martyna",
       "tytul_kategoria": "I",
@@ -1758,7 +1776,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "196",
+      "id": "198",
       "id_pzszach": "10333",
       "nazwisko_imie": "JUREWICZ Andrzej",
       "tytul_kategoria": "II",
@@ -1767,7 +1785,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "197",
+      "id": "199",
       "id_pzszach": "17916",
       "nazwisko_imie": "CHMIELECKA Aleksandra",
       "tytul_kategoria": "I+",
@@ -1776,7 +1794,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "198",
+      "id": "200",
       "id_pzszach": "59325",
       "nazwisko_imie": "BOROWIK Karol",
       "tytul_kategoria": "I",
@@ -1785,7 +1803,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "199",
+      "id": "201",
+      "id_pzszach": "112608",
+      "nazwisko_imie": "WASILEWICZ Wawrzyniec",
+      "tytul_kategoria": "II+",
+      "rank_fide": "1763",
+      "klub": "MUKS STOCZEK 45 Białystok",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "202",
       "id_pzszach": "38455",
       "nazwisko_imie": "SALAMOŃSKI Paweł",
       "tytul_kategoria": "II",
@@ -1794,16 +1821,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "200",
-      "id_pzszach": "93985",
-      "nazwisko_imie": "SMÓŁKO Piotr",
-      "tytul_kategoria": "II+",
-      "rank_fide": "1761",
-      "klub": "MUKS STOCZEK 45 Białystok",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "201",
+      "id": "203",
       "id_pzszach": "25833",
       "nazwisko_imie": "MATEJCZYK Jakub",
       "tytul_kategoria": "II",
@@ -1812,7 +1830,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "202",
+      "id": "204",
       "id_pzszach": "52157",
       "nazwisko_imie": "SAPIŃSKI Sebastian",
       "tytul_kategoria": "I",
@@ -1821,7 +1839,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "203",
+      "id": "205",
       "id_pzszach": "56783",
       "nazwisko_imie": "JAROCKI Gabriel",
       "tytul_kategoria": "II+",
@@ -1830,7 +1848,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "204",
+      "id": "206",
       "id_pzszach": "1317",
       "nazwisko_imie": "SAPKOWSKA Agnieszka",
       "tytul_kategoria": "I",
@@ -1839,7 +1857,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "205",
+      "id": "207",
       "id_pzszach": "4210",
       "nazwisko_imie": "SOKOŁOWSKI Jakub",
       "tytul_kategoria": "II",
@@ -1848,7 +1866,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "206",
+      "id": "208",
       "id_pzszach": "4272",
       "nazwisko_imie": "KALEJTA Arkadiusz",
       "tytul_kategoria": "I+",
@@ -1857,7 +1875,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "207",
+      "id": "209",
       "id_pzszach": "27315",
       "nazwisko_imie": "CHOIŃSKA Debora",
       "tytul_kategoria": "I++",
@@ -1866,7 +1884,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "208",
+      "id": "210",
       "id_pzszach": "4151",
       "nazwisko_imie": "DUBRAWSKI Michal",
       "tytul_kategoria": "I",
@@ -1875,7 +1893,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "209",
+      "id": "211",
       "id_pzszach": "10678",
       "nazwisko_imie": "SOBOLEWSKI Dawid",
       "tytul_kategoria": "II",
@@ -1884,7 +1902,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "210",
+      "id": "212",
       "id_pzszach": "4148",
       "nazwisko_imie": "ROSZKOWSKI Paweł",
       "tytul_kategoria": "",
@@ -1893,16 +1911,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "211",
-      "id_pzszach": "112608",
-      "nazwisko_imie": "WASILEWICZ Wawrzyniec",
-      "tytul_kategoria": "II+",
-      "rank_fide": "1752",
-      "klub": "MUKS STOCZEK 45 Białystok",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "212",
+      "id": "213",
       "id_pzszach": "129481",
       "nazwisko_imie": "RACZKIEWICZ Mateusz",
       "tytul_kategoria": "II+",
@@ -1911,7 +1920,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "213",
+      "id": "214",
       "id_pzszach": "37100",
       "nazwisko_imie": "ZAPERT Grzegorz",
       "tytul_kategoria": "III",
@@ -1920,7 +1929,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "214",
+      "id": "215",
       "id_pzszach": "100275",
       "nazwisko_imie": "KOZŁOWSKI Cezary",
       "tytul_kategoria": "I",
@@ -1929,7 +1938,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "215",
+      "id": "216",
       "id_pzszach": "100503",
       "nazwisko_imie": "OSZUTOWSKI Antoni",
       "tytul_kategoria": "II+",
@@ -1938,21 +1947,12 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "216",
+      "id": "217",
       "id_pzszach": "151762",
       "nazwisko_imie": "RUTKOWSKI Piotr",
       "tytul_kategoria": "II",
       "rank_fide": "1746",
       "klub": "",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "217",
-      "id_pzszach": "124937",
-      "nazwisko_imie": "SALIUK Maryia",
-      "tytul_kategoria": "I",
-      "rank_fide": "1745",
-      "klub": "MUKS STOCZEK 45 Białystok",
       "wojewodztwo_zwiazek": "PL"
     },
     {
@@ -2146,6 +2146,15 @@
     },
     {
       "id": "239",
+      "id_pzszach": "125103",
+      "nazwisko_imie": "MINKIEWICZ Filip",
+      "tytul_kategoria": "II",
+      "rank_fide": "1715",
+      "klub": "Klub Szachowy Jaćwież Suwałki",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "240",
       "id_pzszach": "17911",
       "nazwisko_imie": "SZYMANIUK Paweł",
       "tytul_kategoria": "II",
@@ -2154,7 +2163,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "240",
+      "id": "241",
       "id_pzszach": "55837",
       "nazwisko_imie": "CHEŁSTOWSKI Bartosz",
       "tytul_kategoria": "II",
@@ -2163,7 +2172,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "241",
+      "id": "242",
       "id_pzszach": "10265",
       "nazwisko_imie": "GIERDA Piotr",
       "tytul_kategoria": "II",
@@ -2172,7 +2181,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "242",
+      "id": "243",
       "id_pzszach": "62280",
       "nazwisko_imie": "MOROZ Adrian",
       "tytul_kategoria": "II+",
@@ -2181,7 +2190,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "243",
+      "id": "244",
       "id_pzszach": "4253",
       "nazwisko_imie": "KOZLOWSKI Piotr",
       "tytul_kategoria": "I",
@@ -2190,7 +2199,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "244",
+      "id": "245",
       "id_pzszach": "39979",
       "nazwisko_imie": "KOJŁO Szymon",
       "tytul_kategoria": "II+",
@@ -2199,7 +2208,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "245",
+      "id": "246",
       "id_pzszach": "43237",
       "nazwisko_imie": "CZAPKO Tomasz",
       "tytul_kategoria": "II",
@@ -2208,7 +2217,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "246",
+      "id": "247",
       "id_pzszach": "45689",
       "nazwisko_imie": "KONDRUSIK Aleksander",
       "tytul_kategoria": "II",
@@ -2217,7 +2226,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "247",
+      "id": "248",
       "id_pzszach": "10817",
       "nazwisko_imie": "ZWOLAN Adam",
       "tytul_kategoria": "II",
@@ -2226,7 +2235,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "248",
+      "id": "249",
       "id_pzszach": "4235",
       "nazwisko_imie": "CHILKIEWICZ Piotr",
       "tytul_kategoria": "II",
@@ -2235,7 +2244,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "249",
+      "id": "250",
       "id_pzszach": "4268",
       "nazwisko_imie": "BIZIEWSKA Paula",
       "tytul_kategoria": "II+",
@@ -2244,7 +2253,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "250",
+      "id": "251",
       "id_pzszach": "541",
       "nazwisko_imie": "SZYDŁOWSKI Wiktor",
       "tytul_kategoria": "I",
@@ -2253,7 +2262,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "251",
+      "id": "252",
       "id_pzszach": "4405",
       "nazwisko_imie": "ZAJKOWSKI Krzysztof",
       "tytul_kategoria": "II",
@@ -2262,7 +2271,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "252",
+      "id": "253",
       "id_pzszach": "49521",
       "nazwisko_imie": "DZIESZKO Łukasz",
       "tytul_kategoria": "II",
@@ -2271,7 +2280,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "253",
+      "id": "254",
       "id_pzszach": "52201",
       "nazwisko_imie": "ŁYDKA Sebastian",
       "tytul_kategoria": "II",
@@ -2280,7 +2289,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "254",
+      "id": "255",
       "id_pzszach": "63270",
       "nazwisko_imie": "DUNDA Szymon",
       "tytul_kategoria": "II+",
@@ -2289,7 +2298,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "255",
+      "id": "256",
+      "id_pzszach": "11663",
+      "nazwisko_imie": "PIŁKA Łukasz",
+      "tytul_kategoria": "II+",
+      "rank_fide": "1695",
+      "klub": "MUKS STOCZEK 45 Białystok",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "257",
       "id_pzszach": "59486",
       "nazwisko_imie": "BUSIŃSKI Karol",
       "tytul_kategoria": "I",
@@ -2298,7 +2316,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "256",
+      "id": "258",
       "id_pzszach": "36624",
       "nazwisko_imie": "FRANK Mateusz",
       "tytul_kategoria": "II",
@@ -2307,7 +2325,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "257",
+      "id": "259",
       "id_pzszach": "51484",
       "nazwisko_imie": "DALLEMURA Anna",
       "tytul_kategoria": "I",
@@ -2316,7 +2334,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "258",
+      "id": "260",
       "id_pzszach": "2536",
       "nazwisko_imie": "STROJEK Kazimierz",
       "tytul_kategoria": "I+",
@@ -2325,7 +2343,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "259",
+      "id": "261",
       "id_pzszach": "25621",
       "nazwisko_imie": "GIERASIMIUK Jacek",
       "tytul_kategoria": "II",
@@ -2334,7 +2352,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "260",
+      "id": "262",
       "id_pzszach": "7636",
       "nazwisko_imie": "BOBRAS Jan",
       "tytul_kategoria": "II+",
@@ -2343,7 +2361,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "261",
+      "id": "263",
       "id_pzszach": "38203",
       "nazwisko_imie": "ŁUKASZEWSKI Marcin",
       "tytul_kategoria": "II",
@@ -2352,7 +2370,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "262",
+      "id": "264",
+      "id_pzszach": "141356",
+      "nazwisko_imie": "BRODOWSKI Wojciech",
+      "tytul_kategoria": "II",
+      "rank_fide": "1684",
+      "klub": "",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "265",
       "id_pzszach": "30116",
       "nazwisko_imie": "KOZŁOWSKI Andrzej",
       "tytul_kategoria": "I",
@@ -2361,16 +2388,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "263",
-      "id_pzszach": "11663",
-      "nazwisko_imie": "PIŁKA Łukasz",
-      "tytul_kategoria": "II+",
-      "rank_fide": "1680",
-      "klub": "MUKS STOCZEK 45 Białystok",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "264",
+      "id": "266",
       "id_pzszach": "40997",
       "nazwisko_imie": "PIOTROWSKI Patryk",
       "tytul_kategoria": "II",
@@ -2379,7 +2397,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "265",
+      "id": "267",
       "id_pzszach": "28787",
       "nazwisko_imie": "KUCZYŃSKI Dariusz",
       "tytul_kategoria": "II",
@@ -2388,7 +2406,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "266",
+      "id": "268",
       "id_pzszach": "97932",
       "nazwisko_imie": "WOROSZYŁO Jacek",
       "tytul_kategoria": "",
@@ -2397,7 +2415,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "267",
+      "id": "269",
       "id_pzszach": "10517",
       "nazwisko_imie": "NASUTA Andrzej",
       "tytul_kategoria": "II",
@@ -2406,7 +2424,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "268",
+      "id": "270",
       "id_pzszach": "62578",
       "nazwisko_imie": "PŁOCHA Karol",
       "tytul_kategoria": "II",
@@ -2415,7 +2433,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "269",
+      "id": "271",
       "id_pzszach": "4194",
       "nazwisko_imie": "TOMICKI Marek",
       "tytul_kategoria": "I",
@@ -2424,7 +2442,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "270",
+      "id": "272",
       "id_pzszach": "64490",
       "nazwisko_imie": "WIŚNIEWSKI Adam",
       "tytul_kategoria": "II+",
@@ -2433,7 +2451,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "271",
+      "id": "273",
       "id_pzszach": "37093",
       "nazwisko_imie": "MALINOWSKI Aleksander",
       "tytul_kategoria": "II",
@@ -2442,16 +2460,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "272",
-      "id_pzszach": "100781",
-      "nazwisko_imie": "GALIŃSKA Pola",
-      "tytul_kategoria": "I",
-      "rank_fide": "1672",
-      "klub": "MUKS STOCZEK 45 Białystok",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "273",
+      "id": "274",
       "id_pzszach": "81099",
       "nazwisko_imie": "BOGUSZEWSKI Kacper",
       "tytul_kategoria": "II",
@@ -2460,7 +2469,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "274",
+      "id": "275",
       "id_pzszach": "25798",
       "nazwisko_imie": "GIERASIMIUK Gabriela",
       "tytul_kategoria": "II",
@@ -2469,7 +2478,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "275",
+      "id": "276",
       "id_pzszach": "10741",
       "nazwisko_imie": "TROJNIAR Marcin",
       "tytul_kategoria": "II",
@@ -2478,7 +2487,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "276",
+      "id": "277",
       "id_pzszach": "79029",
       "nazwisko_imie": "BUTKIEWICZ Hanna",
       "tytul_kategoria": "I",
@@ -2487,7 +2496,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "277",
+      "id": "278",
       "id_pzszach": "10777",
       "nazwisko_imie": "WISZNIEWSKI Przemyslaw",
       "tytul_kategoria": "II",
@@ -2496,7 +2505,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "278",
+      "id": "279",
       "id_pzszach": "27941",
       "nazwisko_imie": "SADOWSKI Michał",
       "tytul_kategoria": "II+",
@@ -2505,7 +2514,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "279",
+      "id": "280",
       "id_pzszach": "59851",
       "nazwisko_imie": "MICHAŁOWSKI Paweł",
       "tytul_kategoria": "II",
@@ -2514,21 +2523,12 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "280",
+      "id": "281",
       "id_pzszach": "30979",
       "nazwisko_imie": "EJSMONT Wiesław",
       "tytul_kategoria": "II",
       "rank_fide": "1658",
       "klub": "LUKSz ORIENT Sokółka",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "281",
-      "id_pzszach": "125103",
-      "nazwisko_imie": "MINKIEWICZ Filip",
-      "tytul_kategoria": "II",
-      "rank_fide": "1658",
-      "klub": "Klub Szachowy Jaćwież Suwałki",
       "wojewodztwo_zwiazek": "PL"
     },
     {
@@ -2542,19 +2542,19 @@
     },
     {
       "id": "283",
-      "id_pzszach": "29567",
-      "nazwisko_imie": "DOLATA Marcin",
-      "tytul_kategoria": "II",
-      "rank_fide": "1654",
+      "id_pzszach": "128102",
+      "nazwisko_imie": "MICHALSKI Jan",
+      "tytul_kategoria": "III",
+      "rank_fide": "1655",
       "klub": "MUKS STOCZEK 45 Białystok",
       "wojewodztwo_zwiazek": "PL"
     },
     {
       "id": "284",
-      "id_pzszach": "102036",
-      "nazwisko_imie": "PUSZKO Szymon",
+      "id_pzszach": "29567",
+      "nazwisko_imie": "DOLATA Marcin",
       "tytul_kategoria": "II",
-      "rank_fide": "1653",
+      "rank_fide": "1654",
       "klub": "MUKS STOCZEK 45 Białystok",
       "wojewodztwo_zwiazek": "PL"
     },
@@ -2605,15 +2605,6 @@
     },
     {
       "id": "290",
-      "id_pzszach": "128102",
-      "nazwisko_imie": "MICHALSKI Jan",
-      "tytul_kategoria": "III",
-      "rank_fide": "1647",
-      "klub": "MUKS STOCZEK 45 Białystok",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "291",
       "id_pzszach": "10686",
       "nazwisko_imie": "STASIEŁUK Szymon",
       "tytul_kategoria": "II",
@@ -2622,7 +2613,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "292",
+      "id": "291",
       "id_pzszach": "10687",
       "nazwisko_imie": "STASIENKO Łukasz",
       "tytul_kategoria": "II",
@@ -2631,7 +2622,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "293",
+      "id": "292",
       "id_pzszach": "98614",
       "nazwisko_imie": "OLEJNICZAK Łukasz",
       "tytul_kategoria": "II",
@@ -2640,12 +2631,21 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "294",
+      "id": "293",
       "id_pzszach": "51624",
       "nazwisko_imie": "KRAHEL Karol",
       "tytul_kategoria": "II",
       "rank_fide": "1639",
       "klub": "MUKS STOCZEK 45 Białystok",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "294",
+      "id_pzszach": "142476",
+      "nazwisko_imie": "WYSOCKI Kamil",
+      "tytul_kategoria": "III",
+      "rank_fide": "1637",
+      "klub": "",
       "wojewodztwo_zwiazek": "PL"
     },
     {
@@ -2686,6 +2686,15 @@
     },
     {
       "id": "299",
+      "id_pzszach": "89943",
+      "nazwisko_imie": "MIKULICZ Piotr",
+      "tytul_kategoria": "II",
+      "rank_fide": "1635",
+      "klub": "MDK Białystok",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "300",
       "id_pzszach": "97714",
       "nazwisko_imie": "Smyczek Henryk",
       "tytul_kategoria": "III",
@@ -2694,7 +2703,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "300",
+      "id": "301",
       "id_pzszach": "86184",
       "nazwisko_imie": "PERKOWSKI Jakub",
       "tytul_kategoria": "II",
@@ -2703,7 +2712,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "301",
+      "id": "302",
       "id_pzszach": "10712",
       "nazwisko_imie": "SZWAJKOWSKA Kamila",
       "tytul_kategoria": "II+",
@@ -2712,7 +2721,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "302",
+      "id": "303",
       "id_pzszach": "52240",
       "nazwisko_imie": "SZCZOTKA Matylda",
       "tytul_kategoria": "I",
@@ -2721,7 +2730,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "303",
+      "id": "304",
+      "id_pzszach": "115266",
+      "nazwisko_imie": "SUŁKOWSKI Ignacy",
+      "tytul_kategoria": "II",
+      "rank_fide": "1631",
+      "klub": "KSz Hetman Białystok",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "305",
       "id_pzszach": "66502",
       "nazwisko_imie": "GŁADYSZEWSKA Kinga",
       "tytul_kategoria": "I",
@@ -2730,7 +2748,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "304",
+      "id": "306",
       "id_pzszach": "29408",
       "nazwisko_imie": "MALISZEWSKI Jakub",
       "tytul_kategoria": "II",
@@ -2739,7 +2757,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "305",
+      "id": "307",
       "id_pzszach": "38486",
       "nazwisko_imie": "SZCZERBAK Kamil",
       "tytul_kategoria": "",
@@ -2748,7 +2766,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "306",
+      "id": "308",
       "id_pzszach": "25986",
       "nazwisko_imie": "FREJLICH Robert",
       "tytul_kategoria": "III",
@@ -2757,7 +2775,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "307",
+      "id": "309",
       "id_pzszach": "61419",
       "nazwisko_imie": "OLSZEWSKI Jan",
       "tytul_kategoria": "II+",
@@ -2766,7 +2784,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "308",
+      "id": "310",
       "id_pzszach": "85955",
       "nazwisko_imie": "ŚLIWOWSKI Adam",
       "tytul_kategoria": "II",
@@ -2775,7 +2793,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "309",
+      "id": "311",
       "id_pzszach": "42240",
       "nazwisko_imie": "ZAŁĘSKI Andrzej",
       "tytul_kategoria": "II",
@@ -2784,7 +2802,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "310",
+      "id": "312",
       "id_pzszach": "52177",
       "nazwisko_imie": "BEDNARSKA Julita",
       "tytul_kategoria": "I",
@@ -2793,7 +2811,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "311",
+      "id": "313",
       "id_pzszach": "23456",
       "nazwisko_imie": "ANZEL Paweł",
       "tytul_kategoria": "II",
@@ -2802,7 +2820,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "312",
+      "id": "314",
       "id_pzszach": "60805",
       "nazwisko_imie": "STANIEWICZ Adrianna",
       "tytul_kategoria": "WCM",
@@ -2811,7 +2829,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "313",
+      "id": "315",
+      "id_pzszach": "100781",
+      "nazwisko_imie": "GALIŃSKA Pola",
+      "tytul_kategoria": "I",
+      "rank_fide": "1622",
+      "klub": "MUKS STOCZEK 45 Białystok",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "316",
       "id_pzszach": "88978",
       "nazwisko_imie": "WILCZEWSKI Michał",
       "tytul_kategoria": "II+",
@@ -2820,25 +2847,34 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "314",
-      "id_pzszach": "121428",
-      "nazwisko_imie": "AKACIN Kamil",
+      "id": "317",
+      "id_pzszach": "102036",
+      "nazwisko_imie": "PUSZKO Szymon",
       "tytul_kategoria": "II",
-      "rank_fide": "1620",
-      "klub": "",
+      "rank_fide": "1618",
+      "klub": "MUKS STOCZEK 45 Białystok",
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "315",
-      "id_pzszach": "115266",
-      "nazwisko_imie": "SUŁKOWSKI Ignacy",
+      "id": "318",
+      "id_pzszach": "144925",
+      "nazwisko_imie": "WASILUK Patryk",
       "tytul_kategoria": "II",
-      "rank_fide": "1619",
-      "klub": "KSz Hetman Białystok",
+      "rank_fide": "1617",
+      "klub": "KS Zaszachowani",
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "316",
+      "id": "319",
+      "id_pzszach": "104461",
+      "nazwisko_imie": "PANASIEWICZ Natalia",
+      "tytul_kategoria": "I",
+      "rank_fide": "1616",
+      "klub": "Klub Szachowy Jaćwież Suwałki",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "320",
       "id_pzszach": "90320",
       "nazwisko_imie": "GRUCEL Tomasz",
       "tytul_kategoria": "II",
@@ -2847,7 +2883,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "317",
+      "id": "321",
       "id_pzszach": "114867",
       "nazwisko_imie": "ZALEWSKI Przemysław",
       "tytul_kategoria": "",
@@ -2856,7 +2892,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "318",
+      "id": "322",
       "id_pzszach": "10317",
       "nazwisko_imie": "JANKOWSKI Rafał",
       "tytul_kategoria": "II+",
@@ -2865,7 +2901,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "319",
+      "id": "323",
       "id_pzszach": "10541",
       "nazwisko_imie": "OLOW Kacper",
       "tytul_kategoria": "III",
@@ -2874,7 +2910,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "320",
+      "id": "324",
       "id_pzszach": "143101",
       "nazwisko_imie": "TUROWSKI Łukasz",
       "tytul_kategoria": "IV",
@@ -2883,16 +2919,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "321",
-      "id_pzszach": "86216",
-      "nazwisko_imie": "DĄBROWSKA Eliza",
-      "tytul_kategoria": "I",
-      "rank_fide": "1612",
-      "klub": "MUKS STOCZEK 45 Białystok",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "322",
+      "id": "325",
       "id_pzszach": "39910",
       "nazwisko_imie": "SZYŁAK Miłosz",
       "tytul_kategoria": "II",
@@ -2901,7 +2928,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "323",
+      "id": "326",
       "id_pzszach": "60325",
       "nazwisko_imie": "SZELIGOWSKI Paweł",
       "tytul_kategoria": "II",
@@ -2910,7 +2937,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "324",
+      "id": "327",
       "id_pzszach": "142364",
       "nazwisko_imie": "WAWIERNIA Emil",
       "tytul_kategoria": "II",
@@ -2919,7 +2946,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "325",
+      "id": "328",
       "id_pzszach": "62973",
       "nazwisko_imie": "ZUBACKI Wiktor",
       "tytul_kategoria": "II",
@@ -2928,7 +2955,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "326",
+      "id": "329",
       "id_pzszach": "143827",
       "nazwisko_imie": "GRAŻUL Alan",
       "tytul_kategoria": "II",
@@ -2937,16 +2964,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "327",
-      "id_pzszach": "104461",
-      "nazwisko_imie": "PANASIEWICZ Natalia",
-      "tytul_kategoria": "I",
-      "rank_fide": "1608",
-      "klub": "Klub Szachowy Jaćwież Suwałki",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "328",
+      "id": "330",
       "id_pzszach": "130884",
       "nazwisko_imie": "TOCZYŁOWSKI Kacper",
       "tytul_kategoria": "III",
@@ -2955,7 +2973,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "329",
+      "id": "331",
       "id_pzszach": "25858",
       "nazwisko_imie": "SUCHOWIERSKI Łukasz",
       "tytul_kategoria": "II",
@@ -2964,30 +2982,12 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "330",
-      "id_pzszach": "132767",
-      "nazwisko_imie": "ROLEK Jakub",
-      "tytul_kategoria": "II",
-      "rank_fide": "1606",
-      "klub": "KSz Hetman Białystok",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "331",
+      "id": "332",
       "id_pzszach": "23057",
       "nazwisko_imie": "KOPACZEWSKI Zbigniew",
       "tytul_kategoria": "I",
       "rank_fide": "1605",
       "klub": "",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "332",
-      "id_pzszach": "125884",
-      "nazwisko_imie": "AMROGOWICZ Jan",
-      "tytul_kategoria": "III",
-      "rank_fide": "1605",
-      "klub": "KSz HAŃCZA Suwałki",
       "wojewodztwo_zwiazek": "PL"
     },
     {
@@ -3019,15 +3019,6 @@
     },
     {
       "id": "336",
-      "id_pzszach": "102628",
-      "nazwisko_imie": "AZAREWICZ Dawid",
-      "tytul_kategoria": "II",
-      "rank_fide": "1600",
-      "klub": "Klub Szachowy Jaćwież Suwałki",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "337",
       "id_pzszach": "144324",
       "nazwisko_imie": "FLOREA Filip",
       "tytul_kategoria": "III",
@@ -3036,16 +3027,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "338",
-      "id_pzszach": "89943",
-      "nazwisko_imie": "MIKULICZ Piotr",
-      "tytul_kategoria": "II",
-      "rank_fide": "1599",
-      "klub": "MDK Białystok",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "339",
+      "id": "337",
       "id_pzszach": "147910",
       "nazwisko_imie": "CHARYTONIUK Jan",
       "tytul_kategoria": "III",
@@ -3054,7 +3036,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "340",
+      "id": "338",
       "id_pzszach": "17922",
       "nazwisko_imie": "KALBARCZYK Maciej",
       "tytul_kategoria": "III",
@@ -3063,7 +3045,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "341",
+      "id": "339",
       "id_pzszach": "4259",
       "nazwisko_imie": "PILIMON Zbigniew",
       "tytul_kategoria": "I",
@@ -3072,7 +3054,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "342",
+      "id": "340",
       "id_pzszach": "97495",
       "nazwisko_imie": "KURCIŃSKI Sebastian",
       "tytul_kategoria": "II",
@@ -3081,7 +3063,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "343",
+      "id": "341",
+      "id_pzszach": "102627",
+      "nazwisko_imie": "CHOIŃSKI Ignacy",
+      "tytul_kategoria": "II",
+      "rank_fide": "1597",
+      "klub": "MUKS STOCZEK 45 Białystok",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "342",
       "id_pzszach": "43322",
       "nazwisko_imie": "SIEMIENIUK Kamil",
       "tytul_kategoria": "II",
@@ -3090,7 +3081,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "344",
+      "id": "343",
       "id_pzszach": "71445",
       "nazwisko_imie": "TROCHIMCZUK Bartosz",
       "tytul_kategoria": "II",
@@ -3099,7 +3090,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "345",
+      "id": "344",
       "id_pzszach": "31724",
       "nazwisko_imie": "KULFAN Michał",
       "tytul_kategoria": "II",
@@ -3108,7 +3099,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "346",
+      "id": "345",
       "id_pzszach": "86349",
       "nazwisko_imie": "BUJNOWSKI Adam",
       "tytul_kategoria": "II",
@@ -3117,7 +3108,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "347",
+      "id": "346",
       "id_pzszach": "27133",
       "nazwisko_imie": "SKRODZKI Mateusz",
       "tytul_kategoria": "II",
@@ -3126,7 +3117,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "348",
+      "id": "347",
       "id_pzszach": "22349",
       "nazwisko_imie": "HAPUNIK Jakub",
       "tytul_kategoria": "II",
@@ -3135,7 +3126,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "349",
+      "id": "348",
       "id_pzszach": "38500",
       "nazwisko_imie": "WYSOCKA Edyta",
       "tytul_kategoria": "I",
@@ -3144,7 +3135,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "350",
+      "id": "349",
       "id_pzszach": "72387",
       "nazwisko_imie": "GROCHOWSKI Piotr",
       "tytul_kategoria": "II",
@@ -3153,7 +3144,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "351",
+      "id": "350",
       "id_pzszach": "64376",
       "nazwisko_imie": "KRZYWOSZ Karol",
       "tytul_kategoria": "II",
@@ -3162,12 +3153,21 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "352",
+      "id": "351",
       "id_pzszach": "122608",
       "nazwisko_imie": "PACH Gabriel",
       "tytul_kategoria": "",
       "rank_fide": "1589",
       "klub": "",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "352",
+      "id_pzszach": "124026",
+      "nazwisko_imie": "SADOWSKI Łukasz",
+      "tytul_kategoria": "II",
+      "rank_fide": "1589",
+      "klub": "KS Zaszachowani",
       "wojewodztwo_zwiazek": "PL"
     },
     {
@@ -3181,6 +3181,24 @@
     },
     {
       "id": "354",
+      "id_pzszach": "108295",
+      "nazwisko_imie": "LASZUK Stefan",
+      "tytul_kategoria": "II",
+      "rank_fide": "1588",
+      "klub": "LUKSz ORIENT Sokółka",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "355",
+      "id_pzszach": "132767",
+      "nazwisko_imie": "ROLEK Jakub",
+      "tytul_kategoria": "II",
+      "rank_fide": "1588",
+      "klub": "KSz Hetman Białystok",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "356",
       "id_pzszach": "10542",
       "nazwisko_imie": "ONICHIMIUK Janusz",
       "tytul_kategoria": "II",
@@ -3189,7 +3207,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "355",
+      "id": "357",
       "id_pzszach": "27157",
       "nazwisko_imie": "LACHOWICZ Łukasz",
       "tytul_kategoria": "II",
@@ -3198,7 +3216,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "356",
+      "id": "358",
+      "id_pzszach": "88359",
+      "nazwisko_imie": "ROSZKOWSKI Filip",
+      "tytul_kategoria": "II",
+      "rank_fide": "1587",
+      "klub": "MUKS STOCZEK 45 Białystok",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "359",
       "id_pzszach": "119206",
       "nazwisko_imie": "ZACHAR Adrian",
       "tytul_kategoria": "II",
@@ -3207,7 +3234,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "357",
+      "id": "360",
       "id_pzszach": "60691",
       "nazwisko_imie": "KOZŁOWSKI Paweł",
       "tytul_kategoria": "II",
@@ -3216,7 +3243,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "358",
+      "id": "361",
       "id_pzszach": "22493",
       "nazwisko_imie": "ZACHARCZUK Jakub",
       "tytul_kategoria": "II",
@@ -3225,7 +3252,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "359",
+      "id": "362",
       "id_pzszach": "33951",
       "nazwisko_imie": "SADOWSKI Jan",
       "tytul_kategoria": "II",
@@ -3234,7 +3261,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "360",
+      "id": "363",
       "id_pzszach": "66569",
       "nazwisko_imie": "OBUCHOWICZ Jerzy",
       "tytul_kategoria": "II",
@@ -3243,7 +3270,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "361",
+      "id": "364",
+      "id_pzszach": "86216",
+      "nazwisko_imie": "DĄBROWSKA Eliza",
+      "tytul_kategoria": "I",
+      "rank_fide": "1582",
+      "klub": "MUKS STOCZEK 45 Białystok",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "365",
       "id_pzszach": "20865",
       "nazwisko_imie": "POPIEL Natalia",
       "tytul_kategoria": "II+",
@@ -3252,7 +3288,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "362",
+      "id": "366",
       "id_pzszach": "22402",
       "nazwisko_imie": "MIECZNIK Albert",
       "tytul_kategoria": "II",
@@ -3261,16 +3297,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "363",
-      "id_pzszach": "26998",
-      "nazwisko_imie": "RUSAK Jan",
-      "tytul_kategoria": "II",
-      "rank_fide": "1579",
-      "klub": "MUKS STOCZEK 45 Białystok",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "364",
+      "id": "367",
       "id_pzszach": "38244",
       "nazwisko_imie": "WOŁPIUK Bartłomiej",
       "tytul_kategoria": "II",
@@ -3279,7 +3306,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "365",
+      "id": "368",
       "id_pzszach": "70056",
       "nazwisko_imie": "RACIS Dominika",
       "tytul_kategoria": "I+",
@@ -3288,7 +3315,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "366",
+      "id": "369",
+      "id_pzszach": "61219",
+      "nazwisko_imie": "MILEWSKI Mateusz",
+      "tytul_kategoria": "II+",
+      "rank_fide": "1578",
+      "klub": "Klub Szachowy Jaćwież Suwałki",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "370",
       "id_pzszach": "56063",
       "nazwisko_imie": "HARASIMCZUK Jakub",
       "tytul_kategoria": "II",
@@ -3297,16 +3333,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "367",
-      "id_pzszach": "61219",
-      "nazwisko_imie": "MILEWSKI Mateusz",
-      "tytul_kategoria": "II+",
-      "rank_fide": "1577",
-      "klub": "Klub Szachowy Jaćwież Suwałki",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "368",
+      "id": "371",
       "id_pzszach": "67218",
       "nazwisko_imie": "WAWRUKIEWICZ Szymon",
       "tytul_kategoria": "II",
@@ -3315,16 +3342,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "369",
-      "id_pzszach": "88359",
-      "nazwisko_imie": "ROSZKOWSKI Filip",
-      "tytul_kategoria": "II",
-      "rank_fide": "1575",
-      "klub": "MUKS STOCZEK 45 Białystok",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "370",
+      "id": "372",
       "id_pzszach": "26996",
       "nazwisko_imie": "GAŁKA Paweł",
       "tytul_kategoria": "II",
@@ -3333,7 +3351,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "371",
+      "id": "373",
       "id_pzszach": "52180",
       "nazwisko_imie": "WALENDYKIEWICZ Martyna",
       "tytul_kategoria": "I",
@@ -3342,7 +3360,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "372",
+      "id": "374",
       "id_pzszach": "21636",
       "nazwisko_imie": "WASILEWSKI Piotr",
       "tytul_kategoria": "II",
@@ -3351,7 +3369,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "373",
+      "id": "375",
       "id_pzszach": "50394",
       "nazwisko_imie": "GARBOWSKA Maja",
       "tytul_kategoria": "I",
@@ -3360,7 +3378,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "374",
+      "id": "376",
       "id_pzszach": "59526",
       "nazwisko_imie": "NIKOŁAJUK Konrad",
       "tytul_kategoria": "III",
@@ -3369,7 +3387,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "375",
+      "id": "377",
       "id_pzszach": "87906",
       "nazwisko_imie": "MASIEWICZ Kacper",
       "tytul_kategoria": "II",
@@ -3378,7 +3396,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "376",
+      "id": "378",
       "id_pzszach": "142347",
       "nazwisko_imie": "GUZIEJKO Michał",
       "tytul_kategoria": "II",
@@ -3387,7 +3405,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "377",
+      "id": "379",
       "id_pzszach": "45037",
       "nazwisko_imie": "KARWOWSKI Michał",
       "tytul_kategoria": "II",
@@ -3396,7 +3414,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "378",
+      "id": "380",
+      "id_pzszach": "101291",
+      "nazwisko_imie": "SŁAWIŃSKI Karol",
+      "tytul_kategoria": "II",
+      "rank_fide": "1571",
+      "klub": "KSz Hetman Białystok",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "381",
       "id_pzszach": "99066",
       "nazwisko_imie": "TYSZKA Kacper",
       "tytul_kategoria": "II",
@@ -3405,7 +3432,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "379",
+      "id": "382",
       "id_pzszach": "142475",
       "nazwisko_imie": "DYMIDIUK Jan",
       "tytul_kategoria": "II",
@@ -3414,7 +3441,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "380",
+      "id": "383",
       "id_pzszach": "44660",
       "nazwisko_imie": "GALEJ Jarosław",
       "tytul_kategoria": "II",
@@ -3423,16 +3450,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "381",
-      "id_pzszach": "84859",
-      "nazwisko_imie": "KOŁOSZA Zuzanna",
-      "tytul_kategoria": "I",
+      "id": "384",
+      "id_pzszach": "96027",
+      "nazwisko_imie": "BRAJCZEWSKI Wiktor",
+      "tytul_kategoria": "II",
       "rank_fide": "1569",
-      "klub": "KSz HAŃCZA Suwałki",
+      "klub": "MUKS STOCZEK 45 Białystok",
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "382",
+      "id": "385",
       "id_pzszach": "10698",
       "nazwisko_imie": "STUPAK Kamil",
       "tytul_kategoria": "II",
@@ -3441,7 +3468,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "383",
+      "id": "386",
       "id_pzszach": "79198",
       "nazwisko_imie": "DOSZUTA Wojciech",
       "tytul_kategoria": "III",
@@ -3450,7 +3477,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "384",
+      "id": "387",
       "id_pzszach": "38498",
       "nazwisko_imie": "ŚWIĄTEK Jakub",
       "tytul_kategoria": "II+",
@@ -3459,7 +3486,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "385",
+      "id": "388",
       "id_pzszach": "52233",
       "nazwisko_imie": "JUREWICZ Igor",
       "tytul_kategoria": "II",
@@ -3468,7 +3495,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "386",
+      "id": "389",
+      "id_pzszach": "102628",
+      "nazwisko_imie": "AZAREWICZ Dawid",
+      "tytul_kategoria": "II",
+      "rank_fide": "1564",
+      "klub": "Klub Szachowy Jaćwież Suwałki",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "390",
       "id_pzszach": "17923",
       "nazwisko_imie": "SIEŃKO Mateusz",
       "tytul_kategoria": "II",
@@ -3477,7 +3513,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "387",
+      "id": "391",
       "id_pzszach": "95551",
       "nazwisko_imie": "BIELEC Laura",
       "tytul_kategoria": "II",
@@ -3486,7 +3522,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "388",
+      "id": "392",
       "id_pzszach": "129044",
       "nazwisko_imie": "KOCISZ Michalina",
       "tytul_kategoria": "II",
@@ -3495,7 +3531,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "389",
+      "id": "393",
       "id_pzszach": "10597",
       "nazwisko_imie": "PRAŻYCH Tadeusz",
       "tytul_kategoria": "II+",
@@ -3504,7 +3540,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "390",
+      "id": "394",
       "id_pzszach": "56068",
       "nazwisko_imie": "SEMENIEC Zbigniew",
       "tytul_kategoria": "II",
@@ -3513,7 +3549,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "391",
+      "id": "395",
       "id_pzszach": "67504",
       "nazwisko_imie": "PĘKSA Zuzanna",
       "tytul_kategoria": "I",
@@ -3522,16 +3558,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "392",
-      "id_pzszach": "96027",
-      "nazwisko_imie": "BRAJCZEWSKI Wiktor",
-      "tytul_kategoria": "II",
-      "rank_fide": "1561",
-      "klub": "MUKS STOCZEK 45 Białystok",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "393",
+      "id": "396",
       "id_pzszach": "10549",
       "nazwisko_imie": "OSTROWSKI Mateusz",
       "tytul_kategoria": "III",
@@ -3540,7 +3567,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "394",
+      "id": "397",
       "id_pzszach": "95552",
       "nazwisko_imie": "DZIEŁAK Aleksander",
       "tytul_kategoria": "II",
@@ -3549,7 +3576,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "395",
+      "id": "398",
       "id_pzszach": "108171",
       "nazwisko_imie": "ŻUKIEWICZ Dawid",
       "tytul_kategoria": "III",
@@ -3558,7 +3585,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "396",
+      "id": "399",
       "id_pzszach": "116578",
       "nazwisko_imie": "BACZYŃSKI Tomasz",
       "tytul_kategoria": "II",
@@ -3567,7 +3594,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "397",
+      "id": "400",
+      "id_pzszach": "121428",
+      "nazwisko_imie": "AKACIN Kamil",
+      "tytul_kategoria": "II",
+      "rank_fide": "1558",
+      "klub": "",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "401",
       "id_pzszach": "50261",
       "nazwisko_imie": "KORWEK Michał",
       "tytul_kategoria": "III",
@@ -3576,16 +3612,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "398",
-      "id_pzszach": "101291",
-      "nazwisko_imie": "SŁAWIŃSKI Karol",
+      "id": "402",
+      "id_pzszach": "84285",
+      "nazwisko_imie": "PERKOWSKI Dawid",
       "tytul_kategoria": "II",
       "rank_fide": "1557",
-      "klub": "KSz Hetman Białystok",
+      "klub": "MUKS STOCZEK 45 Białystok",
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "399",
+      "id": "403",
       "id_pzszach": "144890",
       "nazwisko_imie": "PYTEL Grzegorz",
       "tytul_kategoria": "II",
@@ -3594,7 +3630,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "400",
+      "id": "404",
       "id_pzszach": "60050",
       "nazwisko_imie": "SZYDŁOWSKI Rafał",
       "tytul_kategoria": "III",
@@ -3603,7 +3639,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "401",
+      "id": "405",
       "id_pzszach": "67892",
       "nazwisko_imie": "KUDRASZOW Filip",
       "tytul_kategoria": "II",
@@ -3612,7 +3648,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "402",
+      "id": "406",
+      "id_pzszach": "26998",
+      "nazwisko_imie": "RUSAK Jan",
+      "tytul_kategoria": "II",
+      "rank_fide": "1553",
+      "klub": "MUKS STOCZEK 45 Białystok",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "407",
       "id_pzszach": "51921",
       "nazwisko_imie": "FRONCZYK Mariusz",
       "tytul_kategoria": "II",
@@ -3621,7 +3666,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "403",
+      "id": "408",
       "id_pzszach": "73092",
       "nazwisko_imie": "ANCIPIUK Aleksander",
       "tytul_kategoria": "II",
@@ -3630,7 +3675,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "404",
+      "id": "409",
       "id_pzszach": "53331",
       "nazwisko_imie": "MACIEJEK Mariusz",
       "tytul_kategoria": "II",
@@ -3639,16 +3684,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "405",
-      "id_pzszach": "130497",
-      "nazwisko_imie": "SZPAKOWICZ Adam",
-      "tytul_kategoria": "II",
-      "rank_fide": "1552",
-      "klub": "KSz Hetman Białystok",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "406",
+      "id": "410",
       "id_pzszach": "71850",
       "nazwisko_imie": "ŻUKOWSKI Jan",
       "tytul_kategoria": "III",
@@ -3657,7 +3693,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "407",
+      "id": "411",
       "id_pzszach": "74994",
       "nazwisko_imie": "ZALEUSKI Uladzimir",
       "tytul_kategoria": "III",
@@ -3666,16 +3702,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "408",
-      "id_pzszach": "93062",
-      "nazwisko_imie": "AKACIN Jakub",
-      "tytul_kategoria": "II",
-      "rank_fide": "1550",
-      "klub": "",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "409",
+      "id": "412",
       "id_pzszach": "25822",
       "nazwisko_imie": "RZOŃCA Konrad",
       "tytul_kategoria": "IV",
@@ -3684,7 +3711,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "410",
+      "id": "413",
       "id_pzszach": "67221",
       "nazwisko_imie": "WASILEWSKI Stanisław",
       "tytul_kategoria": "II",
@@ -3693,7 +3720,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "411",
+      "id": "414",
       "id_pzszach": "94896",
       "nazwisko_imie": "BARSZCZEWSKA Nadia",
       "tytul_kategoria": "I",
@@ -3702,7 +3729,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "412",
+      "id": "415",
       "id_pzszach": "104421",
       "nazwisko_imie": "KOCISZ Emilia",
       "tytul_kategoria": "I",
@@ -3711,7 +3738,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "413",
+      "id": "416",
+      "id_pzszach": "110056",
+      "nazwisko_imie": "SŁAWIŃSKI Krzysztof",
+      "tytul_kategoria": "II",
+      "rank_fide": "1549",
+      "klub": "KSz Hetman Białystok",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "417",
       "id_pzszach": "122918",
       "nazwisko_imie": "WRÓBLEWSKI Patryk",
       "tytul_kategoria": "III",
@@ -3720,7 +3756,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "414",
+      "id": "418",
       "id_pzszach": "104455",
       "nazwisko_imie": "BULEJ Dawid",
       "tytul_kategoria": "II",
@@ -3729,7 +3765,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "415",
+      "id": "419",
       "id_pzszach": "10794",
       "nazwisko_imie": "ZALEWSKI Andrzej",
       "tytul_kategoria": "I",
@@ -3738,7 +3774,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "416",
+      "id": "420",
       "id_pzszach": "79694",
       "nazwisko_imie": "PAWLUCZUK Maciej",
       "tytul_kategoria": "II",
@@ -3747,7 +3783,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "417",
+      "id": "421",
       "id_pzszach": "95826",
       "nazwisko_imie": "MAKARSKI Igor",
       "tytul_kategoria": "II",
@@ -3756,7 +3792,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "418",
+      "id": "422",
       "id_pzszach": "96302",
       "nazwisko_imie": "KRAJEWSKI Franciszek",
       "tytul_kategoria": "II",
@@ -3765,16 +3801,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "419",
-      "id_pzszach": "147959",
-      "nazwisko_imie": "GRECKI Szymon",
-      "tytul_kategoria": "II",
-      "rank_fide": "1546",
-      "klub": "KS Zaszachowani",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "420",
+      "id": "423",
       "id_pzszach": "7938",
       "nazwisko_imie": "ROMANKIEWICZ Romuald",
       "tytul_kategoria": "II",
@@ -3783,7 +3810,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "421",
+      "id": "424",
       "id_pzszach": "43986",
       "nazwisko_imie": "MACIEJEK Maksymilian",
       "tytul_kategoria": "II",
@@ -3792,7 +3819,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "422",
+      "id": "425",
       "id_pzszach": "96025",
       "nazwisko_imie": "BAŃKOWSKI Paweł",
       "tytul_kategoria": "III",
@@ -3801,7 +3828,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "423",
+      "id": "426",
+      "id_pzszach": "130497",
+      "nazwisko_imie": "SZPAKOWICZ Adam",
+      "tytul_kategoria": "II",
+      "rank_fide": "1543",
+      "klub": "KSz Hetman Białystok",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "427",
       "id_pzszach": "41838",
       "nazwisko_imie": "STEPANIUK Sebastian",
       "tytul_kategoria": "III",
@@ -3810,7 +3846,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "424",
+      "id": "428",
       "id_pzszach": "59299",
       "nazwisko_imie": "JANCZYLIK Tomasz",
       "tytul_kategoria": "II+",
@@ -3819,7 +3855,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "425",
+      "id": "429",
       "id_pzszach": "96718",
       "nazwisko_imie": "KOSMALA Dawid",
       "tytul_kategoria": "II",
@@ -3828,7 +3864,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "426",
+      "id": "430",
       "id_pzszach": "47152",
       "nazwisko_imie": "CHOJNOWSKA Justyna",
       "tytul_kategoria": "II",
@@ -3837,7 +3873,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "427",
+      "id": "431",
       "id_pzszach": "136386",
       "nazwisko_imie": "SAŁAŁAJKO Paweł",
       "tytul_kategoria": "II",
@@ -3846,7 +3882,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "428",
+      "id": "432",
       "id_pzszach": "136872",
       "nazwisko_imie": "WOJTKOWSKI Krzysztof",
       "tytul_kategoria": "III",
@@ -3855,16 +3891,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "429",
-      "id_pzszach": "124023",
-      "nazwisko_imie": "ORŁOWSKA Natalia",
-      "tytul_kategoria": "II+",
-      "rank_fide": "1538",
-      "klub": "MUKS STOCZEK 45 Białystok",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "430",
+      "id": "433",
       "id_pzszach": "56776",
       "nazwisko_imie": "DALLEMURA Julia",
       "tytul_kategoria": "I",
@@ -3873,7 +3900,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "431",
+      "id": "434",
       "id_pzszach": "38497",
       "nazwisko_imie": "SZYMCZYK Gabriela",
       "tytul_kategoria": "II",
@@ -3882,7 +3909,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "432",
+      "id": "435",
       "id_pzszach": "67633",
       "nazwisko_imie": "CHOMICKI Kornel",
       "tytul_kategoria": "II+",
@@ -3891,7 +3918,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "433",
+      "id": "436",
       "id_pzszach": "118926",
       "nazwisko_imie": "WOJCIECHOWSKI Michał",
       "tytul_kategoria": "II",
@@ -3900,7 +3927,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "434",
+      "id": "437",
       "id_pzszach": "61612",
       "nazwisko_imie": "WALUŚ Igor",
       "tytul_kategoria": "III",
@@ -3909,7 +3936,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "435",
+      "id": "438",
       "id_pzszach": "73088",
       "nazwisko_imie": "SAMOILO Aleksandr",
       "tytul_kategoria": "II",
@@ -3918,7 +3945,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "436",
+      "id": "439",
       "id_pzszach": "93640",
       "nazwisko_imie": "SZEKOWSKI Mateusz",
       "tytul_kategoria": "II",
@@ -3927,7 +3954,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "437",
+      "id": "440",
       "id_pzszach": "94377",
       "nazwisko_imie": "DZIEŁAK Czesław",
       "tytul_kategoria": "II",
@@ -3936,7 +3963,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "438",
+      "id": "441",
       "id_pzszach": "57991",
       "nazwisko_imie": "MAKAR Karol",
       "tytul_kategoria": "II",
@@ -3945,7 +3972,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "439",
+      "id": "442",
       "id_pzszach": "99067",
       "nazwisko_imie": "STANKIEWICZ Kamil",
       "tytul_kategoria": "III",
@@ -3954,7 +3981,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "440",
+      "id": "443",
       "id_pzszach": "108348",
       "nazwisko_imie": "KLIMOWICZ Hubert",
       "tytul_kategoria": "III",
@@ -3963,16 +3990,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "441",
-      "id_pzszach": "144925",
-      "nazwisko_imie": "WASILUK Patryk",
-      "tytul_kategoria": "II",
-      "rank_fide": "1533",
-      "klub": "KS Zaszachowani",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "442",
+      "id": "444",
       "id_pzszach": "146837",
       "nazwisko_imie": "KRÓL Maciej",
       "tytul_kategoria": "III",
@@ -3981,7 +3999,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "443",
+      "id": "445",
       "id_pzszach": "71620",
       "nazwisko_imie": "WĄDOŁOWSKI Adrian",
       "tytul_kategoria": "II",
@@ -3990,7 +4008,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "444",
+      "id": "446",
       "id_pzszach": "106969",
       "nazwisko_imie": "SIEGIEŃCZUK Kacper",
       "tytul_kategoria": "III",
@@ -3999,7 +4017,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "445",
+      "id": "447",
       "id_pzszach": "42405",
       "nazwisko_imie": "PUL Mateusz",
       "tytul_kategoria": "II",
@@ -4008,7 +4026,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "446",
+      "id": "448",
       "id_pzszach": "45286",
       "nazwisko_imie": "ZAJKOWSKI Szymon",
       "tytul_kategoria": "II",
@@ -4017,25 +4035,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "447",
-      "id_pzszach": "108295",
-      "nazwisko_imie": "LASZUK Stefan",
-      "tytul_kategoria": "II",
-      "rank_fide": "1531",
-      "klub": "LUKSz ORIENT Sokółka",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "448",
-      "id_pzszach": "111071",
-      "nazwisko_imie": "HOŁOWIENKO Kacper",
+      "id": "449",
+      "id_pzszach": "93062",
+      "nazwisko_imie": "AKACIN Jakub",
       "tytul_kategoria": "II",
       "rank_fide": "1530",
-      "klub": "MUKS STOCZEK 45 Białystok",
+      "klub": "",
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "449",
+      "id": "450",
       "id_pzszach": "38185",
       "nazwisko_imie": "ŁUKASZEWSKA Magdalena",
       "tytul_kategoria": "II",
@@ -4044,7 +4053,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "450",
+      "id": "451",
       "id_pzszach": "67994",
       "nazwisko_imie": "CHISZKO Wiktoria",
       "tytul_kategoria": "I",
@@ -4053,7 +4062,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "451",
+      "id": "452",
+      "id_pzszach": "124023",
+      "nazwisko_imie": "ORŁOWSKA Natalia",
+      "tytul_kategoria": "II+",
+      "rank_fide": "1528",
+      "klub": "MUKS STOCZEK 45 Białystok",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "453",
       "id_pzszach": "60661",
       "nazwisko_imie": "FIRMUGA Jakub",
       "tytul_kategoria": "II",
@@ -4062,7 +4080,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "452",
+      "id": "454",
       "id_pzszach": "61222",
       "nazwisko_imie": "WISZNIEWSKA Gabriela",
       "tytul_kategoria": "I",
@@ -4071,7 +4089,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "453",
+      "id": "455",
       "id_pzszach": "72783",
       "nazwisko_imie": "DŁUŻNIEWSKI Karol",
       "tytul_kategoria": "II",
@@ -4080,7 +4098,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "454",
+      "id": "456",
       "id_pzszach": "84844",
       "nazwisko_imie": "FILIPKOWSKI Krzysztof",
       "tytul_kategoria": "II",
@@ -4089,7 +4107,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "455",
+      "id": "457",
       "id_pzszach": "87993",
       "nazwisko_imie": "ŻELAZNA Adrianna",
       "tytul_kategoria": "II",
@@ -4098,7 +4116,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "456",
+      "id": "458",
+      "id_pzszach": "125884",
+      "nazwisko_imie": "AMROGOWICZ Jan",
+      "tytul_kategoria": "III",
+      "rank_fide": "1526",
+      "klub": "KSz HAŃCZA Suwałki",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "459",
       "id_pzszach": "33656",
       "nazwisko_imie": "OKULEWICZ Zbigniew",
       "tytul_kategoria": "II",
@@ -4107,7 +4134,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "457",
+      "id": "460",
       "id_pzszach": "69570",
       "nazwisko_imie": "MAŁASZKIEWICZ Michał",
       "tytul_kategoria": "II",
@@ -4116,7 +4143,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "458",
+      "id": "461",
       "id_pzszach": "72386",
       "nazwisko_imie": "KRYSIEWICZ Łukasz",
       "tytul_kategoria": "II",
@@ -4125,7 +4152,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "459",
+      "id": "462",
       "id_pzszach": "77404",
       "nazwisko_imie": "SAMEŁKO Grzegorz",
       "tytul_kategoria": "II",
@@ -4134,7 +4161,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "460",
+      "id": "463",
       "id_pzszach": "79500",
       "nazwisko_imie": "SHELEG Andrei",
       "tytul_kategoria": "",
@@ -4143,7 +4170,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "461",
+      "id": "464",
       "id_pzszach": "94738",
       "nazwisko_imie": "DOSZUTA Grzegorz",
       "tytul_kategoria": "III",
@@ -4152,16 +4179,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "462",
-      "id_pzszach": "118569",
-      "nazwisko_imie": "OSMÓLSKI Bartosz",
-      "tytul_kategoria": "II",
-      "rank_fide": "1525",
-      "klub": "MUKS STOCZEK 45 Białystok",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "463",
+      "id": "465",
       "id_pzszach": "63019",
       "nazwisko_imie": "STEFANOWICZ Kacper",
       "tytul_kategoria": "III",
@@ -4170,7 +4188,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "464",
+      "id": "466",
       "id_pzszach": "10298",
       "nazwisko_imie": "HAŃCZARUK Maciej",
       "tytul_kategoria": "III",
@@ -4179,7 +4197,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "465",
+      "id": "467",
       "id_pzszach": "97242",
       "nazwisko_imie": "TRYBURSKI Szymon",
       "tytul_kategoria": "II",
@@ -4188,7 +4206,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "466",
+      "id": "468",
       "id_pzszach": "140079",
       "nazwisko_imie": "TAŁAŁAJ Kuba",
       "tytul_kategoria": "III",
@@ -4197,7 +4215,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "467",
+      "id": "469",
       "id_pzszach": "69850",
       "nazwisko_imie": "WIECZOREK Ewa",
       "tytul_kategoria": "II",
@@ -4206,7 +4224,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "468",
+      "id": "470",
       "id_pzszach": "38188",
       "nazwisko_imie": "PODSTOLSKI Igor",
       "tytul_kategoria": "II",
@@ -4215,7 +4233,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "469",
+      "id": "471",
       "id_pzszach": "42317",
       "nazwisko_imie": "MISIEWICZ Tomasz",
       "tytul_kategoria": "II",
@@ -4224,7 +4242,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "470",
+      "id": "472",
       "id_pzszach": "47151",
       "nazwisko_imie": "CHOJNOWSKA Karolina",
       "tytul_kategoria": "II",
@@ -4233,7 +4251,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "471",
+      "id": "473",
       "id_pzszach": "61504",
       "nazwisko_imie": "MALINOWSKI Andrzej",
       "tytul_kategoria": "II",
@@ -4242,7 +4260,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "472",
+      "id": "474",
       "id_pzszach": "119197",
       "nazwisko_imie": "ZACHAR Stanisław",
       "tytul_kategoria": "II",
@@ -4251,7 +4269,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "473",
+      "id": "475",
       "id_pzszach": "57989",
       "nazwisko_imie": "SKROUBA Jakub",
       "tytul_kategoria": "II",
@@ -4260,39 +4278,21 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "474",
-      "id_pzszach": "84285",
-      "nazwisko_imie": "PERKOWSKI Dawid",
-      "tytul_kategoria": "II",
-      "rank_fide": "1516",
-      "klub": "MUKS STOCZEK 45 Białystok",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "475",
-      "id_pzszach": "110056",
-      "nazwisko_imie": "SŁAWIŃSKI Krzysztof",
-      "tytul_kategoria": "II",
-      "rank_fide": "1516",
-      "klub": "KSz Hetman Białystok",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
       "id": "476",
-      "id_pzszach": "75728",
-      "nazwisko_imie": "GÓRKA Robert",
-      "tytul_kategoria": "II",
-      "rank_fide": "1515",
-      "klub": "LUKSz ORIENT Sokółka",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "477",
       "id_pzszach": "75904",
       "nazwisko_imie": "PAPPAI Kamil Felix",
       "tytul_kategoria": "III",
       "rank_fide": "1515",
       "klub": "",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "477",
+      "id_pzszach": "111071",
+      "nazwisko_imie": "HOŁOWIENKO Kacper",
+      "tytul_kategoria": "II",
+      "rank_fide": "1515",
+      "klub": "MUKS STOCZEK 45 Białystok",
       "wojewodztwo_zwiazek": "PL"
     },
     {
@@ -4387,6 +4387,15 @@
     },
     {
       "id": "488",
+      "id_pzszach": "75728",
+      "nazwisko_imie": "GÓRKA Robert",
+      "tytul_kategoria": "II",
+      "rank_fide": "1510",
+      "klub": "LUKSz ORIENT Sokółka",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "489",
       "id_pzszach": "116581",
       "nazwisko_imie": "KRÓL Michał",
       "tytul_kategoria": "II",
@@ -4395,7 +4404,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "489",
+      "id": "490",
       "id_pzszach": "84217",
       "nazwisko_imie": "PAWLUCZUK Jerzy",
       "tytul_kategoria": "III",
@@ -4404,7 +4413,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "490",
+      "id": "491",
       "id_pzszach": "68675",
       "nazwisko_imie": "WISZNIEWSKI Stanisław",
       "tytul_kategoria": "II",
@@ -4413,7 +4422,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "491",
+      "id": "492",
+      "id_pzszach": "147959",
+      "nazwisko_imie": "GRECKI Szymon",
+      "tytul_kategoria": "II",
+      "rank_fide": "1506",
+      "klub": "KS Zaszachowani",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "493",
       "id_pzszach": "64088",
       "nazwisko_imie": "ŁOZOWSKI Marcin",
       "tytul_kategoria": "",
@@ -4422,7 +4440,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "492",
+      "id": "494",
       "id_pzszach": "72470",
       "nazwisko_imie": "PISZCZATOWSKI Zbigniew",
       "tytul_kategoria": "II",
@@ -4431,7 +4449,16 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "493",
+      "id": "495",
+      "id_pzszach": "112940",
+      "nazwisko_imie": "HOŁOWIENKO Natalia",
+      "tytul_kategoria": "II",
+      "rank_fide": "1504",
+      "klub": "MUKS STOCZEK 45 Białystok",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "496",
       "id_pzszach": "61229",
       "nazwisko_imie": "JANKOWSKI Kacper",
       "tytul_kategoria": "II",
@@ -4440,7 +4467,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "494",
+      "id": "497",
       "id_pzszach": "96148",
       "nazwisko_imie": "MILEWSKI Filip",
       "tytul_kategoria": "II",
@@ -4449,7 +4476,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "495",
+      "id": "498",
       "id_pzszach": "115262",
       "nazwisko_imie": "PROKOP Jakub",
       "tytul_kategoria": "III",
@@ -4458,7 +4485,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "496",
+      "id": "499",
       "id_pzszach": "54049",
       "nazwisko_imie": "WORONIS Sabrina",
       "tytul_kategoria": "II",
@@ -4467,39 +4494,12 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "497",
+      "id": "500",
       "id_pzszach": "72033",
       "nazwisko_imie": "GREŚ Rafał",
       "tytul_kategoria": "II",
       "rank_fide": "1502",
       "klub": "MUKS STOCZEK 45 Białystok",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "498",
-      "id_pzszach": "123155",
-      "nazwisko_imie": "OSTROWSKI Maciej",
-      "tytul_kategoria": "III",
-      "rank_fide": "1502",
-      "klub": "KS Zaszachowani",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "499",
-      "id_pzszach": "67834",
-      "nazwisko_imie": "OLSZEWSKI Piotr",
-      "tytul_kategoria": "II",
-      "rank_fide": "1501",
-      "klub": "",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "500",
-      "id_pzszach": "124026",
-      "nazwisko_imie": "SADOWSKI Łukasz",
-      "tytul_kategoria": "II",
-      "rank_fide": "1501",
-      "klub": "KS Zaszachowani",
       "wojewodztwo_zwiazek": "PL"
     }
   ]

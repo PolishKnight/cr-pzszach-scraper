@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-01T18:28:31.536Z",
+  "createdAt": "2026-12-07T10:53:21.457Z",
   "totalRecords": 10,
   "data": [
     {
@@ -7,7 +7,7 @@
       "id_pzszach": "27071",
       "nazwisko_imie": "TECLAF Paweł",
       "tytul_kategoria": "GM",
-      "rank_fide": "2571",
+      "rank_fide": "2579",
       "klub": "KKS ORMUZD Kartuzy",
       "wojewodztwo_zwiazek": "PO"
     },
@@ -31,20 +31,20 @@
     },
     {
       "id": "4",
+      "id_pzszach": "85693",
+      "nazwisko_imie": "KORSZAŃSKI Stanisław",
+      "tytul_kategoria": "FM",
+      "rank_fide": "2336",
+      "klub": "UKS KORONA Gdańsk",
+      "wojewodztwo_zwiazek": "PO"
+    },
+    {
+      "id": "5",
       "id_pzszach": "4672",
       "nazwisko_imie": "GRAFF Grzegorz",
       "tytul_kategoria": "M",
       "rank_fide": "2331",
       "klub": "",
-      "wojewodztwo_zwiazek": "PO"
-    },
-    {
-      "id": "5",
-      "id_pzszach": "85693",
-      "nazwisko_imie": "KORSZAŃSKI Stanisław",
-      "tytul_kategoria": "FM",
-      "rank_fide": "2327",
-      "klub": "UKS KORONA Gdańsk",
       "wojewodztwo_zwiazek": "PO"
     },
     {
@@ -85,11 +85,11 @@
     },
     {
       "id": "10",
-      "id_pzszach": "71658",
-      "nazwisko_imie": "LIŚKIEWICZ Jakub",
-      "tytul_kategoria": "FM",
-      "rank_fide": "2291",
-      "klub": "UKS GEDANENSIS Gdańsk",
+      "id_pzszach": "4663",
+      "nazwisko_imie": "DŁUGOSZ Jędrzej",
+      "tytul_kategoria": "M",
+      "rank_fide": "2285",
+      "klub": "UKS KORONA Gdańsk",
       "wojewodztwo_zwiazek": "PO"
     }
   ]

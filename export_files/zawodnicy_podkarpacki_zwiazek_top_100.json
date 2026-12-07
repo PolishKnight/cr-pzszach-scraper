@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-01T18:28:22.730Z",
+  "createdAt": "2026-12-07T10:53:12.652Z",
   "totalRecords": 100,
   "data": [
     {
@@ -34,7 +34,7 @@
       "id_pzszach": "2736",
       "nazwisko_imie": "KEMPIŃSKI Robert",
       "tytul_kategoria": "GM",
-      "rank_fide": "2507",
+      "rank_fide": "2502",
       "klub": "KSz OZ Rzeszów",
       "wojewodztwo_zwiazek": "PK"
     },
@@ -43,7 +43,7 @@
       "id_pzszach": "30627",
       "nazwisko_imie": "FUS Jakub",
       "tytul_kategoria": "IM",
-      "rank_fide": "2452",
+      "rank_fide": "2455",
       "klub": "KSz OZ Rzeszów",
       "wojewodztwo_zwiazek": "PK"
     },
@@ -60,22 +60,13 @@
       "id": "7",
       "id_pzszach": "43029",
       "nazwisko_imie": "CZERNEK Tymon",
-      "tytul_kategoria": "FM",
+      "tytul_kategoria": "IM",
       "rank_fide": "2432",
       "klub": "LKSz GCKiP Czarna",
       "wojewodztwo_zwiazek": "PK"
     },
     {
       "id": "8",
-      "id_pzszach": "68423",
-      "nazwisko_imie": "ZIELONKA Adam",
-      "tytul_kategoria": "IM",
-      "rank_fide": "2406",
-      "klub": "KSz OZ Rzeszów",
-      "wojewodztwo_zwiazek": "PK"
-    },
-    {
-      "id": "9",
       "id_pzszach": "45824",
       "nazwisko_imie": "TURSKI Bartłomiej",
       "tytul_kategoria": "FM",
@@ -84,30 +75,39 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "10",
+      "id": "9",
       "id_pzszach": "87285",
       "nazwisko_imie": "RADZIMSKI Antoni",
       "tytul_kategoria": "IM",
-      "rank_fide": "2392",
+      "rank_fide": "2395",
       "klub": "LKSz GCKiP Czarna",
+      "wojewodztwo_zwiazek": "PK"
+    },
+    {
+      "id": "10",
+      "id_pzszach": "68423",
+      "nazwisko_imie": "ZIELONKA Adam",
+      "tytul_kategoria": "IM",
+      "rank_fide": "2385",
+      "klub": "KSz OZ Rzeszów",
       "wojewodztwo_zwiazek": "PK"
     },
     {
       "id": "11",
-      "id_pzszach": "59795",
-      "nazwisko_imie": "RAZIN Vadim",
-      "tytul_kategoria": "II",
-      "rank_fide": "2366",
-      "klub": "",
+      "id_pzszach": "86560",
+      "nazwisko_imie": "GOLIS Wiktor",
+      "tytul_kategoria": "FM",
+      "rank_fide": "2360",
+      "klub": "LKSz GCKiP Czarna",
       "wojewodztwo_zwiazek": "PK"
     },
     {
       "id": "12",
-      "id_pzszach": "86560",
-      "nazwisko_imie": "GOLIS Wiktor",
-      "tytul_kategoria": "FM",
-      "rank_fide": "2364",
-      "klub": "LKSz GCKiP Czarna",
+      "id_pzszach": "59795",
+      "nazwisko_imie": "RAZIN Vadim",
+      "tytul_kategoria": "II",
+      "rank_fide": "2359",
+      "klub": "",
       "wojewodztwo_zwiazek": "PK"
     },
     {
@@ -148,6 +148,15 @@
     },
     {
       "id": "17",
+      "id_pzszach": "47163",
+      "nazwisko_imie": "CHYŻY Jakub",
+      "tytul_kategoria": "FM",
+      "rank_fide": "2338",
+      "klub": "LKSz GCKiP Czarna",
+      "wojewodztwo_zwiazek": "PK"
+    },
+    {
+      "id": "18",
       "id_pzszach": "10558",
       "nazwisko_imie": "LEWICKI Mirosław",
       "tytul_kategoria": "IM",
@@ -156,21 +165,12 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "18",
+      "id": "19",
       "id_pzszach": "2898",
       "nazwisko_imie": "PIŃSKI Jan",
       "tytul_kategoria": "IM",
       "rank_fide": "2328",
       "klub": "LKS PARNAS Stara Wieś",
-      "wojewodztwo_zwiazek": "PK"
-    },
-    {
-      "id": "19",
-      "id_pzszach": "47163",
-      "nazwisko_imie": "CHYŻY Jakub",
-      "tytul_kategoria": "FM",
-      "rank_fide": "2328",
-      "klub": "LKSz GCKiP Czarna",
       "wojewodztwo_zwiazek": "PK"
     },
     {
@@ -193,15 +193,6 @@
     },
     {
       "id": "22",
-      "id_pzszach": "63351",
-      "nazwisko_imie": "KRAWCZYK Flawian",
-      "tytul_kategoria": "CM",
-      "rank_fide": "2306",
-      "klub": "LKSz GCKiP Czarna",
-      "wojewodztwo_zwiazek": "PK"
-    },
-    {
-      "id": "23",
       "id_pzszach": "63170",
       "nazwisko_imie": "SMOLKOV Igor",
       "tytul_kategoria": "",
@@ -210,25 +201,25 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "24",
-      "id_pzszach": "95912",
-      "nazwisko_imie": "MROZOWSKI Nikodem",
-      "tytul_kategoria": "FM",
-      "rank_fide": "2302",
+      "id": "23",
+      "id_pzszach": "60995",
+      "nazwisko_imie": "ZIĘBA Hubert",
+      "tytul_kategoria": "CM",
+      "rank_fide": "2303",
       "klub": "KSz OZ Rzeszów",
+      "wojewodztwo_zwiazek": "PK"
+    },
+    {
+      "id": "24",
+      "id_pzszach": "63351",
+      "nazwisko_imie": "KRAWCZYK Flawian",
+      "tytul_kategoria": "CM",
+      "rank_fide": "2298",
+      "klub": "LKSz GCKiP Czarna",
       "wojewodztwo_zwiazek": "PK"
     },
     {
       "id": "25",
-      "id_pzszach": "60995",
-      "nazwisko_imie": "ZIĘBA Hubert",
-      "tytul_kategoria": "CM",
-      "rank_fide": "2297",
-      "klub": "KSz OZ Rzeszów",
-      "wojewodztwo_zwiazek": "PK"
-    },
-    {
-      "id": "26",
       "id_pzszach": "2837",
       "nazwisko_imie": "MARSZAŁEK Maciej",
       "tytul_kategoria": "FM",
@@ -237,7 +228,7 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "27",
+      "id": "26",
       "id_pzszach": "3996",
       "nazwisko_imie": "KROGULSKI Grzegorz",
       "tytul_kategoria": "M",
@@ -246,11 +237,20 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
+      "id": "27",
+      "id_pzszach": "95912",
+      "nazwisko_imie": "MROZOWSKI Nikodem",
+      "tytul_kategoria": "FM",
+      "rank_fide": "2285",
+      "klub": "KSz OZ Rzeszów",
+      "wojewodztwo_zwiazek": "PK"
+    },
+    {
       "id": "28",
       "id_pzszach": "9822",
       "nazwisko_imie": "BATOR Robert",
       "tytul_kategoria": "IM",
-      "rank_fide": "2275",
+      "rank_fide": "2278",
       "klub": "LKS PARNAS Stara Wieś",
       "wojewodztwo_zwiazek": "PK"
     },
@@ -292,6 +292,15 @@
     },
     {
       "id": "33",
+      "id_pzszach": "10567",
+      "nazwisko_imie": "MIKA Tomasz",
+      "tytul_kategoria": "CM",
+      "rank_fide": "2229",
+      "klub": "MKSz GRYF Dębica",
+      "wojewodztwo_zwiazek": "PK"
+    },
+    {
+      "id": "34",
       "id_pzszach": "41091",
       "nazwisko_imie": "KHAMITSKIY Sergei",
       "tytul_kategoria": "",
@@ -300,7 +309,7 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "34",
+      "id": "35",
       "id_pzszach": "43503",
       "nazwisko_imie": "WIKAR Martyna",
       "tytul_kategoria": "WIM",
@@ -309,7 +318,7 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "35",
+      "id": "36",
       "id_pzszach": "59940",
       "nazwisko_imie": "NECHAEV Andrei",
       "tytul_kategoria": "",
@@ -318,20 +327,11 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "36",
-      "id_pzszach": "10567",
-      "nazwisko_imie": "MIKA Tomasz",
-      "tytul_kategoria": "CM",
-      "rank_fide": "2213",
-      "klub": "MKSz GRYF Dębica",
-      "wojewodztwo_zwiazek": "PK"
-    },
-    {
       "id": "37",
       "id_pzszach": "17106",
       "nazwisko_imie": "MROZOWSKI Patryk",
       "tytul_kategoria": "CM",
-      "rank_fide": "2204",
+      "rank_fide": "2209",
       "klub": "MKSz GRYF Dębica",
       "wojewodztwo_zwiazek": "PK"
     },
@@ -373,11 +373,11 @@
     },
     {
       "id": "42",
-      "id_pzszach": "93153",
-      "nazwisko_imie": "EJSYMONT Eryk",
-      "tytul_kategoria": "CM",
-      "rank_fide": "2184",
-      "klub": "LKSz GCKiP Czarna",
+      "id_pzszach": "68277",
+      "nazwisko_imie": "FUTYMA Dawid",
+      "tytul_kategoria": "I++",
+      "rank_fide": "2186",
+      "klub": "KSz OZ Rzeszów",
       "wojewodztwo_zwiazek": "PK"
     },
     {
@@ -400,15 +400,6 @@
     },
     {
       "id": "45",
-      "id_pzszach": "68277",
-      "nazwisko_imie": "FUTYMA Dawid",
-      "tytul_kategoria": "I++",
-      "rank_fide": "2176",
-      "klub": "KSz OZ Rzeszów",
-      "wojewodztwo_zwiazek": "PK"
-    },
-    {
-      "id": "46",
       "id_pzszach": "4134",
       "nazwisko_imie": "ZIELIŃSKI Grzegorz",
       "tytul_kategoria": "K",
@@ -417,7 +408,7 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "47",
+      "id": "46",
       "id_pzszach": "19741",
       "nazwisko_imie": "WIŚNIEWSKI Michał",
       "tytul_kategoria": "FM",
@@ -426,7 +417,7 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "48",
+      "id": "47",
       "id_pzszach": "3920",
       "nazwisko_imie": "BORCZ Jerzy",
       "tytul_kategoria": "K",
@@ -435,7 +426,7 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "49",
+      "id": "48",
       "id_pzszach": "28998",
       "nazwisko_imie": "DŹWIERZYŃSKI Bartosz",
       "tytul_kategoria": "K",
@@ -444,7 +435,7 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "50",
+      "id": "49",
       "id_pzszach": "4058",
       "nazwisko_imie": "PASZKIEWICZ Tomasz",
       "tytul_kategoria": "I++",
@@ -453,11 +444,20 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "51",
+      "id": "50",
       "id_pzszach": "10559",
       "nazwisko_imie": "LEWTAK Dominik",
       "tytul_kategoria": "K+",
       "rank_fide": "2165",
+      "klub": "LKSz GCKiP Czarna",
+      "wojewodztwo_zwiazek": "PK"
+    },
+    {
+      "id": "51",
+      "id_pzszach": "93157",
+      "nazwisko_imie": "EJSYMONT Blanka",
+      "tytul_kategoria": "WFM",
+      "rank_fide": "2153",
       "klub": "LKSz GCKiP Czarna",
       "wojewodztwo_zwiazek": "PK"
     },
@@ -490,6 +490,15 @@
     },
     {
       "id": "55",
+      "id_pzszach": "4107",
+      "nazwisko_imie": "TOCZEK Grzegorz",
+      "tytul_kategoria": "FM",
+      "rank_fide": "2143",
+      "klub": "TSz SKOCZEK Sędziszów Małopolski",
+      "wojewodztwo_zwiazek": "PK"
+    },
+    {
+      "id": "56",
       "id_pzszach": "1430",
       "nazwisko_imie": "ROSENBEIGER Alan",
       "tytul_kategoria": "CM",
@@ -498,7 +507,7 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "56",
+      "id": "57",
       "id_pzszach": "4093",
       "nazwisko_imie": "SYGULSKI Paweł",
       "tytul_kategoria": "K",
@@ -507,34 +516,7 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "57",
-      "id_pzszach": "4107",
-      "nazwisko_imie": "TOCZEK Grzegorz",
-      "tytul_kategoria": "FM",
-      "rank_fide": "2139",
-      "klub": "TSz SKOCZEK Sędziszów Małopolski",
-      "wojewodztwo_zwiazek": "PK"
-    },
-    {
       "id": "58",
-      "id_pzszach": "93157",
-      "nazwisko_imie": "EJSYMONT Blanka",
-      "tytul_kategoria": "WFM",
-      "rank_fide": "2138",
-      "klub": "LKSz GCKiP Czarna",
-      "wojewodztwo_zwiazek": "PK"
-    },
-    {
-      "id": "59",
-      "id_pzszach": "3992",
-      "nazwisko_imie": "KOPCZYK Daniel",
-      "tytul_kategoria": "K++",
-      "rank_fide": "2137",
-      "klub": "LKS SANOVIA Lesko",
-      "wojewodztwo_zwiazek": "PK"
-    },
-    {
-      "id": "60",
       "id_pzszach": "4115",
       "nazwisko_imie": "WENC Paweł",
       "tytul_kategoria": "K",
@@ -543,7 +525,7 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "61",
+      "id": "59",
       "id_pzszach": "4129",
       "nazwisko_imie": "ZASKALSKI Paweł",
       "tytul_kategoria": "K",
@@ -552,7 +534,16 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "62",
+      "id": "60",
+      "id_pzszach": "3992",
+      "nazwisko_imie": "KOPCZYK Daniel",
+      "tytul_kategoria": "K++",
+      "rank_fide": "2131",
+      "klub": "LKS SANOVIA Lesko",
+      "wojewodztwo_zwiazek": "PK"
+    },
+    {
+      "id": "61",
       "id_pzszach": "4014",
       "nazwisko_imie": "LIS Marek",
       "tytul_kategoria": "K",
@@ -561,7 +552,7 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "63",
+      "id": "62",
       "id_pzszach": "37131",
       "nazwisko_imie": "KYRYCHENKO Maryan",
       "tytul_kategoria": "",
@@ -570,7 +561,7 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "64",
+      "id": "63",
       "id_pzszach": "3807",
       "nazwisko_imie": "BRANOWSKI Mieczysław",
       "tytul_kategoria": "I",
@@ -579,7 +570,7 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "65",
+      "id": "64",
       "id_pzszach": "4071",
       "nazwisko_imie": "SENDERA Jarosław",
       "tytul_kategoria": "FM",
@@ -588,7 +579,7 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "66",
+      "id": "65",
       "id_pzszach": "3911",
       "nazwisko_imie": "AUGUSTYN Sebastian",
       "tytul_kategoria": "K",
@@ -597,7 +588,7 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "67",
+      "id": "66",
       "id_pzszach": "59621",
       "nazwisko_imie": "HRABINSKA Myroslava",
       "tytul_kategoria": "II",
@@ -606,7 +597,7 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "68",
+      "id": "67",
       "id_pzszach": "4074",
       "nazwisko_imie": "SMOŁA Michał",
       "tytul_kategoria": "K+",
@@ -615,12 +606,21 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "69",
+      "id": "68",
       "id_pzszach": "6499",
       "nazwisko_imie": "PUCZYŁOWSKI Marcin",
       "tytul_kategoria": "K",
       "rank_fide": "2124",
       "klub": "MKSz GRYF Dębica",
+      "wojewodztwo_zwiazek": "PK"
+    },
+    {
+      "id": "69",
+      "id_pzszach": "93153",
+      "nazwisko_imie": "EJSYMONT Eryk",
+      "tytul_kategoria": "CM",
+      "rank_fide": "2124",
+      "klub": "LKSz GCKiP Czarna",
       "wojewodztwo_zwiazek": "PK"
     },
     {
@@ -634,6 +634,15 @@
     },
     {
       "id": "71",
+      "id_pzszach": "3977",
+      "nazwisko_imie": "KASPEREK Ryszard",
+      "tytul_kategoria": "FM",
+      "rank_fide": "2116",
+      "klub": "MKSz GRYF Dębica",
+      "wojewodztwo_zwiazek": "PK"
+    },
+    {
+      "id": "72",
       "id_pzszach": "4138",
       "nazwisko_imie": "ZYGO Władysław",
       "tytul_kategoria": "K",
@@ -642,16 +651,16 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "72",
-      "id_pzszach": "3977",
-      "nazwisko_imie": "KASPEREK Ryszard",
-      "tytul_kategoria": "FM",
+      "id": "73",
+      "id_pzszach": "58711",
+      "nazwisko_imie": "TOKARZ Izabela",
+      "tytul_kategoria": "WFM",
       "rank_fide": "2112",
-      "klub": "MKSz GRYF Dębica",
+      "klub": "KSz OZ Rzeszów",
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "73",
+      "id": "74",
       "id_pzszach": "40516",
       "nazwisko_imie": "KUCHARSKI Bartłomiej",
       "tytul_kategoria": "K",
@@ -660,7 +669,7 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "74",
+      "id": "75",
       "id_pzszach": "21552",
       "nazwisko_imie": "KANARKIEWICZ Michał",
       "tytul_kategoria": "K",
@@ -669,7 +678,16 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "75",
+      "id": "76",
+      "id_pzszach": "70103",
+      "nazwisko_imie": "NATOLI Alessia",
+      "tytul_kategoria": "WFM",
+      "rank_fide": "2104",
+      "klub": "LKSz GCKiP Czarna",
+      "wojewodztwo_zwiazek": "PK"
+    },
+    {
+      "id": "77",
       "id_pzszach": "4061",
       "nazwisko_imie": "PIETRUCHA Ryszard",
       "tytul_kategoria": "I",
@@ -678,39 +696,21 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "76",
+      "id": "78",
+      "id_pzszach": "4065",
+      "nazwisko_imie": "PULIK Krzysztof",
+      "tytul_kategoria": "K",
+      "rank_fide": "2103",
+      "klub": "KS SZACHOWNICA Rzeszów",
+      "wojewodztwo_zwiazek": "PK"
+    },
+    {
+      "id": "79",
       "id_pzszach": "4096",
       "nazwisko_imie": "SZARO Jarosław",
       "tytul_kategoria": "I+",
       "rank_fide": "2102",
       "klub": "LKS SANOVIA Lesko",
-      "wojewodztwo_zwiazek": "PK"
-    },
-    {
-      "id": "77",
-      "id_pzszach": "59491",
-      "nazwisko_imie": "KULIG Paweł",
-      "tytul_kategoria": "CM",
-      "rank_fide": "2097",
-      "klub": "MKSz GRYF Dębica",
-      "wojewodztwo_zwiazek": "PK"
-    },
-    {
-      "id": "78",
-      "id_pzszach": "70103",
-      "nazwisko_imie": "NATOLI Alessia",
-      "tytul_kategoria": "WFM",
-      "rank_fide": "2097",
-      "klub": "LKSz GCKiP Czarna",
-      "wojewodztwo_zwiazek": "PK"
-    },
-    {
-      "id": "79",
-      "id_pzszach": "58711",
-      "nazwisko_imie": "TOKARZ Izabela",
-      "tytul_kategoria": "WFM",
-      "rank_fide": "2093",
-      "klub": "KSz OZ Rzeszów",
       "wojewodztwo_zwiazek": "PK"
     },
     {
@@ -751,33 +751,24 @@
     },
     {
       "id": "84",
-      "id_pzszach": "4065",
-      "nazwisko_imie": "PULIK Krzysztof",
-      "tytul_kategoria": "K",
-      "rank_fide": "2081",
-      "klub": "KS SZACHOWNICA Rzeszów",
+      "id_pzszach": "59491",
+      "nazwisko_imie": "KULIG Paweł",
+      "tytul_kategoria": "CM",
+      "rank_fide": "2078",
+      "klub": "MKSz GRYF Dębica",
       "wojewodztwo_zwiazek": "PK"
     },
     {
       "id": "85",
-      "id_pzszach": "113175",
-      "nazwisko_imie": "KUCHEROV Lev",
-      "tytul_kategoria": "I+",
-      "rank_fide": "2079",
-      "klub": "LKS PARNAS Stara Wieś",
-      "wojewodztwo_zwiazek": "PK"
-    },
-    {
-      "id": "86",
       "id_pzszach": "3916",
       "nazwisko_imie": "BEŁZO Krzysztof",
       "tytul_kategoria": "CM",
       "rank_fide": "2070",
-      "klub": "KSz SDK-LOTNIK Mielec",
+      "klub": "",
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "87",
+      "id": "86",
       "id_pzszach": "23641",
       "nazwisko_imie": "MIĄSIK Adrian",
       "tytul_kategoria": "I++",
@@ -786,7 +777,7 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "88",
+      "id": "87",
       "id_pzszach": "4063",
       "nazwisko_imie": "PRZYBYŁA Tomasz",
       "tytul_kategoria": "I",
@@ -795,7 +786,7 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "89",
+      "id": "88",
       "id_pzszach": "62852",
       "nazwisko_imie": "SOLOVYOV Oleksandr",
       "tytul_kategoria": "",
@@ -804,12 +795,21 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "90",
+      "id": "89",
       "id_pzszach": "4050",
       "nazwisko_imie": "OSTROWSKI Tadeusz",
       "tytul_kategoria": "I",
       "rank_fide": "2054",
       "klub": "LKS MECHANIZATOR Ustrzyki Dolne",
+      "wojewodztwo_zwiazek": "PK"
+    },
+    {
+      "id": "90",
+      "id_pzszach": "117556",
+      "nazwisko_imie": "WILCZEK Kajetan",
+      "tytul_kategoria": "I+",
+      "rank_fide": "2052",
+      "klub": "KSz OZ Rzeszów",
       "wojewodztwo_zwiazek": "PK"
     },
     {
@@ -877,6 +877,15 @@
     },
     {
       "id": "98",
+      "id_pzszach": "113175",
+      "nazwisko_imie": "KUCHEROV Lev",
+      "tytul_kategoria": "I+",
+      "rank_fide": "2042",
+      "klub": "LKS PARNAS Stara Wieś",
+      "wojewodztwo_zwiazek": "PK"
+    },
+    {
+      "id": "99",
       "id_pzszach": "3820",
       "nazwisko_imie": "SZELC Adam",
       "tytul_kategoria": "I++",
@@ -885,21 +894,12 @@
       "wojewodztwo_zwiazek": "PK"
     },
     {
-      "id": "99",
+      "id": "100",
       "id_pzszach": "4019",
       "nazwisko_imie": "LORENC Marian",
       "tytul_kategoria": "K",
       "rank_fide": "2039",
       "klub": "KKSz URANIA Krosno",
-      "wojewodztwo_zwiazek": "PK"
-    },
-    {
-      "id": "100",
-      "id_pzszach": "3985",
-      "nazwisko_imie": "KOBAK Jakub",
-      "tytul_kategoria": "I",
-      "rank_fide": "2037",
-      "klub": "",
       "wojewodztwo_zwiazek": "PK"
     }
   ]

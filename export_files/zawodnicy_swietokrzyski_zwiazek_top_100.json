@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-11-30T10:56:03.445Z",
+  "createdAt": "2026-12-07T10:53:25.603Z",
   "totalRecords": 100,
   "data": [
     {
@@ -112,20 +112,20 @@
     },
     {
       "id": "13",
+      "id_pzszach": "48484",
+      "nazwisko_imie": "TRYBUŚ Daniel",
+      "tytul_kategoria": "K",
+      "rank_fide": "2094",
+      "klub": "KMKSzach VICTORIA KOMPLEXBUD",
+      "wojewodztwo_zwiazek": "SK"
+    },
+    {
+      "id": "14",
       "id_pzszach": "5060",
       "nazwisko_imie": "SZCZUKIEWICZ Andrzej",
       "tytul_kategoria": "I++",
       "rank_fide": "2085",
       "klub": "",
-      "wojewodztwo_zwiazek": "SK"
-    },
-    {
-      "id": "14",
-      "id_pzszach": "48484",
-      "nazwisko_imie": "TRYBUŚ Daniel",
-      "tytul_kategoria": "K",
-      "rank_fide": "2075",
-      "klub": "KMKSzach VICTORIA KOMPLEXBUD",
       "wojewodztwo_zwiazek": "SK"
     },
     {
@@ -202,20 +202,20 @@
     },
     {
       "id": "23",
-      "id_pzszach": "49296",
-      "nazwisko_imie": "SEREWA Antoni",
-      "tytul_kategoria": "I++",
-      "rank_fide": "2022",
-      "klub": "KMKSzach VICTORIA KOMPLEXBUD",
-      "wojewodztwo_zwiazek": "SK"
-    },
-    {
-      "id": "24",
       "id_pzszach": "5050",
       "nazwisko_imie": "SKRZYPCZAK Anna",
       "tytul_kategoria": "K+",
       "rank_fide": "2015",
       "klub": "HETMAN Ostrowiec Świętokrzyski",
+      "wojewodztwo_zwiazek": "SK"
+    },
+    {
+      "id": "24",
+      "id_pzszach": "49296",
+      "nazwisko_imie": "SEREWA Antoni",
+      "tytul_kategoria": "I++",
+      "rank_fide": "2011",
+      "klub": "KMKSzach VICTORIA KOMPLEXBUD",
       "wojewodztwo_zwiazek": "SK"
     },
     {
@@ -328,20 +328,20 @@
     },
     {
       "id": "37",
+      "id_pzszach": "120610",
+      "nazwisko_imie": "KOWALCZYK Piotr",
+      "tytul_kategoria": "I",
+      "rank_fide": "1973",
+      "klub": "Fundacja DOBRY RUCH",
+      "wojewodztwo_zwiazek": "SK"
+    },
+    {
+      "id": "38",
       "id_pzszach": "4975",
       "nazwisko_imie": "KOZIEJ Maciej",
       "tytul_kategoria": "FM",
       "rank_fide": "1971",
       "klub": "KMKSzach VICTORIA KOMPLEXBUD",
-      "wojewodztwo_zwiazek": "SK"
-    },
-    {
-      "id": "38",
-      "id_pzszach": "65195",
-      "nazwisko_imie": "PARTYKA Wiktor",
-      "tytul_kategoria": "I",
-      "rank_fide": "1967",
-      "klub": "HETMAN Ostrowiec Świętokrzyski",
       "wojewodztwo_zwiazek": "SK"
     },
     {
@@ -355,6 +355,15 @@
     },
     {
       "id": "40",
+      "id_pzszach": "65195",
+      "nazwisko_imie": "PARTYKA Wiktor",
+      "tytul_kategoria": "I",
+      "rank_fide": "1961",
+      "klub": "HETMAN Ostrowiec Świętokrzyski",
+      "wojewodztwo_zwiazek": "SK"
+    },
+    {
+      "id": "41",
       "id_pzszach": "2848",
       "nazwisko_imie": "MRÓZ Waldemar",
       "tytul_kategoria": "I++",
@@ -363,7 +372,7 @@
       "wojewodztwo_zwiazek": "SK"
     },
     {
-      "id": "41",
+      "id": "42",
       "id_pzszach": "4969",
       "nazwisko_imie": "BORATYŃSKI Piotr",
       "tytul_kategoria": "I",
@@ -372,7 +381,7 @@
       "wojewodztwo_zwiazek": "SK"
     },
     {
-      "id": "42",
+      "id": "43",
       "id_pzszach": "5062",
       "nazwisko_imie": "SZYMANSKI Grzegorz",
       "tytul_kategoria": "I",
@@ -381,7 +390,7 @@
       "wojewodztwo_zwiazek": "SK"
     },
     {
-      "id": "43",
+      "id": "44",
       "id_pzszach": "23237",
       "nazwisko_imie": "CHOINA Michał",
       "tytul_kategoria": "I++",
@@ -390,7 +399,7 @@
       "wojewodztwo_zwiazek": "SK"
     },
     {
-      "id": "44",
+      "id": "45",
       "id_pzszach": "4976",
       "nazwisko_imie": "KUSPAK Aleksander",
       "tytul_kategoria": "I+",
@@ -399,7 +408,7 @@
       "wojewodztwo_zwiazek": "SK"
     },
     {
-      "id": "45",
+      "id": "46",
       "id_pzszach": "31354",
       "nazwisko_imie": "KACZMARSKA-KĘDZIERSKA Joanna",
       "tytul_kategoria": "K++",
@@ -408,7 +417,7 @@
       "wojewodztwo_zwiazek": "SK"
     },
     {
-      "id": "46",
+      "id": "47",
       "id_pzszach": "24368",
       "nazwisko_imie": "ARENDARSKI Łukasz",
       "tytul_kategoria": "II",
@@ -417,7 +426,7 @@
       "wojewodztwo_zwiazek": "SK"
     },
     {
-      "id": "47",
+      "id": "48",
       "id_pzszach": "25968",
       "nazwisko_imie": "KAPUT Roman",
       "tytul_kategoria": "II+",
@@ -426,7 +435,7 @@
       "wojewodztwo_zwiazek": "SK"
     },
     {
-      "id": "48",
+      "id": "49",
       "id_pzszach": "40427",
       "nazwisko_imie": "MŁYNARSKI Kamil",
       "tytul_kategoria": "I++",
@@ -435,7 +444,7 @@
       "wojewodztwo_zwiazek": "SK"
     },
     {
-      "id": "49",
+      "id": "50",
       "id_pzszach": "5005",
       "nazwisko_imie": "GIEMZA Joanna",
       "tytul_kategoria": "K",
@@ -444,7 +453,16 @@
       "wojewodztwo_zwiazek": "SK"
     },
     {
-      "id": "50",
+      "id": "51",
+      "id_pzszach": "2495",
+      "nazwisko_imie": "POMAGALSKI Marcin",
+      "tytul_kategoria": "I++",
+      "rank_fide": "1928",
+      "klub": "LKS Skała Tumlin",
+      "wojewodztwo_zwiazek": "SK"
+    },
+    {
+      "id": "52",
       "id_pzszach": "23235",
       "nazwisko_imie": "CHOINA Adam",
       "tytul_kategoria": "I+",
@@ -453,7 +471,7 @@
       "wojewodztwo_zwiazek": "SK"
     },
     {
-      "id": "51",
+      "id": "53",
       "id_pzszach": "46399",
       "nazwisko_imie": "CHOINA Jan",
       "tytul_kategoria": "I",
@@ -462,16 +480,7 @@
       "wojewodztwo_zwiazek": "SK"
     },
     {
-      "id": "52",
-      "id_pzszach": "120610",
-      "nazwisko_imie": "KOWALCZYK Piotr",
-      "tytul_kategoria": "I",
-      "rank_fide": "1924",
-      "klub": "Fundacja DOBRY RUCH",
-      "wojewodztwo_zwiazek": "SK"
-    },
-    {
-      "id": "53",
+      "id": "54",
       "id_pzszach": "5016",
       "nazwisko_imie": "KOPER Ireneusz",
       "tytul_kategoria": "I+",
@@ -480,7 +489,7 @@
       "wojewodztwo_zwiazek": "SK"
     },
     {
-      "id": "54",
+      "id": "55",
       "id_pzszach": "49022",
       "nazwisko_imie": "SŁONIEWSKI Michał",
       "tytul_kategoria": "I",
@@ -489,21 +498,12 @@
       "wojewodztwo_zwiazek": "SK"
     },
     {
-      "id": "55",
+      "id": "56",
       "id_pzszach": "9908",
       "nazwisko_imie": "SZUMAŃSKI Karol",
       "tytul_kategoria": "II",
       "rank_fide": "1911",
       "klub": "LZS KORDIAN Bliżyn",
-      "wojewodztwo_zwiazek": "SK"
-    },
-    {
-      "id": "56",
-      "id_pzszach": "2495",
-      "nazwisko_imie": "POMAGALSKI Marcin",
-      "tytul_kategoria": "I++",
-      "rank_fide": "1908",
-      "klub": "LKS Skała Tumlin",
       "wojewodztwo_zwiazek": "SK"
     },
     {
@@ -643,6 +643,15 @@
     },
     {
       "id": "72",
+      "id_pzszach": "64570",
+      "nazwisko_imie": "KOZERA Patryk",
+      "tytul_kategoria": "I",
+      "rank_fide": "1862",
+      "klub": "HETMAN Ostrowiec Świętokrzyski",
+      "wojewodztwo_zwiazek": "SK"
+    },
+    {
+      "id": "73",
       "id_pzszach": "5043",
       "nazwisko_imie": "RELIDZYNSKI Tadeusz",
       "tytul_kategoria": "I",
@@ -651,7 +660,7 @@
       "wojewodztwo_zwiazek": "SK"
     },
     {
-      "id": "73",
+      "id": "74",
       "id_pzszach": "5055",
       "nazwisko_imie": "STEFANIAK Tomasz",
       "tytul_kategoria": "I",
@@ -660,7 +669,7 @@
       "wojewodztwo_zwiazek": "SK"
     },
     {
-      "id": "74",
+      "id": "75",
       "id_pzszach": "4928",
       "nazwisko_imie": "ŚWIONTEK Szymon",
       "tytul_kategoria": "II",
@@ -669,7 +678,7 @@
       "wojewodztwo_zwiazek": "SK"
     },
     {
-      "id": "75",
+      "id": "76",
       "id_pzszach": "4971",
       "nazwisko_imie": "FURMAN Justyna",
       "tytul_kategoria": "I",
@@ -678,21 +687,12 @@
       "wojewodztwo_zwiazek": "SK"
     },
     {
-      "id": "76",
+      "id": "77",
       "id_pzszach": "30130",
       "nazwisko_imie": "ZAJĄCZKOWSKI Michał",
       "tytul_kategoria": "II+",
       "rank_fide": "1851",
       "klub": "KMKSzach VICTORIA KOMPLEXBUD",
-      "wojewodztwo_zwiazek": "SK"
-    },
-    {
-      "id": "77",
-      "id_pzszach": "64570",
-      "nazwisko_imie": "KOZERA Patryk",
-      "tytul_kategoria": "I",
-      "rank_fide": "1851",
-      "klub": "HETMAN Ostrowiec Świętokrzyski",
       "wojewodztwo_zwiazek": "SK"
     },
     {
@@ -805,6 +805,33 @@
     },
     {
       "id": "90",
+      "id_pzszach": "87273",
+      "nazwisko_imie": "GOŁĄB Antoni",
+      "tytul_kategoria": "II",
+      "rank_fide": "1828",
+      "klub": "HETMAN Ostrowiec Świętokrzyski",
+      "wojewodztwo_zwiazek": "SK"
+    },
+    {
+      "id": "91",
+      "id_pzszach": "105723",
+      "nazwisko_imie": "MOROZOV Artem",
+      "tytul_kategoria": "II+",
+      "rank_fide": "1828",
+      "klub": "Fundacja DOBRY RUCH",
+      "wojewodztwo_zwiazek": "SK"
+    },
+    {
+      "id": "92",
+      "id_pzszach": "50778",
+      "nazwisko_imie": "MOĆKO Maciej",
+      "tytul_kategoria": "I",
+      "rank_fide": "1826",
+      "klub": "LKS Skała Tumlin",
+      "wojewodztwo_zwiazek": "SK"
+    },
+    {
+      "id": "93",
       "id_pzszach": "5013",
       "nazwisko_imie": "KARPETA Robert",
       "tytul_kategoria": "I",
@@ -813,7 +840,7 @@
       "wojewodztwo_zwiazek": "SK"
     },
     {
-      "id": "91",
+      "id": "94",
       "id_pzszach": "46787",
       "nazwisko_imie": "PAŹDZIERZ Piotr",
       "tytul_kategoria": "I",
@@ -822,16 +849,7 @@
       "wojewodztwo_zwiazek": "SK"
     },
     {
-      "id": "92",
-      "id_pzszach": "50778",
-      "nazwisko_imie": "MOĆKO Maciej",
-      "tytul_kategoria": "I",
-      "rank_fide": "1819",
-      "klub": "LKS Skała Tumlin",
-      "wojewodztwo_zwiazek": "SK"
-    },
-    {
-      "id": "93",
+      "id": "95",
       "id_pzszach": "5056",
       "nazwisko_imie": "STOLARSKI Janusz",
       "tytul_kategoria": "I",
@@ -840,7 +858,7 @@
       "wojewodztwo_zwiazek": "SK"
     },
     {
-      "id": "94",
+      "id": "96",
       "id_pzszach": "38805",
       "nazwisko_imie": "KOCIA Kamil",
       "tytul_kategoria": "I",
@@ -849,7 +867,16 @@
       "wojewodztwo_zwiazek": "SK"
     },
     {
-      "id": "95",
+      "id": "97",
+      "id_pzszach": "5046",
+      "nazwisko_imie": "RÓŻYCKI Jarosław",
+      "tytul_kategoria": "I+",
+      "rank_fide": "1812",
+      "klub": "Fundacja DOBRY RUCH",
+      "wojewodztwo_zwiazek": "SK"
+    },
+    {
+      "id": "98",
       "id_pzszach": "49017",
       "nazwisko_imie": "SŁONIEWSKA Alicja",
       "tytul_kategoria": "I++",
@@ -858,7 +885,7 @@
       "wojewodztwo_zwiazek": "SK"
     },
     {
-      "id": "96",
+      "id": "99",
       "id_pzszach": "4929",
       "nazwisko_imie": "SZCZYPKOWSKI Piotr",
       "tytul_kategoria": "II",
@@ -867,39 +894,12 @@
       "wojewodztwo_zwiazek": "SK"
     },
     {
-      "id": "97",
+      "id": "100",
       "id_pzszach": "63074",
       "nazwisko_imie": "NOWAK Maciej",
       "tytul_kategoria": "II+",
       "rank_fide": "1807",
       "klub": "SSz ROSZADA Końskie",
-      "wojewodztwo_zwiazek": "SK"
-    },
-    {
-      "id": "98",
-      "id_pzszach": "67809",
-      "nazwisko_imie": "BARAŃSKI Zbigniew",
-      "tytul_kategoria": "II",
-      "rank_fide": "1807",
-      "klub": "",
-      "wojewodztwo_zwiazek": "SK"
-    },
-    {
-      "id": "99",
-      "id_pzszach": "13505",
-      "nazwisko_imie": "KAPUSTA Paweł",
-      "tytul_kategoria": "II",
-      "rank_fide": "1806",
-      "klub": "KMKSzach VICTORIA KOMPLEXBUD",
-      "wojewodztwo_zwiazek": "SK"
-    },
-    {
-      "id": "100",
-      "id_pzszach": "28605",
-      "nazwisko_imie": "BUREK Marcin",
-      "tytul_kategoria": "I",
-      "rank_fide": "1806",
-      "klub": "UKS KADET Sandomierz",
       "wojewodztwo_zwiazek": "SK"
     }
   ]

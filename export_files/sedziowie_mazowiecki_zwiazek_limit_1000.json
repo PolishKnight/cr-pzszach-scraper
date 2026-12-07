@@ -1,6 +1,6 @@
 {
-  "createdAt": "2026-12-01T18:28:12.830Z",
-  "totalRecords": 376,
+  "createdAt": "2026-12-07T10:53:03.019Z",
+  "totalRecords": 375,
   "data": [
     {
       "id": "1",
@@ -2893,15 +2893,6 @@
     },
     {
       "id": "322",
-      "id_pzszach": "99336",
-      "nazwisko_imie": "BRESIŃSKI Mikołaj",
-      "klasa_sedziowska": "III",
-      "licencja_sedziowska": "07300301",
-      "data_oplaty_licencji": "2026-11-25",
-      "wojewodztwo_zwiazek": "MA"
-    },
-    {
-      "id": "323",
       "id_pzszach": "104272",
       "nazwisko_imie": "MALCZUK Cyprian",
       "klasa_sedziowska": "III",
@@ -2910,7 +2901,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "324",
+      "id": "323",
       "id_pzszach": "111555",
       "nazwisko_imie": "GRABICKI Piotr",
       "klasa_sedziowska": "III",
@@ -2919,16 +2910,16 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "325",
+      "id": "324",
       "id_pzszach": "118444",
       "nazwisko_imie": "KRAWCZYK Marcin",
       "klasa_sedziowska": "III",
-      "licencja_sedziowska": "",
-      "data_oplaty_licencji": "",
+      "licencja_sedziowska": "07300302",
+      "data_oplaty_licencji": "2026-12-05",
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "326",
+      "id": "325",
       "id_pzszach": "123862",
       "nazwisko_imie": "JAWORSKI Paweł",
       "klasa_sedziowska": "III",
@@ -2937,7 +2928,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "327",
+      "id": "326",
       "id_pzszach": "140878",
       "nazwisko_imie": "SAGANEK Robert",
       "klasa_sedziowska": "III",
@@ -2946,7 +2937,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "328",
+      "id": "327",
       "id_pzszach": "140885",
       "nazwisko_imie": "KRZYWAŃSKI Dominik",
       "klasa_sedziowska": "III",
@@ -2955,7 +2946,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "329",
+      "id": "328",
       "id_pzszach": "62536",
       "nazwisko_imie": "KICIŃSKA Anna",
       "klasa_sedziowska": "MłODZIEŻOW",
@@ -2964,7 +2955,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "330",
+      "id": "329",
       "id_pzszach": "72808",
       "nazwisko_imie": "MICHALAK Leon",
       "klasa_sedziowska": "MłODZIEŻOW",
@@ -2973,7 +2964,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "331",
+      "id": "330",
       "id_pzszach": "75112",
       "nazwisko_imie": "CIEPLAK Blanka",
       "klasa_sedziowska": "MłODZIEŻOW",
@@ -2982,7 +2973,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "332",
+      "id": "331",
       "id_pzszach": "105940",
       "nazwisko_imie": "PYTLAK Radosław",
       "klasa_sedziowska": "MłODZIEŻOW",
@@ -2991,7 +2982,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "333",
+      "id": "332",
       "id_pzszach": "109077",
       "nazwisko_imie": "KORZENIAK Mateusz",
       "klasa_sedziowska": "MłODZIEŻOW",
@@ -3000,7 +2991,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "334",
+      "id": "333",
       "id_pzszach": "1241",
       "nazwisko_imie": "ROGALA Robert",
       "klasa_sedziowska": "P",
@@ -3009,7 +3000,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "335",
+      "id": "334",
       "id_pzszach": "1946",
       "nazwisko_imie": "PONIKOWSKI Przemysław",
       "klasa_sedziowska": "P",
@@ -3018,7 +3009,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "336",
+      "id": "335",
       "id_pzszach": "2415",
       "nazwisko_imie": "KRASIEWICZ Dawid",
       "klasa_sedziowska": "P",
@@ -3027,7 +3018,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "337",
+      "id": "336",
       "id_pzszach": "2564",
       "nazwisko_imie": "BAŁDA Leszek",
       "klasa_sedziowska": "P",
@@ -3036,7 +3027,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "338",
+      "id": "337",
       "id_pzszach": "2590",
       "nazwisko_imie": "+BRUDZINSKI Maciej",
       "klasa_sedziowska": "P",
@@ -3045,7 +3036,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "339",
+      "id": "338",
       "id_pzszach": "2635",
       "nazwisko_imie": "FASZYŃSKI Ryszard",
       "klasa_sedziowska": "P",
@@ -3054,7 +3045,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "340",
+      "id": "339",
       "id_pzszach": "2646",
       "nazwisko_imie": "FLAZIŃSKI Józef",
       "klasa_sedziowska": "P",
@@ -3063,7 +3054,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "341",
+      "id": "340",
       "id_pzszach": "2648",
       "nazwisko_imie": "GAJEWSKI Dariusz",
       "klasa_sedziowska": "P",
@@ -3072,7 +3063,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "342",
+      "id": "341",
       "id_pzszach": "2670",
       "nazwisko_imie": "+GÓRECKI Stanisław",
       "klasa_sedziowska": "P",
@@ -3081,7 +3072,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "343",
+      "id": "342",
       "id_pzszach": "2677",
       "nazwisko_imie": "GRYCIUK Wojciech",
       "klasa_sedziowska": "P",
@@ -3090,7 +3081,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "344",
+      "id": "343",
       "id_pzszach": "2737",
       "nazwisko_imie": "KICIŃSKI Jacek",
       "klasa_sedziowska": "P",
@@ -3099,7 +3090,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "345",
+      "id": "344",
       "id_pzszach": "2773",
       "nazwisko_imie": "KRYSIAK Eugeniusz",
       "klasa_sedziowska": "P",
@@ -3108,7 +3099,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "346",
+      "id": "345",
       "id_pzszach": "2819",
       "nazwisko_imie": "+MADZIAR Tadeusz",
       "klasa_sedziowska": "P",
@@ -3117,7 +3108,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "347",
+      "id": "346",
       "id_pzszach": "2835",
       "nazwisko_imie": "+MARKS Jacek",
       "klasa_sedziowska": "P",
@@ -3126,7 +3117,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "348",
+      "id": "347",
       "id_pzszach": "2914",
       "nazwisko_imie": "+PRZYMUSIŃSKI Kazimierz",
       "klasa_sedziowska": "P",
@@ -3135,7 +3126,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "349",
+      "id": "348",
       "id_pzszach": "2946",
       "nazwisko_imie": "SAWICKI Mikołaj",
       "klasa_sedziowska": "P",
@@ -3144,7 +3135,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "350",
+      "id": "349",
       "id_pzszach": "2948",
       "nazwisko_imie": "SIECZKOWSKI Jacek",
       "klasa_sedziowska": "P",
@@ -3153,7 +3144,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "351",
+      "id": "350",
       "id_pzszach": "3003",
       "nazwisko_imie": "+TURLEJ Stanisław",
       "klasa_sedziowska": "P",
@@ -3162,7 +3153,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "352",
+      "id": "351",
       "id_pzszach": "3007",
       "nazwisko_imie": "UMIASTOWSKI Adam",
       "klasa_sedziowska": "P",
@@ -3171,7 +3162,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "353",
+      "id": "352",
       "id_pzszach": "3028",
       "nazwisko_imie": "+WRONICZ Stefan",
       "klasa_sedziowska": "P",
@@ -3180,7 +3171,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "354",
+      "id": "353",
       "id_pzszach": "3041",
       "nazwisko_imie": "ŻOCHOWSKI Andrzej",
       "klasa_sedziowska": "P",
@@ -3189,7 +3180,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "355",
+      "id": "354",
       "id_pzszach": "3042",
       "nazwisko_imie": "ŻOCHOWSKI Piotr",
       "klasa_sedziowska": "P",
@@ -3198,7 +3189,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "356",
+      "id": "355",
       "id_pzszach": "3043",
       "nazwisko_imie": "ŻOCHOWSKI Wiesław",
       "klasa_sedziowska": "P",
@@ -3207,7 +3198,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "357",
+      "id": "356",
       "id_pzszach": "4349",
       "nazwisko_imie": "MICHALAK Robert",
       "klasa_sedziowska": "P",
@@ -3216,7 +3207,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "358",
+      "id": "357",
       "id_pzszach": "4727",
       "nazwisko_imie": "KUMA Bogusław",
       "klasa_sedziowska": "P",
@@ -3225,7 +3216,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "359",
+      "id": "358",
       "id_pzszach": "4885",
       "nazwisko_imie": "+WITKOWSKI Stefan",
       "klasa_sedziowska": "P",
@@ -3234,7 +3225,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "360",
+      "id": "359",
       "id_pzszach": "7141",
       "nazwisko_imie": "OWCZARZAK Jerzy",
       "klasa_sedziowska": "P",
@@ -3243,7 +3234,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "361",
+      "id": "360",
       "id_pzszach": "7889",
       "nazwisko_imie": "NOWAK Ireneusz",
       "klasa_sedziowska": "P",
@@ -3252,7 +3243,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "362",
+      "id": "361",
       "id_pzszach": "17133",
       "nazwisko_imie": "KARWOWSKI Kacper",
       "klasa_sedziowska": "P",
@@ -3261,7 +3252,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "363",
+      "id": "362",
       "id_pzszach": "22021",
       "nazwisko_imie": "KĘPA Wojciech",
       "klasa_sedziowska": "P",
@@ -3270,7 +3261,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "364",
+      "id": "363",
       "id_pzszach": "22301",
       "nazwisko_imie": "RZESZOWSKI Dominik",
       "klasa_sedziowska": "P",
@@ -3279,7 +3270,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "365",
+      "id": "364",
       "id_pzszach": "24326",
       "nazwisko_imie": "KOLIŃSKI Dariusz",
       "klasa_sedziowska": "P",
@@ -3288,7 +3279,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "366",
+      "id": "365",
       "id_pzszach": "24620",
       "nazwisko_imie": "KOLIŃSKI Daniel",
       "klasa_sedziowska": "P",
@@ -3297,7 +3288,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "367",
+      "id": "366",
       "id_pzszach": "31477",
       "nazwisko_imie": "MARKIEWICZ Michał",
       "klasa_sedziowska": "P",
@@ -3306,7 +3297,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "368",
+      "id": "367",
       "id_pzszach": "31530",
       "nazwisko_imie": "+SINIARSKI Paweł",
       "klasa_sedziowska": "P",
@@ -3315,7 +3306,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "369",
+      "id": "368",
       "id_pzszach": "32085",
       "nazwisko_imie": "PĘŚKO Tomasz",
       "klasa_sedziowska": "P",
@@ -3324,7 +3315,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "370",
+      "id": "369",
       "id_pzszach": "33125",
       "nazwisko_imie": "NIEDŹWIECKI Mirosław",
       "klasa_sedziowska": "P",
@@ -3333,7 +3324,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "371",
+      "id": "370",
       "id_pzszach": "38014",
       "nazwisko_imie": "SENTOWSKI Sebastian",
       "klasa_sedziowska": "P",
@@ -3342,7 +3333,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "372",
+      "id": "371",
       "id_pzszach": "41443",
       "nazwisko_imie": "BRZEZIŃSKI Łukasz",
       "klasa_sedziowska": "P",
@@ -3351,7 +3342,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "373",
+      "id": "372",
       "id_pzszach": "41646",
       "nazwisko_imie": "RUTKOWSKI Marian",
       "klasa_sedziowska": "P",
@@ -3360,7 +3351,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "374",
+      "id": "373",
       "id_pzszach": "41994",
       "nazwisko_imie": "KULIK Waldemar",
       "klasa_sedziowska": "P",
@@ -3369,7 +3360,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "375",
+      "id": "374",
       "id_pzszach": "74698",
       "nazwisko_imie": "DANISZEWSKI Rafał",
       "klasa_sedziowska": "P",
@@ -3378,7 +3369,7 @@
       "wojewodztwo_zwiazek": "MA"
     },
     {
-      "id": "376",
+      "id": "375",
       "id_pzszach": "94361",
       "nazwisko_imie": "SUMIŃSKI Bogdan",
       "klasa_sedziowska": "P",

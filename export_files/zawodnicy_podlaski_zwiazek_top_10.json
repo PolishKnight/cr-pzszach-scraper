@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-01T18:28:27.484Z",
+  "createdAt": "2026-12-07T10:53:17.419Z",
   "totalRecords": 10,
   "data": [
     {
@@ -16,7 +16,7 @@
       "id_pzszach": "2834",
       "nazwisko_imie": "MARKOWSKI Tomasz",
       "tytul_kategoria": "GM",
-      "rank_fide": "2475",
+      "rank_fide": "2466",
       "klub": "MUKS STOCZEK 45 Białystok",
       "wojewodztwo_zwiazek": "PL"
     },
@@ -34,30 +34,21 @@
       "id_pzszach": "51610",
       "nazwisko_imie": "KAROLCZUK Iwo",
       "tytul_kategoria": "IM",
-      "rank_fide": "2389",
+      "rank_fide": "2375",
       "klub": "MUKS STOCZEK 45 Białystok",
       "wojewodztwo_zwiazek": "PL"
     },
     {
       "id": "5",
-      "id_pzszach": "74620",
-      "nazwisko_imie": "TERKIEWICZ Bruno",
-      "tytul_kategoria": "CM",
-      "rank_fide": "2353",
-      "klub": "MUKS STOCZEK 45 Białystok",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "6",
-      "id_pzszach": "79030",
-      "nazwisko_imie": "BUTKIEWICZ Jan",
+      "id_pzszach": "68948",
+      "nazwisko_imie": "JASIULEWICZ Dawid",
       "tytul_kategoria": "FM",
-      "rank_fide": "2350",
+      "rank_fide": "2358",
       "klub": "KSz HAŃCZA Suwałki",
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "7",
+      "id": "6",
       "id_pzszach": "4322",
       "nazwisko_imie": "JAKUBOWSKI Maciej",
       "tytul_kategoria": "FM",
@@ -66,12 +57,21 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "8",
+      "id": "7",
       "id_pzszach": "4359",
       "nazwisko_imie": "OSTROWSKI Leszek",
       "tytul_kategoria": "IM",
       "rank_fide": "2335",
       "klub": "",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "8",
+      "id_pzszach": "74620",
+      "nazwisko_imie": "TERKIEWICZ Bruno",
+      "tytul_kategoria": "CM",
+      "rank_fide": "2331",
+      "klub": "MUKS STOCZEK 45 Białystok",
       "wojewodztwo_zwiazek": "PL"
     },
     {
@@ -85,10 +85,10 @@
     },
     {
       "id": "10",
-      "id_pzszach": "4307",
-      "nazwisko_imie": "DRZEMICKI Dariusz",
-      "tytul_kategoria": "M",
-      "rank_fide": "2300",
+      "id_pzszach": "79030",
+      "nazwisko_imie": "BUTKIEWICZ Jan",
+      "tytul_kategoria": "FM",
+      "rank_fide": "2302",
       "klub": "KSz HAŃCZA Suwałki",
       "wojewodztwo_zwiazek": "PL"
     }

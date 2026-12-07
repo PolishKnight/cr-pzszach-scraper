@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-05T10:03:06.739Z",
+  "createdAt": "2026-12-07T10:52:43.250Z",
   "totalRecords": 100,
   "data": [
     {
@@ -52,7 +52,7 @@
       "id_pzszach": "2036",
       "nazwisko_imie": "JARACZ Paweł",
       "tytul_kategoria": "GM",
-      "rank_fide": "2441",
+      "rank_fide": "2446",
       "klub": "ŻTMS BASZTA Żnin",
       "wojewodztwo_zwiazek": "KP"
     },
@@ -625,20 +625,20 @@
     },
     {
       "id": "70",
+      "id_pzszach": "1154",
+      "nazwisko_imie": "STOLARCZYK Adam",
+      "tytul_kategoria": "K",
+      "rank_fide": "2086",
+      "klub": "KSz GAMBIT Świecie",
+      "wojewodztwo_zwiazek": "KP"
+    },
+    {
+      "id": "71",
       "id_pzszach": "1017",
       "nazwisko_imie": "KRAIŃSKI Aleksander",
       "tytul_kategoria": "FM",
       "rank_fide": "2085",
       "klub": "UKS ROTMISTRZ Grudziądz",
-      "wojewodztwo_zwiazek": "KP"
-    },
-    {
-      "id": "71",
-      "id_pzszach": "1154",
-      "nazwisko_imie": "STOLARCZYK Adam",
-      "tytul_kategoria": "K",
-      "rank_fide": "2083",
-      "klub": "KSz GAMBIT Świecie",
       "wojewodztwo_zwiazek": "KP"
     },
     {
@@ -841,15 +841,6 @@
     },
     {
       "id": "94",
-      "id_pzszach": "975",
-      "nazwisko_imie": "JABŁOŃSKI Mariusz",
-      "tytul_kategoria": "K",
-      "rank_fide": "2037",
-      "klub": "WKSz 1938 Włocławek",
-      "wojewodztwo_zwiazek": "KP"
-    },
-    {
-      "id": "95",
       "id_pzszach": "4523",
       "nazwisko_imie": "WEBER Robert",
       "tytul_kategoria": "K",
@@ -858,7 +849,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "96",
+      "id": "95",
       "id_pzszach": "30619",
       "nazwisko_imie": "HARAZIŃSKA Magdalena",
       "tytul_kategoria": "WFM",
@@ -867,7 +858,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "97",
+      "id": "96",
       "id_pzszach": "1088",
       "nazwisko_imie": "OLĘDZKI Tomasz",
       "tytul_kategoria": "I",
@@ -876,12 +867,21 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "98",
+      "id": "97",
       "id_pzszach": "1119",
       "nazwisko_imie": "ROUBO Dariusz",
       "tytul_kategoria": "I+",
       "rank_fide": "2027",
       "klub": "KS GWIAZDA Bydgoszcz",
+      "wojewodztwo_zwiazek": "KP"
+    },
+    {
+      "id": "98",
+      "id_pzszach": "975",
+      "nazwisko_imie": "JABŁOŃSKI Mariusz",
+      "tytul_kategoria": "K",
+      "rank_fide": "2024",
+      "klub": "WKSz 1938 Włocławek",
       "wojewodztwo_zwiazek": "KP"
     },
     {

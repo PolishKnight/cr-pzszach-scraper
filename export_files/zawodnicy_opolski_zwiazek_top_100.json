@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-01T18:28:18.620Z",
+  "createdAt": "2026-12-07T10:53:08.673Z",
   "totalRecords": 100,
   "data": [
     {
@@ -7,7 +7,7 @@
       "id_pzszach": "40265",
       "nazwisko_imie": "KOZAK Antoni",
       "tytul_kategoria": "M",
-      "rank_fide": "2455",
+      "rank_fide": "2463",
       "klub": "AZS KU Politechniki Opolskiej",
       "wojewodztwo_zwiazek": "OP"
     },
@@ -52,7 +52,7 @@
       "id_pzszach": "56031",
       "nazwisko_imie": "NIEDBAŁA Bartłomiej",
       "tytul_kategoria": "IM",
-      "rank_fide": "2374",
+      "rank_fide": "2369",
       "klub": "AZS KU Politechniki Opolskiej",
       "wojewodztwo_zwiazek": "OP"
     },
@@ -202,20 +202,20 @@
     },
     {
       "id": "23",
-      "id_pzszach": "3618",
-      "nazwisko_imie": "BANASIK Krzysztof",
-      "tytul_kategoria": "FM",
-      "rank_fide": "2155",
-      "klub": "LKS ZARZEWIE Prudnik",
-      "wojewodztwo_zwiazek": "OP"
-    },
-    {
-      "id": "24",
       "id_pzszach": "3657",
       "nazwisko_imie": "HUDZIAK Paweł",
       "tytul_kategoria": "K",
       "rank_fide": "2154",
       "klub": "",
+      "wojewodztwo_zwiazek": "OP"
+    },
+    {
+      "id": "24",
+      "id_pzszach": "3618",
+      "nazwisko_imie": "BANASIK Krzysztof",
+      "tytul_kategoria": "FM",
+      "rank_fide": "2152",
+      "klub": "LKS ZARZEWIE Prudnik",
       "wojewodztwo_zwiazek": "OP"
     },
     {
@@ -400,6 +400,15 @@
     },
     {
       "id": "45",
+      "id_pzszach": "52299",
+      "nazwisko_imie": "CZERNECKI Andrzej",
+      "tytul_kategoria": "I+",
+      "rank_fide": "2009",
+      "klub": "MDK Opole",
+      "wojewodztwo_zwiazek": "OP"
+    },
+    {
+      "id": "46",
       "id_pzszach": "3649",
       "nazwisko_imie": "GRAJDEK Jarosław",
       "tytul_kategoria": "I+",
@@ -408,21 +417,12 @@
       "wojewodztwo_zwiazek": "OP"
     },
     {
-      "id": "46",
+      "id": "47",
       "id_pzszach": "3685",
       "nazwisko_imie": "NAJBAR Mateusz",
       "tytul_kategoria": "I+",
       "rank_fide": "2004",
       "klub": "",
-      "wojewodztwo_zwiazek": "OP"
-    },
-    {
-      "id": "47",
-      "id_pzszach": "52299",
-      "nazwisko_imie": "CZERNECKI Andrzej",
-      "tytul_kategoria": "I+",
-      "rank_fide": "2001",
-      "klub": "MDK Opole",
       "wojewodztwo_zwiazek": "OP"
     },
     {
@@ -454,6 +454,15 @@
     },
     {
       "id": "51",
+      "id_pzszach": "51935",
+      "nazwisko_imie": "BEDNARCZYK Mateusz",
+      "tytul_kategoria": "I",
+      "rank_fide": "1982",
+      "klub": "KS Feniks Brzeg",
+      "wojewodztwo_zwiazek": "OP"
+    },
+    {
+      "id": "52",
       "id_pzszach": "3680",
       "nazwisko_imie": "MAŁECKI Rafał",
       "tytul_kategoria": "K+",
@@ -462,7 +471,7 @@
       "wojewodztwo_zwiazek": "OP"
     },
     {
-      "id": "52",
+      "id": "53",
       "id_pzszach": "3691",
       "nazwisko_imie": "OLSZYŃSKI Michał",
       "tytul_kategoria": "I",
@@ -471,7 +480,7 @@
       "wojewodztwo_zwiazek": "OP"
     },
     {
-      "id": "53",
+      "id": "54",
       "id_pzszach": "3667",
       "nazwisko_imie": "KOMIDZIERSKI Eugeniusz",
       "tytul_kategoria": "I",
@@ -480,7 +489,7 @@
       "wojewodztwo_zwiazek": "OP"
     },
     {
-      "id": "54",
+      "id": "55",
       "id_pzszach": "3686",
       "nazwisko_imie": "CHMIEL Dominika",
       "tytul_kategoria": "M",
@@ -489,7 +498,7 @@
       "wojewodztwo_zwiazek": "OP"
     },
     {
-      "id": "55",
+      "id": "56",
       "id_pzszach": "3702",
       "nazwisko_imie": "SIEKANIEC Jan",
       "tytul_kategoria": "K",
@@ -498,7 +507,7 @@
       "wojewodztwo_zwiazek": "OP"
     },
     {
-      "id": "56",
+      "id": "57",
       "id_pzszach": "9659",
       "nazwisko_imie": "SZARATA Adrian",
       "tytul_kategoria": "I",
@@ -507,7 +516,7 @@
       "wojewodztwo_zwiazek": "OP"
     },
     {
-      "id": "57",
+      "id": "58",
       "id_pzszach": "50872",
       "nazwisko_imie": "TALIK Patryk",
       "tytul_kategoria": "I+",
@@ -516,7 +525,7 @@
       "wojewodztwo_zwiazek": "OP"
     },
     {
-      "id": "58",
+      "id": "59",
       "id_pzszach": "28959",
       "nazwisko_imie": "ADAMCZYK Zuzanna",
       "tytul_kategoria": "WCM",
@@ -525,7 +534,7 @@
       "wojewodztwo_zwiazek": "OP"
     },
     {
-      "id": "59",
+      "id": "60",
       "id_pzszach": "3559",
       "nazwisko_imie": "POPEK Jacek",
       "tytul_kategoria": "II+",
@@ -534,7 +543,7 @@
       "wojewodztwo_zwiazek": "OP"
     },
     {
-      "id": "60",
+      "id": "61",
       "id_pzszach": "3566",
       "nazwisko_imie": "SZYBKA Andrzej",
       "tytul_kategoria": "I++",
@@ -543,7 +552,7 @@
       "wojewodztwo_zwiazek": "OP"
     },
     {
-      "id": "61",
+      "id": "62",
       "id_pzszach": "2906",
       "nazwisko_imie": "POZNAŃSKA Katarzyna",
       "tytul_kategoria": "K++",
@@ -552,7 +561,7 @@
       "wojewodztwo_zwiazek": "OP"
     },
     {
-      "id": "62",
+      "id": "63",
       "id_pzszach": "3638",
       "nazwisko_imie": "DZIEDZIC Robert",
       "tytul_kategoria": "I",
@@ -561,7 +570,7 @@
       "wojewodztwo_zwiazek": "OP"
     },
     {
-      "id": "63",
+      "id": "64",
       "id_pzszach": "9386",
       "nazwisko_imie": "MARCHEWKA Jakub",
       "tytul_kategoria": "I",
@@ -570,7 +579,7 @@
       "wojewodztwo_zwiazek": "OP"
     },
     {
-      "id": "64",
+      "id": "65",
       "id_pzszach": "19539",
       "nazwisko_imie": "KUĆMIERZ Łukasz",
       "tytul_kategoria": "II",
@@ -579,7 +588,7 @@
       "wojewodztwo_zwiazek": "OP"
     },
     {
-      "id": "65",
+      "id": "66",
       "id_pzszach": "7944",
       "nazwisko_imie": "RUDZKI Maciej",
       "tytul_kategoria": "II",
@@ -588,7 +597,7 @@
       "wojewodztwo_zwiazek": "OP"
     },
     {
-      "id": "66",
+      "id": "67",
       "id_pzszach": "3573",
       "nazwisko_imie": "KAMIŃSKI Leszek",
       "tytul_kategoria": "I",
@@ -597,7 +606,7 @@
       "wojewodztwo_zwiazek": "OP"
     },
     {
-      "id": "67",
+      "id": "68",
       "id_pzszach": "3714",
       "nazwisko_imie": "TABOŁA Marcin",
       "tytul_kategoria": "I++",
@@ -606,21 +615,12 @@
       "wojewodztwo_zwiazek": "OP"
     },
     {
-      "id": "68",
+      "id": "69",
       "id_pzszach": "3609",
       "nazwisko_imie": "MARCINKIEWICZ Piotr",
       "tytul_kategoria": "I",
       "rank_fide": "1942",
       "klub": "",
-      "wojewodztwo_zwiazek": "OP"
-    },
-    {
-      "id": "69",
-      "id_pzszach": "51935",
-      "nazwisko_imie": "BEDNARCZYK Mateusz",
-      "tytul_kategoria": "I",
-      "rank_fide": "1942",
-      "klub": "KS Feniks Brzeg",
       "wojewodztwo_zwiazek": "OP"
     },
     {
@@ -832,20 +832,20 @@
     },
     {
       "id": "93",
-      "id_pzszach": "50392",
-      "nazwisko_imie": "KOPESTYŃSKI Michał",
-      "tytul_kategoria": "I",
-      "rank_fide": "1889",
-      "klub": "KS Feniks Brzeg",
-      "wojewodztwo_zwiazek": "OP"
-    },
-    {
-      "id": "94",
       "id_pzszach": "3666",
       "nazwisko_imie": "KOCON Wiktor",
       "tytul_kategoria": "I+",
       "rank_fide": "1884",
       "klub": "",
+      "wojewodztwo_zwiazek": "OP"
+    },
+    {
+      "id": "94",
+      "id_pzszach": "50392",
+      "nazwisko_imie": "KOPESTYŃSKI Michał",
+      "tytul_kategoria": "I",
+      "rank_fide": "1882",
+      "klub": "KS Feniks Brzeg",
       "wojewodztwo_zwiazek": "OP"
     },
     {

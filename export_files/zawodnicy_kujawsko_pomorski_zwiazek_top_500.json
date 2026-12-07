@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-05T10:03:06.745Z",
+  "createdAt": "2026-12-07T10:52:43.250Z",
   "totalRecords": 500,
   "data": [
     {
@@ -52,7 +52,7 @@
       "id_pzszach": "2036",
       "nazwisko_imie": "JARACZ Paweł",
       "tytul_kategoria": "GM",
-      "rank_fide": "2441",
+      "rank_fide": "2446",
       "klub": "ŻTMS BASZTA Żnin",
       "wojewodztwo_zwiazek": "KP"
     },
@@ -625,20 +625,20 @@
     },
     {
       "id": "70",
+      "id_pzszach": "1154",
+      "nazwisko_imie": "STOLARCZYK Adam",
+      "tytul_kategoria": "K",
+      "rank_fide": "2086",
+      "klub": "KSz GAMBIT Świecie",
+      "wojewodztwo_zwiazek": "KP"
+    },
+    {
+      "id": "71",
       "id_pzszach": "1017",
       "nazwisko_imie": "KRAIŃSKI Aleksander",
       "tytul_kategoria": "FM",
       "rank_fide": "2085",
       "klub": "UKS ROTMISTRZ Grudziądz",
-      "wojewodztwo_zwiazek": "KP"
-    },
-    {
-      "id": "71",
-      "id_pzszach": "1154",
-      "nazwisko_imie": "STOLARCZYK Adam",
-      "tytul_kategoria": "K",
-      "rank_fide": "2083",
-      "klub": "KSz GAMBIT Świecie",
       "wojewodztwo_zwiazek": "KP"
     },
     {
@@ -841,15 +841,6 @@
     },
     {
       "id": "94",
-      "id_pzszach": "975",
-      "nazwisko_imie": "JABŁOŃSKI Mariusz",
-      "tytul_kategoria": "K",
-      "rank_fide": "2037",
-      "klub": "WKSz 1938 Włocławek",
-      "wojewodztwo_zwiazek": "KP"
-    },
-    {
-      "id": "95",
       "id_pzszach": "4523",
       "nazwisko_imie": "WEBER Robert",
       "tytul_kategoria": "K",
@@ -858,7 +849,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "96",
+      "id": "95",
       "id_pzszach": "30619",
       "nazwisko_imie": "HARAZIŃSKA Magdalena",
       "tytul_kategoria": "WFM",
@@ -867,7 +858,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "97",
+      "id": "96",
       "id_pzszach": "1088",
       "nazwisko_imie": "OLĘDZKI Tomasz",
       "tytul_kategoria": "I",
@@ -876,12 +867,21 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "98",
+      "id": "97",
       "id_pzszach": "1119",
       "nazwisko_imie": "ROUBO Dariusz",
       "tytul_kategoria": "I+",
       "rank_fide": "2027",
       "klub": "KS GWIAZDA Bydgoszcz",
+      "wojewodztwo_zwiazek": "KP"
+    },
+    {
+      "id": "98",
+      "id_pzszach": "975",
+      "nazwisko_imie": "JABŁOŃSKI Mariusz",
+      "tytul_kategoria": "K",
+      "rank_fide": "2024",
+      "klub": "WKSz 1938 Włocławek",
       "wojewodztwo_zwiazek": "KP"
     },
     {
@@ -1129,15 +1129,6 @@
     },
     {
       "id": "126",
-      "id_pzszach": "18426",
-      "nazwisko_imie": "CIEŚLAK Wiktoria",
-      "tytul_kategoria": "WCM",
-      "rank_fide": "1977",
-      "klub": "UKS ROTMISTRZ Grudziądz",
-      "wojewodztwo_zwiazek": "KP"
-    },
-    {
-      "id": "127",
       "id_pzszach": "893",
       "nazwisko_imie": "BIEGANOWSKI Roman",
       "tytul_kategoria": "I",
@@ -1146,7 +1137,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "128",
+      "id": "127",
       "id_pzszach": "1163",
       "nazwisko_imie": "SWOROWSKI Piotr",
       "tytul_kategoria": "I",
@@ -1155,7 +1146,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "129",
+      "id": "128",
       "id_pzszach": "69298",
       "nazwisko_imie": "STRZAŁKOWSKI Damian",
       "tytul_kategoria": "I",
@@ -1164,7 +1155,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "130",
+      "id": "129",
       "id_pzszach": "811",
       "nazwisko_imie": "WOJCIECHOWSKI Robert",
       "tytul_kategoria": "I",
@@ -1173,12 +1164,21 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "131",
+      "id": "130",
       "id_pzszach": "1176",
       "nazwisko_imie": "MARCHEL Agnieszka",
       "tytul_kategoria": "K",
       "rank_fide": "1971",
       "klub": "",
+      "wojewodztwo_zwiazek": "KP"
+    },
+    {
+      "id": "131",
+      "id_pzszach": "18426",
+      "nazwisko_imie": "CIEŚLAK Wiktoria",
+      "tytul_kategoria": "WCM",
+      "rank_fide": "1971",
+      "klub": "UKS ROTMISTRZ Grudziądz",
       "wojewodztwo_zwiazek": "KP"
     },
     {
@@ -3739,6 +3739,15 @@
     },
     {
       "id": "416",
+      "id_pzszach": "100335",
+      "nazwisko_imie": "ŻEGLIŃSKI Jakub",
+      "tytul_kategoria": "II+",
+      "rank_fide": "1711",
+      "klub": "PKS WIATRAK Bydgoszcz",
+      "wojewodztwo_zwiazek": "KP"
+    },
+    {
+      "id": "417",
       "id_pzszach": "20870",
       "nazwisko_imie": "SURAŻYŃSKI Kacper",
       "tytul_kategoria": "II",
@@ -3747,21 +3756,12 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "417",
+      "id": "418",
       "id_pzszach": "56665",
       "nazwisko_imie": "GRZECHOWIAK Kacper",
       "tytul_kategoria": "II+",
       "rank_fide": "1710",
       "klub": "UKS MDK Nr 1 - Hetman Bydgoszcz",
-      "wojewodztwo_zwiazek": "KP"
-    },
-    {
-      "id": "418",
-      "id_pzszach": "100335",
-      "nazwisko_imie": "ŻEGLIŃSKI Jakub",
-      "tytul_kategoria": "II+",
-      "rank_fide": "1710",
-      "klub": "PKS WIATRAK Bydgoszcz",
       "wojewodztwo_zwiazek": "KP"
     },
     {
@@ -4279,6 +4279,15 @@
     },
     {
       "id": "476",
+      "id_pzszach": "80493",
+      "nazwisko_imie": "KURTA Piotr",
+      "tytul_kategoria": "II",
+      "rank_fide": "1669",
+      "klub": "UKS Gambit Toruń",
+      "wojewodztwo_zwiazek": "KP"
+    },
+    {
+      "id": "477",
       "id_pzszach": "141444",
       "nazwisko_imie": "PRZYBYSŁAWSKI Jędrzej",
       "tytul_kategoria": "II",
@@ -4287,7 +4296,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "477",
+      "id": "478",
       "id_pzszach": "971",
       "nazwisko_imie": "KAMIŃSKA Anna",
       "tytul_kategoria": "I",
@@ -4296,7 +4305,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "478",
+      "id": "479",
       "id_pzszach": "1102",
       "nazwisko_imie": "PAWŁOWSKI Paweł",
       "tytul_kategoria": "I",
@@ -4305,7 +4314,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "479",
+      "id": "480",
       "id_pzszach": "30346",
       "nazwisko_imie": "MOSZCZYŃSKI Michał",
       "tytul_kategoria": "II",
@@ -4314,7 +4323,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "480",
+      "id": "481",
       "id_pzszach": "82035",
       "nazwisko_imie": "Janicki Adam",
       "tytul_kategoria": "IV",
@@ -4323,7 +4332,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "481",
+      "id": "482",
       "id_pzszach": "8032",
       "nazwisko_imie": "WYDRA Michał",
       "tytul_kategoria": "II",
@@ -4332,7 +4341,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "482",
+      "id": "483",
       "id_pzszach": "81889",
       "nazwisko_imie": "POĆWIARDOWSKI Mikołaj",
       "tytul_kategoria": "II",
@@ -4341,7 +4350,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "483",
+      "id": "484",
       "id_pzszach": "11614",
       "nazwisko_imie": "DWOJACKI Grzegorz",
       "tytul_kategoria": "II",
@@ -4350,7 +4359,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "484",
+      "id": "485",
       "id_pzszach": "54745",
       "nazwisko_imie": "NOWAK Karol",
       "tytul_kategoria": "III",
@@ -4359,7 +4368,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "485",
+      "id": "486",
       "id_pzszach": "77381",
       "nazwisko_imie": "JANUSZEWSKI Marek",
       "tytul_kategoria": "II",
@@ -4368,7 +4377,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "486",
+      "id": "487",
       "id_pzszach": "22532",
       "nazwisko_imie": "KRUK Ryszard",
       "tytul_kategoria": "II",
@@ -4377,7 +4386,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "487",
+      "id": "488",
       "id_pzszach": "33871",
       "nazwisko_imie": "ZIELIŃSKI Michał",
       "tytul_kategoria": "II",
@@ -4386,7 +4395,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "488",
+      "id": "489",
       "id_pzszach": "38910",
       "nazwisko_imie": "WIŚNIEWSKI Wiktor",
       "tytul_kategoria": "II",
@@ -4395,7 +4404,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "489",
+      "id": "490",
       "id_pzszach": "95211",
       "nazwisko_imie": "MATŁOKA Mateusz",
       "tytul_kategoria": "II",
@@ -4404,7 +4413,16 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "490",
+      "id": "491",
+      "id_pzszach": "119926",
+      "nazwisko_imie": "BANACH Bartosz",
+      "tytul_kategoria": "II",
+      "rank_fide": "1661",
+      "klub": "KSz GAMBIT Świecie",
+      "wojewodztwo_zwiazek": "KP"
+    },
+    {
+      "id": "492",
       "id_pzszach": "132436",
       "nazwisko_imie": "GRZENKOWICZ Mikołaj",
       "tytul_kategoria": "III",
@@ -4413,7 +4431,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "491",
+      "id": "493",
       "id_pzszach": "26955",
       "nazwisko_imie": "MÓWIŃSKI Rafał",
       "tytul_kategoria": "III",
@@ -4422,7 +4440,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "492",
+      "id": "494",
       "id_pzszach": "28754",
       "nazwisko_imie": "KINCZEWSKI Franciszek",
       "tytul_kategoria": "II",
@@ -4431,7 +4449,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "493",
+      "id": "495",
       "id_pzszach": "57209",
       "nazwisko_imie": "KAMIŃSKI Mateusz",
       "tytul_kategoria": "II+",
@@ -4440,7 +4458,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "494",
+      "id": "496",
       "id_pzszach": "117705",
       "nazwisko_imie": "BARTCZAK Łukasz",
       "tytul_kategoria": "II",
@@ -4449,7 +4467,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "495",
+      "id": "497",
       "id_pzszach": "11762",
       "nazwisko_imie": "LISIAK Rafał",
       "tytul_kategoria": "II",
@@ -4458,7 +4476,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "496",
+      "id": "498",
       "id_pzszach": "101528",
       "nazwisko_imie": "TREPTO Sebastian",
       "tytul_kategoria": "II",
@@ -4467,7 +4485,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "497",
+      "id": "499",
       "id_pzszach": "11760",
       "nazwisko_imie": "KUBICKI Mariusz",
       "tytul_kategoria": "I",
@@ -4476,30 +4494,12 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "498",
+      "id": "500",
       "id_pzszach": "43855",
       "nazwisko_imie": "MARCINIAK Anna",
       "tytul_kategoria": "II",
       "rank_fide": "1657",
       "klub": "UKS SZACHOWA DWÓJKA Szubin",
-      "wojewodztwo_zwiazek": "KP"
-    },
-    {
-      "id": "499",
-      "id_pzszach": "38238",
-      "nazwisko_imie": "GABRYSZEWSKI Hubert",
-      "tytul_kategoria": "II",
-      "rank_fide": "1656",
-      "klub": "",
-      "wojewodztwo_zwiazek": "KP"
-    },
-    {
-      "id": "500",
-      "id_pzszach": "82904",
-      "nazwisko_imie": "ŚLIWA Krzysztof",
-      "tytul_kategoria": "II",
-      "rank_fide": "1656",
-      "klub": "WKSz 1938 Włocławek",
       "wojewodztwo_zwiazek": "KP"
     }
   ]
