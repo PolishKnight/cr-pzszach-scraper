@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-05T10:04:07.688Z",
+  "createdAt": "2026-12-08T12:43:39.253Z",
   "totalRecords": 500,
   "data": [
     {
@@ -1876,6 +1876,15 @@
     },
     {
       "id": "209",
+      "id_pzszach": "137117",
+      "nazwisko_imie": "KURPIEWSKI Franciszek",
+      "tytul_kategoria": "II",
+      "rank_fide": "1684",
+      "klub": "UKS Debiut Dziesiątka Olsztyn",
+      "wojewodztwo_zwiazek": "WM"
+    },
+    {
+      "id": "210",
       "id_pzszach": "97331",
       "nazwisko_imie": "SZEWCZAK Filip",
       "tytul_kategoria": "II",
@@ -1884,7 +1893,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "210",
+      "id": "211",
       "id_pzszach": "111956",
       "nazwisko_imie": "SYPYTKOWSKI Jakub",
       "tytul_kategoria": "II",
@@ -1893,7 +1902,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "211",
+      "id": "212",
       "id_pzszach": "84905",
       "nazwisko_imie": "PNIEWSKI Wiesław",
       "tytul_kategoria": "II",
@@ -1902,7 +1911,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "212",
+      "id": "213",
       "id_pzszach": "64693",
       "nazwisko_imie": "OLENDER Roman",
       "tytul_kategoria": "II",
@@ -1911,7 +1920,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "213",
+      "id": "214",
       "id_pzszach": "6309",
       "nazwisko_imie": "CICHANOWICZ Piotr",
       "tytul_kategoria": "II",
@@ -1920,7 +1929,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "214",
+      "id": "215",
       "id_pzszach": "15846",
       "nazwisko_imie": "GÓRSKI Wawrzyniec",
       "tytul_kategoria": "II",
@@ -1929,7 +1938,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "215",
+      "id": "216",
       "id_pzszach": "6514",
       "nazwisko_imie": "SAWICKI Jarosław",
       "tytul_kategoria": "I",
@@ -1938,7 +1947,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "216",
+      "id": "217",
       "id_pzszach": "82556",
       "nazwisko_imie": "SIENKIEWICZ Damian",
       "tytul_kategoria": "II",
@@ -1947,7 +1956,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "217",
+      "id": "218",
       "id_pzszach": "15964",
       "nazwisko_imie": "POLAŃSKI Marek",
       "tytul_kategoria": "II",
@@ -1956,7 +1965,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "218",
+      "id": "219",
       "id_pzszach": "26130",
       "nazwisko_imie": "ROSIŃSKI Michał",
       "tytul_kategoria": "II",
@@ -1965,7 +1974,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "219",
+      "id": "220",
       "id_pzszach": "6256",
       "nazwisko_imie": "JÓZEFOWICZ Krzysztof",
       "tytul_kategoria": "II",
@@ -1974,7 +1983,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "220",
+      "id": "221",
       "id_pzszach": "45997",
       "nazwisko_imie": "KAZNOWSKA Kinga",
       "tytul_kategoria": "I+",
@@ -1983,7 +1992,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "221",
+      "id": "222",
       "id_pzszach": "63483",
       "nazwisko_imie": "MAGREL Wiktor",
       "tytul_kategoria": "II",
@@ -1992,7 +2001,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "222",
+      "id": "223",
       "id_pzszach": "26227",
       "nazwisko_imie": "TRZECIAK Bartosz",
       "tytul_kategoria": "II+",
@@ -2001,7 +2010,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "223",
+      "id": "224",
       "id_pzszach": "108048",
       "nazwisko_imie": "KOŁAKOWSKI Nikodem",
       "tytul_kategoria": "II",
@@ -2010,7 +2019,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "224",
+      "id": "225",
       "id_pzszach": "6385",
       "nazwisko_imie": "DOGIEL Leszek",
       "tytul_kategoria": "I",
@@ -2019,7 +2028,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "225",
+      "id": "226",
       "id_pzszach": "75778",
       "nazwisko_imie": "RUDZIŃSKI Damian",
       "tytul_kategoria": "II",
@@ -2028,7 +2037,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "226",
+      "id": "227",
       "id_pzszach": "129526",
       "nazwisko_imie": "SKOWROŃSKI Antoni",
       "tytul_kategoria": "II",
@@ -2037,7 +2046,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "227",
+      "id": "228",
       "id_pzszach": "20627",
       "nazwisko_imie": "MURAWSKI Jacek",
       "tytul_kategoria": "II+",
@@ -2046,7 +2055,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "228",
+      "id": "229",
       "id_pzszach": "26843",
       "nazwisko_imie": "PIECZYSKI Arkadiusz",
       "tytul_kategoria": "II",
@@ -2055,7 +2064,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "229",
+      "id": "230",
       "id_pzszach": "109420",
       "nazwisko_imie": "GRAJEWSKI Kacper",
       "tytul_kategoria": "II",
@@ -2064,7 +2073,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "230",
+      "id": "231",
       "id_pzszach": "97338",
       "nazwisko_imie": "LISICA Lena",
       "tytul_kategoria": "I",
@@ -2073,7 +2082,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "231",
+      "id": "232",
       "id_pzszach": "22732",
       "nazwisko_imie": "ADAMOWICZ Piotr",
       "tytul_kategoria": "II+",
@@ -2082,7 +2091,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "232",
+      "id": "233",
       "id_pzszach": "120472",
       "nazwisko_imie": "TUTKA Krzysztof",
       "tytul_kategoria": "II",
@@ -2091,7 +2100,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "233",
+      "id": "234",
       "id_pzszach": "39802",
       "nazwisko_imie": "ZIEHM Robert",
       "tytul_kategoria": "II+",
@@ -2100,7 +2109,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "234",
+      "id": "235",
       "id_pzszach": "108044",
       "nazwisko_imie": "PAWLIK Jan",
       "tytul_kategoria": "II",
@@ -2109,7 +2118,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "235",
+      "id": "236",
       "id_pzszach": "6022",
       "nazwisko_imie": "POLAKOWSKI Jan",
       "tytul_kategoria": "I",
@@ -2118,7 +2127,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "236",
+      "id": "237",
       "id_pzszach": "6259",
       "nazwisko_imie": "KARABELA Dariusz",
       "tytul_kategoria": "II",
@@ -2127,7 +2136,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "237",
+      "id": "238",
       "id_pzszach": "37360",
       "nazwisko_imie": "NIKLAS Michał",
       "tytul_kategoria": "II",
@@ -2136,7 +2145,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "238",
+      "id": "239",
       "id_pzszach": "9875",
       "nazwisko_imie": "RATAJCZAK Zdzisław",
       "tytul_kategoria": "II+",
@@ -2145,7 +2154,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "239",
+      "id": "240",
       "id_pzszach": "22736",
       "nazwisko_imie": "BERGOLC Sylwester",
       "tytul_kategoria": "III",
@@ -2154,7 +2163,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "240",
+      "id": "241",
       "id_pzszach": "143735",
       "nazwisko_imie": "PAŁUBIŃSKI Adam",
       "tytul_kategoria": "II",
@@ -2163,7 +2172,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "241",
+      "id": "242",
       "id_pzszach": "6490",
       "nazwisko_imie": "PLESIUK Jan",
       "tytul_kategoria": "K",
@@ -2172,7 +2181,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "242",
+      "id": "243",
       "id_pzszach": "92044",
       "nazwisko_imie": "STAWSKI Igor",
       "tytul_kategoria": "III",
@@ -2181,7 +2190,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "243",
+      "id": "244",
       "id_pzszach": "15865",
       "nazwisko_imie": "ZAWADZKI Krzysztof",
       "tytul_kategoria": "II",
@@ -2190,7 +2199,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "244",
+      "id": "245",
       "id_pzszach": "15862",
       "nazwisko_imie": "ŁUKASZEWICZ Jerzy",
       "tytul_kategoria": "II",
@@ -2199,7 +2208,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "245",
+      "id": "246",
       "id_pzszach": "69734",
       "nazwisko_imie": "OBIDZIŃSKI Cezary",
       "tytul_kategoria": "II+",
@@ -2208,7 +2217,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "246",
+      "id": "247",
       "id_pzszach": "72035",
       "nazwisko_imie": "FLIS Grzegorz",
       "tytul_kategoria": "II",
@@ -2217,7 +2226,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "247",
+      "id": "248",
       "id_pzszach": "16793",
       "nazwisko_imie": "GŁĘBOCKI Piotr",
       "tytul_kategoria": "II+",
@@ -2226,7 +2235,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "248",
+      "id": "249",
       "id_pzszach": "26841",
       "nazwisko_imie": "HENNIG Cezary",
       "tytul_kategoria": "II",
@@ -2235,7 +2244,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "249",
+      "id": "250",
       "id_pzszach": "37752",
       "nazwisko_imie": "WAWER Marek",
       "tytul_kategoria": "II",
@@ -2244,7 +2253,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "250",
+      "id": "251",
       "id_pzszach": "108492",
       "nazwisko_imie": "WRZESIŃSKA Amelia",
       "tytul_kategoria": "I",
@@ -2253,7 +2262,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "251",
+      "id": "252",
       "id_pzszach": "70623",
       "nazwisko_imie": "KAMIENIECKI Kacper",
       "tytul_kategoria": "II",
@@ -2262,7 +2271,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "252",
+      "id": "253",
       "id_pzszach": "82869",
       "nazwisko_imie": "CZESZEWSKI Jerzy",
       "tytul_kategoria": "",
@@ -2271,7 +2280,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "253",
+      "id": "254",
       "id_pzszach": "26976",
       "nazwisko_imie": "SOCHA Mateusz",
       "tytul_kategoria": "III",
@@ -2280,7 +2289,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "254",
+      "id": "255",
       "id_pzszach": "154376",
       "nazwisko_imie": "RUCZYŃSKI Jan",
       "tytul_kategoria": "III",
@@ -2289,7 +2298,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "255",
+      "id": "256",
       "id_pzszach": "25020",
       "nazwisko_imie": "KRZYWICKI Piotr",
       "tytul_kategoria": "II",
@@ -2298,7 +2307,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "256",
+      "id": "257",
       "id_pzszach": "6317",
       "nazwisko_imie": "ŻUKOWSKI Paweł",
       "tytul_kategoria": "II",
@@ -2307,7 +2316,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "257",
+      "id": "258",
       "id_pzszach": "91807",
       "nazwisko_imie": "CYBULSKI Wojciech",
       "tytul_kategoria": "II",
@@ -2316,7 +2325,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "258",
+      "id": "259",
       "id_pzszach": "55245",
       "nazwisko_imie": "TOKARSKI Bartosz",
       "tytul_kategoria": "II",
@@ -2325,7 +2334,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "259",
+      "id": "260",
       "id_pzszach": "10102",
       "nazwisko_imie": "RYBIŃSKI Tomasz",
       "tytul_kategoria": "II",
@@ -2334,7 +2343,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "260",
+      "id": "261",
       "id_pzszach": "128666",
       "nazwisko_imie": "POLEWKO Mateusz",
       "tytul_kategoria": "II",
@@ -2343,7 +2352,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "261",
+      "id": "262",
       "id_pzszach": "58622",
       "nazwisko_imie": "SAWICKI Jan",
       "tytul_kategoria": "II",
@@ -2352,7 +2361,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "262",
+      "id": "263",
       "id_pzszach": "146113",
       "nazwisko_imie": "GUZEWICZ Maciej",
       "tytul_kategoria": "II",
@@ -2361,7 +2370,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "263",
+      "id": "264",
       "id_pzszach": "10016",
       "nazwisko_imie": "MALCZYK Aleksander",
       "tytul_kategoria": "II",
@@ -2370,7 +2379,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "264",
+      "id": "265",
       "id_pzszach": "63228",
       "nazwisko_imie": "PAŁASZ Jakub",
       "tytul_kategoria": "II",
@@ -2379,7 +2388,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "265",
+      "id": "266",
       "id_pzszach": "6329",
       "nazwisko_imie": "MROCZKOWSKA Danuta",
       "tytul_kategoria": "II",
@@ -2388,7 +2397,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "266",
+      "id": "267",
       "id_pzszach": "6240",
       "nazwisko_imie": "KILJAŃCZYK Paweł",
       "tytul_kategoria": "I",
@@ -2397,7 +2406,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "267",
+      "id": "268",
       "id_pzszach": "7747",
       "nazwisko_imie": "INGIELEWICZ Maciej",
       "tytul_kategoria": "II",
@@ -2406,7 +2415,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "268",
+      "id": "269",
       "id_pzszach": "99921",
       "nazwisko_imie": "KOWALKOWSKI Krystian",
       "tytul_kategoria": "II",
@@ -2415,7 +2424,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "269",
+      "id": "270",
       "id_pzszach": "66288",
       "nazwisko_imie": "KĘPKA Andrzej",
       "tytul_kategoria": "II",
@@ -2424,7 +2433,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "270",
+      "id": "271",
       "id_pzszach": "75586",
       "nazwisko_imie": "MELLER Oliwier",
       "tytul_kategoria": "III",
@@ -2433,7 +2442,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "271",
+      "id": "272",
       "id_pzszach": "10052",
       "nazwisko_imie": "BRODOWSKI Michał",
       "tytul_kategoria": "II",
@@ -2442,7 +2451,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "272",
+      "id": "273",
       "id_pzszach": "25496",
       "nazwisko_imie": "BUKO Marcin",
       "tytul_kategoria": "III",
@@ -2451,7 +2460,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "273",
+      "id": "274",
       "id_pzszach": "97054",
       "nazwisko_imie": "TAŃSKI Wojciech",
       "tytul_kategoria": "II",
@@ -2460,7 +2469,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "274",
+      "id": "275",
       "id_pzszach": "100802",
       "nazwisko_imie": "ZAKRZEWSKI Łukasz",
       "tytul_kategoria": "II",
@@ -2469,7 +2478,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "275",
+      "id": "276",
       "id_pzszach": "149986",
       "nazwisko_imie": "KUĆMIN Bartosz",
       "tytul_kategoria": "III",
@@ -2478,7 +2487,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "276",
+      "id": "277",
       "id_pzszach": "104109",
       "nazwisko_imie": "BLOCH Wojciech",
       "tytul_kategoria": "II",
@@ -2487,7 +2496,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "277",
+      "id": "278",
       "id_pzszach": "38306",
       "nazwisko_imie": "BOHDANOWICZ Nikola",
       "tytul_kategoria": "I",
@@ -2496,7 +2505,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "278",
+      "id": "279",
       "id_pzszach": "73118",
       "nazwisko_imie": "OWIERCZUK Szymon",
       "tytul_kategoria": "II",
@@ -2505,7 +2514,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "279",
+      "id": "280",
       "id_pzszach": "93239",
       "nazwisko_imie": "PIOTROWSKI Igor",
       "tytul_kategoria": "II",
@@ -2514,7 +2523,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "280",
+      "id": "281",
       "id_pzszach": "74036",
       "nazwisko_imie": "JAROSZEWSKI Marian",
       "tytul_kategoria": "II",
@@ -2523,7 +2532,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "281",
+      "id": "282",
       "id_pzszach": "116131",
       "nazwisko_imie": "WIECZOREK Zofia",
       "tytul_kategoria": "II+",
@@ -2532,7 +2541,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "282",
+      "id": "283",
       "id_pzszach": "75486",
       "nazwisko_imie": "JASIŃSKI Aleksander",
       "tytul_kategoria": "III",
@@ -2541,7 +2550,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "283",
+      "id": "284",
       "id_pzszach": "62002",
       "nazwisko_imie": "MARCINKOWSKI Jan",
       "tytul_kategoria": "II",
@@ -2550,7 +2559,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "284",
+      "id": "285",
       "id_pzszach": "144458",
       "nazwisko_imie": "ROZENTALSKI Jakub",
       "tytul_kategoria": "II",
@@ -2559,7 +2568,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "285",
+      "id": "286",
       "id_pzszach": "160354",
       "nazwisko_imie": "OSSOWSKI Michał",
       "tytul_kategoria": "II",
@@ -2568,21 +2577,12 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "286",
+      "id": "287",
       "id_pzszach": "124887",
       "nazwisko_imie": "SZCZECINA Patryk",
       "tytul_kategoria": "III",
       "rank_fide": "1592",
       "klub": "KSz Roszada Iława",
-      "wojewodztwo_zwiazek": "WM"
-    },
-    {
-      "id": "287",
-      "id_pzszach": "137117",
-      "nazwisko_imie": "KURPIEWSKI Franciszek",
-      "tytul_kategoria": "II",
-      "rank_fide": "1592",
-      "klub": "UKS Debiut Dziesiątka Olsztyn",
       "wojewodztwo_zwiazek": "WM"
     },
     {

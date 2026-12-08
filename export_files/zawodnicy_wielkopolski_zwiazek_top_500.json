@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-05T10:04:11.802Z",
+  "createdAt": "2026-12-08T12:43:43.346Z",
   "totalRecords": 500,
   "data": [
     {
@@ -715,15 +715,6 @@
     },
     {
       "id": "80",
-      "id_pzszach": "64638",
-      "nazwisko_imie": "SKRZYPIŃSKI Jan",
-      "tytul_kategoria": "CM",
-      "rank_fide": "2135",
-      "klub": "KSz LECH-WSUS Poznań",
-      "wojewodztwo_zwiazek": "WP"
-    },
-    {
-      "id": "81",
       "id_pzszach": "6961",
       "nazwisko_imie": "FOJUDZKI Marcin",
       "tytul_kategoria": "I++",
@@ -732,7 +723,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "82",
+      "id": "81",
       "id_pzszach": "6880",
       "nazwisko_imie": "BARDELI Łukasz",
       "tytul_kategoria": "FM",
@@ -741,7 +732,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "83",
+      "id": "82",
       "id_pzszach": "7288",
       "nazwisko_imie": "WÓJTOWICZ Adam",
       "tytul_kategoria": "K",
@@ -750,7 +741,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "84",
+      "id": "83",
       "id_pzszach": "7313",
       "nazwisko_imie": "ADAMOWICZ Maciej",
       "tytul_kategoria": "I++",
@@ -759,7 +750,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "85",
+      "id": "84",
       "id_pzszach": "6962",
       "nazwisko_imie": "FOJUDZKI Tomasz",
       "tytul_kategoria": "I+",
@@ -768,7 +759,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "86",
+      "id": "85",
       "id_pzszach": "7080",
       "nazwisko_imie": "ŁYSIAK-PÓŁTORAK Magdalena",
       "tytul_kategoria": "WFM",
@@ -777,7 +768,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "87",
+      "id": "86",
       "id_pzszach": "7086",
       "nazwisko_imie": "MADALINSKI Mariusz",
       "tytul_kategoria": "I",
@@ -786,7 +777,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "88",
+      "id": "87",
       "id_pzszach": "22613",
       "nazwisko_imie": "MĄDRAWSKI Krzysztof",
       "tytul_kategoria": "K++",
@@ -795,7 +786,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "89",
+      "id": "88",
       "id_pzszach": "39517",
       "nazwisko_imie": "MAJDAŃSKI Maksymilian",
       "tytul_kategoria": "K",
@@ -804,7 +795,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "90",
+      "id": "89",
       "id_pzszach": "75807",
       "nazwisko_imie": "MAJCHER Igor",
       "tytul_kategoria": "CM",
@@ -813,7 +804,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "91",
+      "id": "90",
       "id_pzszach": "7306",
       "nazwisko_imie": "ZIELIŃSKA Małgorzata",
       "tytul_kategoria": "M",
@@ -822,7 +813,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "92",
+      "id": "91",
       "id_pzszach": "6890",
       "nazwisko_imie": "BIENIEK Przemysław",
       "tytul_kategoria": "K",
@@ -831,7 +822,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "93",
+      "id": "92",
       "id_pzszach": "6898",
       "nazwisko_imie": "BRUS Tomasz",
       "tytul_kategoria": "K",
@@ -840,7 +831,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "94",
+      "id": "93",
       "id_pzszach": "6925",
       "nazwisko_imie": "CZEKALSKI Adam",
       "tytul_kategoria": "K",
@@ -849,7 +840,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "95",
+      "id": "94",
       "id_pzszach": "7262",
       "nazwisko_imie": "WALCZAK Dawid",
       "tytul_kategoria": "K",
@@ -858,7 +849,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "96",
+      "id": "95",
       "id_pzszach": "7048",
       "nazwisko_imie": "KRAWCZYK Stanislaw",
       "tytul_kategoria": "I+",
@@ -867,7 +858,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "97",
+      "id": "96",
       "id_pzszach": "6934",
       "nazwisko_imie": "DOBA Henryk",
       "tytul_kategoria": "I",
@@ -876,7 +867,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "98",
+      "id": "97",
       "id_pzszach": "7127",
       "nazwisko_imie": "NOWACKI Tomasz",
       "tytul_kategoria": "I+",
@@ -885,7 +876,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "99",
+      "id": "98",
       "id_pzszach": "150",
       "nazwisko_imie": "ADAMOWICZ Katarzyna",
       "tytul_kategoria": "WFM",
@@ -894,7 +885,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "100",
+      "id": "99",
       "id_pzszach": "7051",
       "nazwisko_imie": "KREPCZYNSKI Pawel",
       "tytul_kategoria": "I",
@@ -903,7 +894,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "101",
+      "id": "100",
       "id_pzszach": "7156",
       "nazwisko_imie": "PÓŁTORAK Michał",
       "tytul_kategoria": "I",
@@ -912,12 +903,21 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "102",
+      "id": "101",
       "id_pzszach": "25592",
       "nazwisko_imie": "ZIĄBEK Patryk",
       "tytul_kategoria": "I++",
       "rank_fide": "2095",
       "klub": "",
+      "wojewodztwo_zwiazek": "WP"
+    },
+    {
+      "id": "102",
+      "id_pzszach": "64638",
+      "nazwisko_imie": "SKRZYPIŃSKI Jan",
+      "tytul_kategoria": "CM",
+      "rank_fide": "2094",
+      "klub": "KSz LECH-WSUS Poznań",
       "wojewodztwo_zwiazek": "WP"
     },
     {
@@ -2650,15 +2650,6 @@
     },
     {
       "id": "295",
-      "id_pzszach": "17851",
-      "nazwisko_imie": "STOCHNIAŁEK Dominika",
-      "tytul_kategoria": "K",
-      "rank_fide": "1904",
-      "klub": "Szachowa GILDIA Swarzędz",
-      "wojewodztwo_zwiazek": "WP"
-    },
-    {
-      "id": "296",
       "id_pzszach": "7216",
       "nazwisko_imie": "STACHOWIAK Sławomir",
       "tytul_kategoria": "I",
@@ -2667,7 +2658,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "297",
+      "id": "296",
       "id_pzszach": "6911",
       "nazwisko_imie": "CENKIER Robert",
       "tytul_kategoria": "I",
@@ -2676,7 +2667,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "298",
+      "id": "297",
       "id_pzszach": "6737",
       "nazwisko_imie": "GLADYSZ Marek",
       "tytul_kategoria": "I",
@@ -2685,7 +2676,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "299",
+      "id": "298",
       "id_pzszach": "7085",
       "nazwisko_imie": "SKRZECZYŃSKA Grażyna",
       "tytul_kategoria": "K",
@@ -2694,7 +2685,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "300",
+      "id": "299",
       "id_pzszach": "6886",
       "nazwisko_imie": "BERNAT Marcin",
       "tytul_kategoria": "CM",
@@ -2703,7 +2694,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "301",
+      "id": "300",
       "id_pzszach": "7153",
       "nazwisko_imie": "PODYMSKA Emilia",
       "tytul_kategoria": "I",
@@ -2712,7 +2703,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "302",
+      "id": "301",
       "id_pzszach": "6640",
       "nazwisko_imie": "PURZYCKI Jan Dawid",
       "tytul_kategoria": "I+",
@@ -2721,7 +2712,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "303",
+      "id": "302",
       "id_pzszach": "6947",
       "nazwisko_imie": "DZIEL Jaromir",
       "tytul_kategoria": "I",
@@ -2730,7 +2721,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "304",
+      "id": "303",
       "id_pzszach": "7402",
       "nazwisko_imie": "CZAPSKI Remigiusz",
       "tytul_kategoria": "II",
@@ -2739,7 +2730,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "305",
+      "id": "304",
       "id_pzszach": "28446",
       "nazwisko_imie": "KRYCH Dominik",
       "tytul_kategoria": "I",
@@ -2748,7 +2739,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "306",
+      "id": "305",
       "id_pzszach": "16777",
       "nazwisko_imie": "NAWRACAŁA Tomasz",
       "tytul_kategoria": "II",
@@ -2757,7 +2748,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "307",
+      "id": "306",
       "id_pzszach": "7280",
       "nazwisko_imie": "WITWICKI Paweł",
       "tytul_kategoria": "I+",
@@ -2766,7 +2757,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "308",
+      "id": "307",
       "id_pzszach": "16437",
       "nazwisko_imie": "KAŹMIERCZAK Miłosz",
       "tytul_kategoria": "II",
@@ -2775,7 +2766,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "309",
+      "id": "308",
       "id_pzszach": "94948",
       "nazwisko_imie": "SASIN Michał",
       "tytul_kategoria": "I",
@@ -2784,7 +2775,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "310",
+      "id": "309",
       "id_pzszach": "6630",
       "nazwisko_imie": "GRABIANOWSKI Krystian",
       "tytul_kategoria": "I",
@@ -2793,7 +2784,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "311",
+      "id": "310",
       "id_pzszach": "6722",
       "nazwisko_imie": "PIETRZAK Martyna",
       "tytul_kategoria": "I",
@@ -2802,7 +2793,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "312",
+      "id": "311",
       "id_pzszach": "16347",
       "nazwisko_imie": "HANUSEK Sławomir",
       "tytul_kategoria": "I",
@@ -2811,7 +2802,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "313",
+      "id": "312",
       "id_pzszach": "7261",
       "nazwisko_imie": "WALASZCZYK Witold",
       "tytul_kategoria": "K",
@@ -2820,7 +2811,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "314",
+      "id": "313",
       "id_pzszach": "7196",
       "nazwisko_imie": "SKRZYPCZAK Michał",
       "tytul_kategoria": "I++",
@@ -2829,7 +2820,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "315",
+      "id": "314",
       "id_pzszach": "7042",
       "nazwisko_imie": "KOZŁOWSKA Marzena",
       "tytul_kategoria": "K++",
@@ -2838,7 +2829,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "316",
+      "id": "315",
       "id_pzszach": "16596",
       "nazwisko_imie": "MAJAS Piotr",
       "tytul_kategoria": "II",
@@ -2847,7 +2838,7 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "317",
+      "id": "316",
       "id_pzszach": "7205",
       "nazwisko_imie": "SMOLEŃSKA Olga",
       "tytul_kategoria": "I",
@@ -2856,12 +2847,21 @@
       "wojewodztwo_zwiazek": "WP"
     },
     {
-      "id": "318",
+      "id": "317",
       "id_pzszach": "21391",
       "nazwisko_imie": "PAŁASZ Krzysztof",
       "tytul_kategoria": "II",
       "rank_fide": "1885",
       "klub": "",
+      "wojewodztwo_zwiazek": "WP"
+    },
+    {
+      "id": "318",
+      "id_pzszach": "70244",
+      "nazwisko_imie": "NOWICKI Bartosz",
+      "tytul_kategoria": "I",
+      "rank_fide": "1885",
+      "klub": "UMKS NA PIĘTERKU Poznań",
       "wojewodztwo_zwiazek": "WP"
     },
     {
@@ -2920,11 +2920,11 @@
     },
     {
       "id": "325",
-      "id_pzszach": "70244",
-      "nazwisko_imie": "NOWICKI Bartosz",
-      "tytul_kategoria": "I",
+      "id_pzszach": "17851",
+      "nazwisko_imie": "STOCHNIAŁEK Dominika",
+      "tytul_kategoria": "K",
       "rank_fide": "1880",
-      "klub": "UMKS NA PIĘTERKU Poznań",
+      "klub": "Szachowa GILDIA Swarzędz",
       "wojewodztwo_zwiazek": "WP"
     },
     {

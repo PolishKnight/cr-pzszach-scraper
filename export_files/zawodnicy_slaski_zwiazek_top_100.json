@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-05T10:04:02.909Z",
+  "createdAt": "2026-12-08T12:43:34.476Z",
   "totalRecords": 100,
   "data": [
     {
@@ -25,7 +25,7 @@
       "id_pzszach": "2966",
       "nazwisko_imie": "SOĆKO Bartosz",
       "tytul_kategoria": "GM",
-      "rank_fide": "2557",
+      "rank_fide": "2560",
       "klub": "KSz HETMAN Katowice",
       "wojewodztwo_zwiazek": "SL"
     },
@@ -94,19 +94,19 @@
     },
     {
       "id": "11",
-      "id_pzszach": "90395",
-      "nazwisko_imie": "CVEK Robert",
+      "id_pzszach": "23650",
+      "nazwisko_imie": "SZPAR Miłosz",
       "tytul_kategoria": "GM",
-      "rank_fide": "2517",
+      "rank_fide": "2518",
       "klub": "KSz SILESIA Racibórz",
       "wojewodztwo_zwiazek": "SL"
     },
     {
       "id": "12",
-      "id_pzszach": "23650",
-      "nazwisko_imie": "SZPAR Miłosz",
+      "id_pzszach": "90395",
+      "nazwisko_imie": "CVEK Robert",
       "tytul_kategoria": "GM",
-      "rank_fide": "2514",
+      "rank_fide": "2517",
       "klub": "KSz SILESIA Racibórz",
       "wojewodztwo_zwiazek": "SL"
     },
@@ -133,7 +133,7 @@
       "id_pzszach": "91671",
       "nazwisko_imie": "CIEŚLAK Patryk",
       "tytul_kategoria": "IM",
-      "rank_fide": "2511",
+      "rank_fide": "2504",
       "klub": "KSz HETMAN Katowice",
       "wojewodztwo_zwiazek": "SL"
     },
@@ -805,6 +805,15 @@
     },
     {
       "id": "90",
+      "id_pzszach": "109935",
+      "nazwisko_imie": "NIEZHENTSEV Kyrylo",
+      "tytul_kategoria": "FM",
+      "rank_fide": "2256",
+      "klub": "UKS PIONIER Jastrzębie-Zdrój",
+      "wojewodztwo_zwiazek": "SL"
+    },
+    {
+      "id": "91",
       "id_pzszach": "5414",
       "nazwisko_imie": "POLOK Kacper",
       "tytul_kategoria": "FM",
@@ -813,7 +822,7 @@
       "wojewodztwo_zwiazek": "SL"
     },
     {
-      "id": "91",
+      "id": "92",
       "id_pzszach": "5854",
       "nazwisko_imie": "KUBIK Jan",
       "tytul_kategoria": "K",
@@ -822,21 +831,12 @@
       "wojewodztwo_zwiazek": "SL"
     },
     {
-      "id": "92",
+      "id": "93",
       "id_pzszach": "31108",
       "nazwisko_imie": "SZCZUREK Krzysztof",
       "tytul_kategoria": "FM",
       "rank_fide": "2250",
       "klub": "KSz HETMAN Katowice",
-      "wojewodztwo_zwiazek": "SL"
-    },
-    {
-      "id": "93",
-      "id_pzszach": "109935",
-      "nazwisko_imie": "NIEZHENTSEV Kyrylo",
-      "tytul_kategoria": "FM",
-      "rank_fide": "2249",
-      "klub": "UKS PIONIER Jastrzębie-Zdrój",
       "wojewodztwo_zwiazek": "SL"
     },
     {

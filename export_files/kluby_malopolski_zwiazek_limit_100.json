@@ -1,6 +1,6 @@
 {
-  "createdAt": "2026-12-07T10:53:05.996Z",
-  "totalRecords": 53,
+  "createdAt": "2026-12-08T12:43:10.109Z",
+  "totalRecords": 55,
   "data": [
     {
       "id": "1",
@@ -214,6 +214,16 @@
     },
     {
       "id": "22",
+      "nr_pzszach": "1040/MP",
+      "nazwa": "SOKRATES Wieliczka",
+      "miasto": "Wieliczka",
+      "licencja": "06100065",
+      "wojewodztwo_zwiazek": "MP",
+      "typ_czlonka": "Członek zwyczajny",
+      "oplata_roczna": ""
+    },
+    {
+      "id": "23",
       "nr_pzszach": "978/MP",
       "nazwa": "KS SzachMat Stary Sącz",
       "miasto": "Stary Sącz",
@@ -223,7 +233,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "23",
+      "id": "24",
       "nr_pzszach": "298/MP",
       "nazwa": "KKSz Kraków",
       "miasto": "Kraków",
@@ -233,7 +243,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "24",
+      "id": "25",
       "nr_pzszach": "213/MP",
       "nazwa": "LKS Dziecanovia Dziekanowice",
       "miasto": "Dobczyce",
@@ -243,7 +253,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "25",
+      "id": "26",
       "nr_pzszach": "427/MP",
       "nazwa": "LKS PŁOMIEŃ Limanowa",
       "miasto": "Limanowa",
@@ -253,7 +263,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "26",
+      "id": "27",
       "nr_pzszach": "1065/MP",
       "nazwa": "LKS Wierzchosławice - Ostrów",
       "miasto": "Wierzchosławice",
@@ -263,7 +273,17 @@
       "oplata_roczna": ""
     },
     {
-      "id": "27",
+      "id": "28",
+      "nr_pzszach": "1141/MP",
+      "nazwa": "LZS Macierz",
+      "miasto": "Lipnica Murowana",
+      "licencja": "06100064",
+      "wojewodztwo_zwiazek": "MP",
+      "typ_czlonka": "Członek zwyczajny",
+      "oplata_roczna": ""
+    },
+    {
+      "id": "29",
       "nr_pzszach": "",
       "nazwa": "MPZSzach Kraków",
       "miasto": "Kraków",
@@ -273,7 +293,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "28",
+      "id": "30",
       "nr_pzszach": "839/MP",
       "nazwa": "MAT Myślenice",
       "miasto": "Myślenice",
@@ -283,7 +303,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "29",
+      "id": "31",
       "nr_pzszach": "798/MP",
       "nazwa": "OLIMPIJCZYK Chrzanów",
       "miasto": "Chrzanów",
@@ -293,7 +313,7 @@
       "oplata_roczna": "400.00 PLN"
     },
     {
-      "id": "30",
+      "id": "32",
       "nr_pzszach": "243/MP",
       "nazwa": "MKS CENTRUM Kraków",
       "miasto": "Kraków",
@@ -303,7 +323,7 @@
       "oplata_roczna": "400.00 PLN"
     },
     {
-      "id": "31",
+      "id": "33",
       "nr_pzszach": "282/MP",
       "nazwa": "MKS MOS Wieliczka",
       "miasto": "Wieliczka",
@@ -313,7 +333,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "32",
+      "id": "34",
       "nr_pzszach": "211/MP",
       "nazwa": "TKKF DROGOWIEC Kraków",
       "miasto": "Kraków",
@@ -323,7 +343,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "33",
+      "id": "35",
       "nr_pzszach": "862/MP",
       "nazwa": "Ognisko TKKF w Dobczycach",
       "miasto": "Dobczyce",
@@ -333,7 +353,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "34",
+      "id": "36",
       "nr_pzszach": "508/MP",
       "nazwa": "PUKS KAROLINA Tarnów",
       "miasto": "Tarnów",
@@ -343,7 +363,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "35",
+      "id": "37",
       "nr_pzszach": "944/MP",
       "nazwa": "Stowarzyszenie NADZIEJA",
       "miasto": "Kraków",
@@ -353,7 +373,7 @@
       "oplata_roczna": "400.00 PLN"
     },
     {
-      "id": "36",
+      "id": "38",
       "nr_pzszach": "964/MP",
       "nazwa": "AZS AGH Kraków",
       "miasto": "Kraków",
@@ -363,7 +383,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "37",
+      "id": "39",
       "nr_pzszach": "1037/MP",
       "nazwa": "Szach&Mat Brzesko",
       "miasto": "Brzesko",
@@ -373,7 +393,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "38",
+      "id": "40",
       "nr_pzszach": "730/MP",
       "nazwa": "TKKF Leskowiec -Wieża Wadowice",
       "miasto": "Wadowice",
@@ -383,7 +403,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "39",
+      "id": "41",
       "nr_pzszach": "911/MP",
       "nazwa": "UKS Bakcyl Bielany",
       "miasto": "Kraków",
@@ -393,7 +413,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "40",
+      "id": "42",
       "nr_pzszach": "1013/MP",
       "nazwa": "UKS Dragon Mokrzyska",
       "miasto": "Brzesko",
@@ -403,7 +423,7 @@
       "oplata_roczna": "400.00 PLN"
     },
     {
-      "id": "41",
+      "id": "43",
       "nr_pzszach": "283/MP",
       "nazwa": "UKS GONIEC Staniątki",
       "miasto": "Staniątki (gm. Niepołomice)",
@@ -413,7 +433,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "42",
+      "id": "44",
       "nr_pzszach": "1097/MP",
       "nazwa": "UKS GRYF Pleśna",
       "miasto": "Pleśna",
@@ -423,7 +443,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "43",
+      "id": "45",
       "nr_pzszach": "1096/MP",
       "nazwa": "UKS HALNY Zakopane",
       "miasto": "Zakopane",
@@ -433,7 +453,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "44",
+      "id": "46",
       "nr_pzszach": "216/MP",
       "nazwa": "UKS HETMAN KORONNY Trzebinia",
       "miasto": "Trzebinia",
@@ -443,7 +463,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "45",
+      "id": "47",
       "nr_pzszach": "893/MP",
       "nazwa": "UKS LISEK Lisia Góra",
       "miasto": "Lisia Góra",
@@ -453,7 +473,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "46",
+      "id": "48",
       "nr_pzszach": "561/MP",
       "nazwa": "UKS MAGNUS Rzezawa",
       "miasto": "Rzezawa",
@@ -463,7 +483,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "47",
+      "id": "49",
       "nr_pzszach": "921/MP",
       "nazwa": "UKS OMEGA w Rzuchowej",
       "miasto": "Rzuchowa",
@@ -473,7 +493,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "48",
+      "id": "50",
       "nr_pzszach": "1121/MP",
       "nazwa": "UKS PLON Krzywaczka",
       "miasto": "Krzywaczka",
@@ -483,7 +503,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "49",
+      "id": "51",
       "nr_pzszach": "1036/MP",
       "nazwa": "UKS Szkoła Rajska Kraków",
       "miasto": "Kraków",
@@ -493,7 +513,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "50",
+      "id": "52",
       "nr_pzszach": "876/MP",
       "nazwa": "ULKS LIPINKI",
       "miasto": "Lipinki",
@@ -503,7 +523,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "51",
+      "id": "53",
       "nr_pzszach": "1093/MP",
       "nazwa": "Akademia Szachowa OPP Andrychów",
       "miasto": "Andrychów",
@@ -513,7 +533,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "52",
+      "id": "54",
       "nr_pzszach": "301/MP",
       "nazwa": "UKS przy SP 8 Chrzanów",
       "miasto": "Chrzanów",
@@ -523,7 +543,7 @@
       "oplata_roczna": "400.00 PLN"
     },
     {
-      "id": "53",
+      "id": "55",
       "nr_pzszach": "922/MP",
       "nazwa": "WKS Uran Łukowica",
       "miasto": "Łukowica",
