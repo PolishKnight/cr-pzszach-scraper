@@ -1,6 +1,6 @@
 {
-  "createdAt": "2026-12-08T12:43:41.976Z",
-  "totalRecords": 128,
+  "createdAt": "2026-12-09T14:06:39.726Z",
+  "totalRecords": 129,
   "data": [
     {
       "id": "1",
@@ -1030,6 +1030,15 @@
     },
     {
       "id": "115",
+      "id_pzszach": "2648",
+      "nazwisko_imie": "GAJEWSKI Dariusz",
+      "klasa_sedziowska": "P",
+      "licencja_sedziowska": "07300122",
+      "data_oplaty_licencji": "2026-03-27",
+      "wojewodztwo_zwiazek": "WM"
+    },
+    {
+      "id": "116",
       "id_pzszach": "6318",
       "nazwisko_imie": "ORŁOWSKI Mirosław",
       "klasa_sedziowska": "P",
@@ -1038,7 +1047,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "116",
+      "id": "117",
       "id_pzszach": "6397",
       "nazwisko_imie": "+GUDOJĆ Henryk",
       "klasa_sedziowska": "P",
@@ -1047,7 +1056,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "117",
+      "id": "118",
       "id_pzszach": "6398",
       "nazwisko_imie": "GULA Andrzej",
       "klasa_sedziowska": "P",
@@ -1056,7 +1065,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "118",
+      "id": "119",
       "id_pzszach": "6413",
       "nazwisko_imie": "JÓŹWIK Rafał",
       "klasa_sedziowska": "P",
@@ -1065,7 +1074,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "119",
+      "id": "120",
       "id_pzszach": "6485",
       "nazwisko_imie": "+PACIEJEWSKI Ryszard",
       "klasa_sedziowska": "P",
@@ -1074,7 +1083,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "120",
+      "id": "121",
       "id_pzszach": "6501",
       "nazwisko_imie": "RACZKOWSKI Zygmunt",
       "klasa_sedziowska": "P",
@@ -1083,7 +1092,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "121",
+      "id": "122",
       "id_pzszach": "6522",
       "nazwisko_imie": "SIWOŃ Bogdan",
       "klasa_sedziowska": "P",
@@ -1092,7 +1101,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "122",
+      "id": "123",
       "id_pzszach": "6543",
       "nazwisko_imie": "SZCZAWINSKI Czeslaw",
       "klasa_sedziowska": "P",
@@ -1101,7 +1110,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "123",
+      "id": "124",
       "id_pzszach": "26124",
       "nazwisko_imie": "ORŁOWSKI Paweł",
       "klasa_sedziowska": "P",
@@ -1110,7 +1119,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "124",
+      "id": "125",
       "id_pzszach": "33970",
       "nazwisko_imie": "KONEWKO Krzysztof",
       "klasa_sedziowska": "P",
@@ -1119,7 +1128,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "125",
+      "id": "126",
       "id_pzszach": "38457",
       "nazwisko_imie": "JORDAN Adam",
       "klasa_sedziowska": "P",
@@ -1128,7 +1137,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "126",
+      "id": "127",
       "id_pzszach": "39229",
       "nazwisko_imie": "KOSMALA Damian",
       "klasa_sedziowska": "P",
@@ -1137,7 +1146,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "127",
+      "id": "128",
       "id_pzszach": "45990",
       "nazwisko_imie": "KAZNOWSKA Weronika",
       "klasa_sedziowska": "P",
@@ -1146,7 +1155,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "128",
+      "id": "129",
       "id_pzszach": "55250",
       "nazwisko_imie": "KAZNOWSKI Mirosław",
       "klasa_sedziowska": "P",
