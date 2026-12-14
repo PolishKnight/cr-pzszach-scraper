@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-13T15:23:20.396Z",
+  "createdAt": "2026-12-14T16:44:35.663Z",
   "totalRecords": 125,
   "data": [
     {
@@ -805,6 +805,15 @@
     },
     {
       "id": "90",
+      "id_pzszach": "61227",
+      "nazwisko_imie": "DADURA Aleksander",
+      "klasa_sedziowska": "III",
+      "licencja_sedziowska": "10300111",
+      "data_oplaty_licencji": "2026-12-14",
+      "wojewodztwo_zwiazek": "PL"
+    },
+    {
+      "id": "91",
       "id_pzszach": "62280",
       "nazwisko_imie": "MOROZ Adrian",
       "klasa_sedziowska": "III",
@@ -813,7 +822,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "91",
+      "id": "92",
       "id_pzszach": "64490",
       "nazwisko_imie": "WIŚNIEWSKI Adam",
       "klasa_sedziowska": "III",
@@ -822,7 +831,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "92",
+      "id": "93",
       "id_pzszach": "65331",
       "nazwisko_imie": "POST Agnieszka",
       "klasa_sedziowska": "III",
@@ -831,7 +840,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "93",
+      "id": "94",
       "id_pzszach": "67504",
       "nazwisko_imie": "PĘKSA Zuzanna",
       "klasa_sedziowska": "III",
@@ -840,7 +849,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "94",
+      "id": "95",
       "id_pzszach": "72033",
       "nazwisko_imie": "GREŚ Rafał",
       "klasa_sedziowska": "III",
@@ -849,7 +858,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "95",
+      "id": "96",
       "id_pzszach": "72386",
       "nazwisko_imie": "KRYSIEWICZ Łukasz",
       "klasa_sedziowska": "III",
@@ -858,7 +867,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "96",
+      "id": "97",
       "id_pzszach": "73811",
       "nazwisko_imie": "LEONIUK Piotr",
       "klasa_sedziowska": "III",
@@ -867,7 +876,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "97",
+      "id": "98",
       "id_pzszach": "85834",
       "nazwisko_imie": "SIEMIENKIEWICZ Jakub",
       "klasa_sedziowska": "III",
@@ -876,7 +885,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "98",
+      "id": "99",
       "id_pzszach": "86349",
       "nazwisko_imie": "BUJNOWSKI Adam",
       "klasa_sedziowska": "III",
@@ -885,7 +894,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "99",
+      "id": "100",
       "id_pzszach": "86382",
       "nazwisko_imie": "ZALEWSKI Paweł",
       "klasa_sedziowska": "III",
@@ -894,7 +903,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "100",
+      "id": "101",
       "id_pzszach": "90319",
       "nazwisko_imie": "SIKORSKA Lidia",
       "klasa_sedziowska": "III",
@@ -903,7 +912,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "101",
+      "id": "102",
       "id_pzszach": "94377",
       "nazwisko_imie": "DZIEŁAK Czesław",
       "klasa_sedziowska": "III",
@@ -912,7 +921,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "102",
+      "id": "103",
       "id_pzszach": "100275",
       "nazwisko_imie": "KOZŁOWSKI Cezary",
       "klasa_sedziowska": "III",
@@ -921,7 +930,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "103",
+      "id": "104",
       "id_pzszach": "116581",
       "nazwisko_imie": "KRÓL Michał",
       "klasa_sedziowska": "III",
@@ -930,7 +939,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "104",
+      "id": "105",
       "id_pzszach": "122620",
       "nazwisko_imie": "PRZYBYSZEWSKI Kamil",
       "klasa_sedziowska": "III",
@@ -939,7 +948,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "105",
+      "id": "106",
       "id_pzszach": "40585",
       "nazwisko_imie": "KUTYŁO Konrad",
       "klasa_sedziowska": "MŁODZIEŻOW",
@@ -948,7 +957,7 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "106",
+      "id": "107",
       "id_pzszach": "44796",
       "nazwisko_imie": "CZARNIECKI Paweł",
       "klasa_sedziowska": "MŁODZIEŻOW",
@@ -957,20 +966,11 @@
       "wojewodztwo_zwiazek": "PL"
     },
     {
-      "id": "107",
+      "id": "108",
       "id_pzszach": "61222",
       "nazwisko_imie": "WISZNIEWSKA Gabriela",
       "klasa_sedziowska": "MŁODZIEŻOW",
       "licencja_sedziowska": "10300064",
-      "data_oplaty_licencji": "",
-      "wojewodztwo_zwiazek": "PL"
-    },
-    {
-      "id": "108",
-      "id_pzszach": "61227",
-      "nazwisko_imie": "DADURA Aleksander",
-      "klasa_sedziowska": "MŁODZIEŻOW",
-      "licencja_sedziowska": "",
       "data_oplaty_licencji": "",
       "wojewodztwo_zwiazek": "PL"
     },

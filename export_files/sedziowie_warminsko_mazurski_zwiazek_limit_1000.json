@@ -1,6 +1,6 @@
 {
-  "createdAt": "2026-12-13T15:23:37.487Z",
-  "totalRecords": 129,
+  "createdAt": "2026-12-14T16:44:52.648Z",
+  "totalRecords": 138,
   "data": [
     {
       "id": "1",
@@ -526,6 +526,15 @@
     },
     {
       "id": "59",
+      "id_pzszach": "6462",
+      "nazwisko_imie": "MARTOWICZ Krzysztof",
+      "klasa_sedziowska": "III",
+      "licencja_sedziowska": "",
+      "data_oplaty_licencji": "",
+      "wojewodztwo_zwiazek": "WM"
+    },
+    {
+      "id": "60",
       "id_pzszach": "6484",
       "nazwisko_imie": "MALESZEWSKA Natalia",
       "klasa_sedziowska": "III",
@@ -534,7 +543,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "60",
+      "id": "61",
       "id_pzszach": "6524",
       "nazwisko_imie": "SIWOŃ Zbigniew",
       "klasa_sedziowska": "III",
@@ -543,7 +552,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "61",
+      "id": "62",
       "id_pzszach": "6529",
       "nazwisko_imie": "SOBIERAJ Sławomir",
       "klasa_sedziowska": "III",
@@ -552,7 +561,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "62",
+      "id": "63",
       "id_pzszach": "6546",
       "nazwisko_imie": "KAŹMIERCZAK Lena",
       "klasa_sedziowska": "III",
@@ -561,7 +570,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "63",
+      "id": "64",
       "id_pzszach": "6786",
       "nazwisko_imie": "KUBAN Katarzyna",
       "klasa_sedziowska": "III",
@@ -570,7 +579,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "64",
+      "id": "65",
       "id_pzszach": "7752",
       "nazwisko_imie": "JACYNA Dariusz",
       "klasa_sedziowska": "III",
@@ -579,7 +588,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "65",
+      "id": "66",
       "id_pzszach": "7769",
       "nazwisko_imie": "KARPIŃSKI Waldemar",
       "klasa_sedziowska": "III",
@@ -588,7 +597,16 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "66",
+      "id": "67",
+      "id_pzszach": "9876",
+      "nazwisko_imie": "RENKOWSKI Piotr",
+      "klasa_sedziowska": "III",
+      "licencja_sedziowska": "",
+      "data_oplaty_licencji": "",
+      "wojewodztwo_zwiazek": "WM"
+    },
+    {
+      "id": "68",
       "id_pzszach": "10010",
       "nazwisko_imie": "KOJRO Henryk",
       "klasa_sedziowska": "III",
@@ -597,7 +615,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "67",
+      "id": "69",
       "id_pzszach": "10089",
       "nazwisko_imie": "KIEWRO Tomasz",
       "klasa_sedziowska": "III",
@@ -606,7 +624,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "68",
+      "id": "70",
       "id_pzszach": "10103",
       "nazwisko_imie": "RYDEL Kamil",
       "klasa_sedziowska": "III",
@@ -615,7 +633,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "69",
+      "id": "71",
       "id_pzszach": "15790",
       "nazwisko_imie": "KRAMKOWSKI Piotr",
       "klasa_sedziowska": "III",
@@ -624,7 +642,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "70",
+      "id": "72",
       "id_pzszach": "15926",
       "nazwisko_imie": "INGIELEWICZ Konrad",
       "klasa_sedziowska": "III",
@@ -633,7 +651,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "71",
+      "id": "73",
       "id_pzszach": "15944",
       "nazwisko_imie": "GNIADO Radosław",
       "klasa_sedziowska": "III",
@@ -642,7 +660,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "72",
+      "id": "74",
       "id_pzszach": "21788",
       "nazwisko_imie": "WOJTUNIK Maciej",
       "klasa_sedziowska": "III",
@@ -651,7 +669,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "73",
+      "id": "75",
       "id_pzszach": "21944",
       "nazwisko_imie": "KLIMEK Cezary",
       "klasa_sedziowska": "III",
@@ -660,7 +678,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "74",
+      "id": "76",
       "id_pzszach": "21948",
       "nazwisko_imie": "WIERZBOWSKA Aleksandra",
       "klasa_sedziowska": "III",
@@ -669,7 +687,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "75",
+      "id": "77",
       "id_pzszach": "22732",
       "nazwisko_imie": "ADAMOWICZ Piotr",
       "klasa_sedziowska": "III",
@@ -678,7 +696,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "76",
+      "id": "78",
       "id_pzszach": "26227",
       "nazwisko_imie": "TRZECIAK Bartosz",
       "klasa_sedziowska": "III",
@@ -687,7 +705,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "77",
+      "id": "79",
       "id_pzszach": "26841",
       "nazwisko_imie": "HENNIG Cezary",
       "klasa_sedziowska": "III",
@@ -696,7 +714,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "78",
+      "id": "80",
       "id_pzszach": "26846",
       "nazwisko_imie": "DALIGA Anita",
       "klasa_sedziowska": "III",
@@ -705,7 +723,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "79",
+      "id": "81",
       "id_pzszach": "28996",
       "nazwisko_imie": "TRENDOWSKI Michał",
       "klasa_sedziowska": "III",
@@ -714,7 +732,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "80",
+      "id": "82",
       "id_pzszach": "30478",
       "nazwisko_imie": "RYDZEWSKI Marceli",
       "klasa_sedziowska": "III",
@@ -723,7 +741,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "81",
+      "id": "83",
       "id_pzszach": "38296",
       "nazwisko_imie": "RYDZEWSKI Paweł",
       "klasa_sedziowska": "III",
@@ -732,7 +750,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "82",
+      "id": "84",
       "id_pzszach": "41167",
       "nazwisko_imie": "GRABARCZYK Sylwester",
       "klasa_sedziowska": "III",
@@ -741,7 +759,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "83",
+      "id": "85",
       "id_pzszach": "41398",
       "nazwisko_imie": "KRAYNIK Jacek",
       "klasa_sedziowska": "III",
@@ -750,7 +768,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "84",
+      "id": "86",
       "id_pzszach": "41408",
       "nazwisko_imie": "RUSIN Tomasz",
       "klasa_sedziowska": "III",
@@ -759,7 +777,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "85",
+      "id": "87",
       "id_pzszach": "48927",
       "nazwisko_imie": "DZIODKO Mateusz",
       "klasa_sedziowska": "III",
@@ -768,7 +786,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "86",
+      "id": "88",
       "id_pzszach": "53724",
       "nazwisko_imie": "CIESIELSKA Grażyna",
       "klasa_sedziowska": "III",
@@ -777,7 +795,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "87",
+      "id": "89",
       "id_pzszach": "53725",
       "nazwisko_imie": "JANKIEWICZ Bogusława",
       "klasa_sedziowska": "III",
@@ -786,7 +804,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "88",
+      "id": "90",
       "id_pzszach": "55765",
       "nazwisko_imie": "GREMBOCKA Joanna",
       "klasa_sedziowska": "III",
@@ -795,7 +813,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "89",
+      "id": "91",
       "id_pzszach": "59075",
       "nazwisko_imie": "KOZŁOWSKI Michał",
       "klasa_sedziowska": "III",
@@ -804,7 +822,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "90",
+      "id": "92",
       "id_pzszach": "61477",
       "nazwisko_imie": "DOMIN Maciej",
       "klasa_sedziowska": "III",
@@ -813,7 +831,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "91",
+      "id": "93",
       "id_pzszach": "63882",
       "nazwisko_imie": "BARDZIŃSKI Sławomir",
       "klasa_sedziowska": "III",
@@ -822,7 +840,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "92",
+      "id": "94",
       "id_pzszach": "64176",
       "nazwisko_imie": "TROCHIMCZUK Szymon",
       "klasa_sedziowska": "III",
@@ -831,7 +849,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "93",
+      "id": "95",
       "id_pzszach": "64178",
       "nazwisko_imie": "SOKOŁOWSKA Irena",
       "klasa_sedziowska": "III",
@@ -840,7 +858,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "94",
+      "id": "96",
       "id_pzszach": "64482",
       "nazwisko_imie": "KRAŚNIEWSKI Szymon",
       "klasa_sedziowska": "III",
@@ -849,7 +867,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "95",
+      "id": "97",
       "id_pzszach": "67742",
       "nazwisko_imie": "RODZIEWICZ-BIELEWICZ Kuba",
       "klasa_sedziowska": "III",
@@ -858,7 +876,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "96",
+      "id": "98",
       "id_pzszach": "67844",
       "nazwisko_imie": "GRABOWSKI Wojciech",
       "klasa_sedziowska": "III",
@@ -867,7 +885,16 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "97",
+      "id": "99",
+      "id_pzszach": "70623",
+      "nazwisko_imie": "KAMIENIECKI Kacper",
+      "klasa_sedziowska": "III",
+      "licencja_sedziowska": "",
+      "data_oplaty_licencji": "",
+      "wojewodztwo_zwiazek": "WM"
+    },
+    {
+      "id": "100",
       "id_pzszach": "71148",
       "nazwisko_imie": "LETKO Paweł",
       "klasa_sedziowska": "III",
@@ -876,7 +903,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "98",
+      "id": "101",
       "id_pzszach": "75778",
       "nazwisko_imie": "RUDZIŃSKI Damian",
       "klasa_sedziowska": "III",
@@ -885,7 +912,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "99",
+      "id": "102",
       "id_pzszach": "75788",
       "nazwisko_imie": "LEWANDOWSKI Jakub",
       "klasa_sedziowska": "III",
@@ -894,7 +921,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "100",
+      "id": "103",
       "id_pzszach": "78276",
       "nazwisko_imie": "SZAŁAJ Agnieszka",
       "klasa_sedziowska": "III",
@@ -903,7 +930,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "101",
+      "id": "104",
       "id_pzszach": "84641",
       "nazwisko_imie": "HARTLIŃSKI Maciej",
       "klasa_sedziowska": "III",
@@ -912,7 +939,25 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "102",
+      "id": "105",
+      "id_pzszach": "89742",
+      "nazwisko_imie": "GRALA Lech",
+      "klasa_sedziowska": "III",
+      "licencja_sedziowska": "",
+      "data_oplaty_licencji": "",
+      "wojewodztwo_zwiazek": "WM"
+    },
+    {
+      "id": "106",
+      "id_pzszach": "102125",
+      "nazwisko_imie": "ŻORAŃSKI Rafał",
+      "klasa_sedziowska": "III",
+      "licencja_sedziowska": "",
+      "data_oplaty_licencji": "",
+      "wojewodztwo_zwiazek": "WM"
+    },
+    {
+      "id": "107",
       "id_pzszach": "108677",
       "nazwisko_imie": "WIŚNIEWSKA Natalia",
       "klasa_sedziowska": "III",
@@ -921,7 +966,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "103",
+      "id": "108",
       "id_pzszach": "124004",
       "nazwisko_imie": "GUTKOWSKI Konrad",
       "klasa_sedziowska": "III",
@@ -930,7 +975,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "104",
+      "id": "109",
       "id_pzszach": "64477",
       "nazwisko_imie": "KRAŚNIEWSKI Maciej",
       "klasa_sedziowska": "MłODZIEŻOW",
@@ -939,7 +984,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "105",
+      "id": "110",
       "id_pzszach": "69734",
       "nazwisko_imie": "OBIDZIŃSKI Cezary",
       "klasa_sedziowska": "MŁODZIEŻOW",
@@ -948,7 +993,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "106",
+      "id": "111",
       "id_pzszach": "70232",
       "nazwisko_imie": "KRAŚNIEWSKA Zofia",
       "klasa_sedziowska": "MłODZIEŻOW",
@@ -957,7 +1002,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "107",
+      "id": "112",
       "id_pzszach": "74044",
       "nazwisko_imie": "KRAŚNIEWSKI Grzegorz",
       "klasa_sedziowska": "MłODZIEŻOW",
@@ -966,7 +1011,25 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "108",
+      "id": "113",
+      "id_pzszach": "76491",
+      "nazwisko_imie": "TARANOWICZ Patrycja",
+      "klasa_sedziowska": "MłODZIEŻOW",
+      "licencja_sedziowska": "",
+      "data_oplaty_licencji": "",
+      "wojewodztwo_zwiazek": "WM"
+    },
+    {
+      "id": "114",
+      "id_pzszach": "78439",
+      "nazwisko_imie": "ROCŁAWSKI Jakub",
+      "klasa_sedziowska": "MłODZIEŻOW",
+      "licencja_sedziowska": "",
+      "data_oplaty_licencji": "",
+      "wojewodztwo_zwiazek": "WM"
+    },
+    {
+      "id": "115",
       "id_pzszach": "85764",
       "nazwisko_imie": "SARBIEWSKA Oliwia",
       "klasa_sedziowska": "MłODZIEŻOW",
@@ -975,7 +1038,16 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "109",
+      "id": "116",
+      "id_pzszach": "90420",
+      "nazwisko_imie": "DUNALSKI Szymon",
+      "klasa_sedziowska": "MłODZIEŻOW",
+      "licencja_sedziowska": "",
+      "data_oplaty_licencji": "",
+      "wojewodztwo_zwiazek": "WM"
+    },
+    {
+      "id": "117",
       "id_pzszach": "97054",
       "nazwisko_imie": "TAŃSKI Wojciech",
       "klasa_sedziowska": "MłODZIEŻOW",
@@ -984,7 +1056,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "110",
+      "id": "118",
       "id_pzszach": "103287",
       "nazwisko_imie": "PESTA Mateusz",
       "klasa_sedziowska": "MłODZIEŻOW",
@@ -993,7 +1065,16 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "111",
+      "id": "119",
+      "id_pzszach": "104109",
+      "nazwisko_imie": "BLOCH Wojciech",
+      "klasa_sedziowska": "MłODZIEŻOW",
+      "licencja_sedziowska": "",
+      "data_oplaty_licencji": "",
+      "wojewodztwo_zwiazek": "WM"
+    },
+    {
+      "id": "120",
       "id_pzszach": "108055",
       "nazwisko_imie": "RZĄP Filip",
       "klasa_sedziowska": "MłODZIEŻOW",
@@ -1002,7 +1083,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "112",
+      "id": "121",
       "id_pzszach": "123310",
       "nazwisko_imie": "DARMOFAŁ Łukasz",
       "klasa_sedziowska": "MłODZIEŻOW",
@@ -1011,7 +1092,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "113",
+      "id": "122",
       "id_pzszach": "123318",
       "nazwisko_imie": "DANOWSKI Krzysztof",
       "klasa_sedziowska": "MłODZIEŻOW",
@@ -1020,7 +1101,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "114",
+      "id": "123",
       "id_pzszach": "129",
       "nazwisko_imie": "BAŁDYGA Józef",
       "klasa_sedziowska": "P",
@@ -1029,7 +1110,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "115",
+      "id": "124",
       "id_pzszach": "2648",
       "nazwisko_imie": "GAJEWSKI Dariusz",
       "klasa_sedziowska": "P",
@@ -1038,7 +1119,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "116",
+      "id": "125",
       "id_pzszach": "6318",
       "nazwisko_imie": "ORŁOWSKI Mirosław",
       "klasa_sedziowska": "P",
@@ -1047,7 +1128,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "117",
+      "id": "126",
       "id_pzszach": "6397",
       "nazwisko_imie": "+GUDOJĆ Henryk",
       "klasa_sedziowska": "P",
@@ -1056,7 +1137,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "118",
+      "id": "127",
       "id_pzszach": "6398",
       "nazwisko_imie": "GULA Andrzej",
       "klasa_sedziowska": "P",
@@ -1065,7 +1146,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "119",
+      "id": "128",
       "id_pzszach": "6413",
       "nazwisko_imie": "JÓŹWIK Rafał",
       "klasa_sedziowska": "P",
@@ -1074,7 +1155,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "120",
+      "id": "129",
       "id_pzszach": "6485",
       "nazwisko_imie": "+PACIEJEWSKI Ryszard",
       "klasa_sedziowska": "P",
@@ -1083,7 +1164,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "121",
+      "id": "130",
       "id_pzszach": "6501",
       "nazwisko_imie": "RACZKOWSKI Zygmunt",
       "klasa_sedziowska": "P",
@@ -1092,7 +1173,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "122",
+      "id": "131",
       "id_pzszach": "6522",
       "nazwisko_imie": "SIWOŃ Bogdan",
       "klasa_sedziowska": "P",
@@ -1101,7 +1182,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "123",
+      "id": "132",
       "id_pzszach": "6543",
       "nazwisko_imie": "SZCZAWINSKI Czeslaw",
       "klasa_sedziowska": "P",
@@ -1110,7 +1191,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "124",
+      "id": "133",
       "id_pzszach": "26124",
       "nazwisko_imie": "ORŁOWSKI Paweł",
       "klasa_sedziowska": "P",
@@ -1119,7 +1200,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "125",
+      "id": "134",
       "id_pzszach": "33970",
       "nazwisko_imie": "KONEWKO Krzysztof",
       "klasa_sedziowska": "P",
@@ -1128,7 +1209,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "126",
+      "id": "135",
       "id_pzszach": "38457",
       "nazwisko_imie": "JORDAN Adam",
       "klasa_sedziowska": "P",
@@ -1137,7 +1218,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "127",
+      "id": "136",
       "id_pzszach": "39229",
       "nazwisko_imie": "KOSMALA Damian",
       "klasa_sedziowska": "P",
@@ -1146,7 +1227,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "128",
+      "id": "137",
       "id_pzszach": "45990",
       "nazwisko_imie": "KAZNOWSKA Weronika",
       "klasa_sedziowska": "P",
@@ -1155,7 +1236,7 @@
       "wojewodztwo_zwiazek": "WM"
     },
     {
-      "id": "129",
+      "id": "138",
       "id_pzszach": "55250",
       "nazwisko_imie": "KAZNOWSKI Mirosław",
       "klasa_sedziowska": "P",
