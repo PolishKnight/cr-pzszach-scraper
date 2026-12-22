@@ -1,6 +1,6 @@
 {
-  "createdAt": "2026-12-21T08:18:20.821Z",
-  "totalRecords": 76,
+  "createdAt": "2026-12-22T08:21:33.015Z",
+  "totalRecords": 75,
   "data": [
     {
       "id": "1",
@@ -554,16 +554,6 @@
     },
     {
       "id": "56",
-      "nr_pzszach": "615/MA",
-      "nazwa": "UKS HETMAN Puszcza Mariańska",
-      "miasto": "Puszcza Mariańska",
-      "licencja": "07100005",
-      "wojewodztwo_zwiazek": "MA",
-      "typ_czlonka": "UKS - członek zwyczajny",
-      "oplata_roczna": ""
-    },
-    {
-      "id": "57",
       "nr_pzszach": "124/MA",
       "nazwa": "UKS ŁADY Raszyn",
       "miasto": "Raszyn",
@@ -573,7 +563,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "58",
+      "id": "57",
       "nr_pzszach": "849/MA",
       "nazwa": "UKS Montessori",
       "miasto": "Warszawa",
@@ -583,7 +573,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "59",
+      "id": "58",
       "nr_pzszach": "1032/MA",
       "nazwa": "UKS Najdorf Szczęsne",
       "miasto": "Grodzisk Mazowiecki",
@@ -593,7 +583,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "60",
+      "id": "59",
       "nr_pzszach": "728/MA",
       "nazwa": "UKS Roszada Radom",
       "miasto": "Radom",
@@ -603,7 +593,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "61",
+      "id": "60",
       "nr_pzszach": "1143/MA",
       "nazwa": "UKS ROSZADA Warszawa",
       "miasto": "Warszawa",
@@ -613,7 +603,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "62",
+      "id": "61",
       "nr_pzszach": "1124/MA",
       "nazwa": "UKS SAMSON Warszawa",
       "miasto": "Warszawa",
@@ -623,7 +613,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "63",
+      "id": "62",
       "nr_pzszach": "750/MA",
       "nazwa": "UKS SP 321 Warszawa-Bemowo",
       "miasto": "Warszawa",
@@ -633,7 +623,7 @@
       "oplata_roczna": "400.00 PLN"
     },
     {
-      "id": "64",
+      "id": "63",
       "nr_pzszach": "900/MA",
       "nazwa": "UKS SPARTA Białołęka",
       "miasto": "Warszawa",
@@ -643,7 +633,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "65",
+      "id": "64",
       "nr_pzszach": "996/MA",
       "nazwa": "UKS Sternik Pruszków",
       "miasto": "Pruszków",
@@ -653,7 +643,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "66",
+      "id": "65",
       "nr_pzszach": "847/MA",
       "nazwa": "UKS Szachowa Dwójka Grodzisk Maz.",
       "miasto": "Grodzisk Mazowiecki",
@@ -663,7 +653,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "67",
+      "id": "66",
       "nr_pzszach": "1082/MA",
       "nazwa": "UKS Szachowe Przygody Radom",
       "miasto": "Radom",
@@ -673,7 +663,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "68",
+      "id": "67",
       "nr_pzszach": "497/MA",
       "nazwa": "UKS TSz Zieloni Zielonka",
       "miasto": "Zielonka",
@@ -683,7 +673,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "69",
+      "id": "68",
       "nr_pzszach": "1113/MA",
       "nazwa": "UKS TWIERDZA Mokotów",
       "miasto": "Warszawa",
@@ -693,7 +683,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "70",
+      "id": "69",
       "nr_pzszach": "1074/MA",
       "nazwa": "UKS Wąsewska Wieża",
       "miasto": "Wąsewo",
@@ -703,7 +693,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "71",
+      "id": "70",
       "nr_pzszach": "832/MA",
       "nazwa": "UKS ŻAGLE Warszawa",
       "miasto": "Warszawa",
@@ -713,7 +703,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "72",
+      "id": "71",
       "nr_pzszach": "192/MA",
       "nazwa": "UKSz Hetman Warszawa",
       "miasto": "Warszawa",
@@ -723,7 +713,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "73",
+      "id": "72",
       "nr_pzszach": "1131/MA",
       "nazwa": "ULKS SARNAKI",
       "miasto": "Sarnaki",
@@ -733,7 +723,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "74",
+      "id": "73",
       "nr_pzszach": "1116/MA",
       "nazwa": "UKS PITAGORAS Rusiec",
       "miasto": "Rusiec",
@@ -743,7 +733,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "75",
+      "id": "74",
       "nr_pzszach": "1039/MA",
       "nazwa": "UKS III Ogród Jordanowski",
       "miasto": "Warszawa",
@@ -753,7 +743,7 @@
       "oplata_roczna": ""
     },
     {
-      "id": "76",
+      "id": "75",
       "nr_pzszach": "450/MA",
       "nazwa": "ZMCh Polska YMCA Warszawa",
       "miasto": "Warszawa",

@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-21T08:17:57.781Z",
+  "createdAt": "2026-12-22T08:21:09.327Z",
   "totalRecords": 100,
   "data": [
     {
@@ -688,15 +688,6 @@
     },
     {
       "id": "77",
-      "id_pzszach": "441",
-      "nazwisko_imie": "WŁODARCZYK Robert",
-      "tytul_kategoria": "FM",
-      "rank_fide": "2252",
-      "klub": "KS AZS Wratislavia",
-      "wojewodztwo_zwiazek": "DS"
-    },
-    {
-      "id": "78",
       "id_pzszach": "618",
       "nazwisko_imie": "KACZYNSKI Adam",
       "tytul_kategoria": "K",
@@ -705,7 +696,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "79",
+      "id": "78",
       "id_pzszach": "392",
       "nazwisko_imie": "SASKOWSKI Jacek",
       "tytul_kategoria": "K",
@@ -714,7 +705,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "80",
+      "id": "79",
       "id_pzszach": "196",
       "nazwisko_imie": "GAŁAŻEWSKI Tomasz",
       "tytul_kategoria": "FM",
@@ -723,7 +714,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "81",
+      "id": "80",
       "id_pzszach": "168",
       "nazwisko_imie": "BUKOWCZYK Andrzej",
       "tytul_kategoria": "K",
@@ -732,7 +723,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "82",
+      "id": "81",
       "id_pzszach": "100634",
       "nazwisko_imie": "KISZKIEL Oskar",
       "tytul_kategoria": "CM",
@@ -741,7 +732,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "83",
+      "id": "82",
       "id_pzszach": "169",
       "nazwisko_imie": "BURZYNSKI Krzysztof",
       "tytul_kategoria": "K",
@@ -750,7 +741,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "84",
+      "id": "83",
       "id_pzszach": "65569",
       "nazwisko_imie": "ŚMIETAŃSKA Wiktoria",
       "tytul_kategoria": "WIM",
@@ -759,7 +750,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "85",
+      "id": "84",
       "id_pzszach": "84179",
       "nazwisko_imie": "LECHOWSKI Witold",
       "tytul_kategoria": "FM",
@@ -768,7 +759,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "86",
+      "id": "85",
       "id_pzszach": "344",
       "nazwisko_imie": "MONDRZYCKI Bartłomiej",
       "tytul_kategoria": "CM",
@@ -777,7 +768,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "87",
+      "id": "86",
       "id_pzszach": "23928",
       "nazwisko_imie": "NOWAK Kamil",
       "tytul_kategoria": "M",
@@ -786,7 +777,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "88",
+      "id": "87",
       "id_pzszach": "315",
       "nazwisko_imie": "LERCEL Michał",
       "tytul_kategoria": "K",
@@ -795,7 +786,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "89",
+      "id": "88",
       "id_pzszach": "417",
       "nazwisko_imie": "SZUMILAS Piotr",
       "tytul_kategoria": "I++",
@@ -804,7 +795,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "90",
+      "id": "89",
       "id_pzszach": "373",
       "nazwisko_imie": "POPEK Tomasz",
       "tytul_kategoria": "K",
@@ -813,7 +804,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "91",
+      "id": "90",
       "id_pzszach": "580",
       "nazwisko_imie": "KOWALCZYK Paweł",
       "tytul_kategoria": "M",
@@ -822,7 +813,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "92",
+      "id": "91",
       "id_pzszach": "359",
       "nazwisko_imie": "PANKIEWICZ Tomasz",
       "tytul_kategoria": "K",
@@ -831,7 +822,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "93",
+      "id": "92",
       "id_pzszach": "219",
       "nazwisko_imie": "KANTANE Anna",
       "tytul_kategoria": "WIM",
@@ -840,7 +831,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "94",
+      "id": "93",
       "id_pzszach": "264",
       "nazwisko_imie": "KAŁDUS Adam",
       "tytul_kategoria": "I",
@@ -849,7 +840,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "95",
+      "id": "94",
       "id_pzszach": "419",
       "nazwisko_imie": "SZYDLOWSKI Edward",
       "tytul_kategoria": "K",
@@ -858,7 +849,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "96",
+      "id": "95",
       "id_pzszach": "13674",
       "nazwisko_imie": "KULAŚ Szymon",
       "tytul_kategoria": "K",
@@ -867,7 +858,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "97",
+      "id": "96",
       "id_pzszach": "87312",
       "nazwisko_imie": "PERUCKI Maciej",
       "tytul_kategoria": "CM",
@@ -876,7 +867,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "98",
+      "id": "97",
       "id_pzszach": "404",
       "nazwisko_imie": "SKURZYŃSKI Zygmunt",
       "tytul_kategoria": "K",
@@ -885,7 +876,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "99",
+      "id": "98",
       "id_pzszach": "1297",
       "nazwisko_imie": "STECKI Witold",
       "tytul_kategoria": "K",
@@ -894,12 +885,21 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "100",
+      "id": "99",
       "id_pzszach": "110673",
       "nazwisko_imie": "ACHYNOVYCH Oleh",
       "tytul_kategoria": "CM",
       "rank_fide": "2212",
       "klub": "GLKS Goniec Żarów",
+      "wojewodztwo_zwiazek": "DS"
+    },
+    {
+      "id": "100",
+      "id_pzszach": "225",
+      "nazwisko_imie": "JANOCHA Wiesław",
+      "tytul_kategoria": "FM",
+      "rank_fide": "2210",
+      "klub": "MUKS MDK Śródmieście Wrocław",
       "wojewodztwo_zwiazek": "DS"
     }
   ]
