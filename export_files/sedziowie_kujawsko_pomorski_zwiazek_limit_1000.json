@@ -1,6 +1,6 @@
 {
-  "createdAt": "2026-12-27T08:03:20.634Z",
-  "totalRecords": 206,
+  "createdAt": "2026-12-28T09:12:41.199Z",
+  "totalRecords": 208,
   "data": [
     {
       "id": "1",
@@ -1651,6 +1651,15 @@
     },
     {
       "id": "184",
+      "id_pzszach": "71986",
+      "nazwisko_imie": "SZCZESZEK Adam",
+      "klasa_sedziowska": "MłODZIEŻOW",
+      "licencja_sedziowska": "",
+      "data_oplaty_licencji": "",
+      "wojewodztwo_zwiazek": "KP"
+    },
+    {
+      "id": "185",
       "id_pzszach": "94672",
       "nazwisko_imie": "PENDER Mikołaj",
       "klasa_sedziowska": "MłODZIEŻOW",
@@ -1659,7 +1668,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "185",
+      "id": "186",
       "id_pzszach": "108582",
       "nazwisko_imie": "TEREKHOV Bohdan",
       "klasa_sedziowska": "MłODZIEŻOW",
@@ -1668,7 +1677,16 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "186",
+      "id": "187",
+      "id_pzszach": "113222",
+      "nazwisko_imie": "SMYCZ Marcelina",
+      "klasa_sedziowska": "MłODZIEŻOW",
+      "licencja_sedziowska": "",
+      "data_oplaty_licencji": "",
+      "wojewodztwo_zwiazek": "KP"
+    },
+    {
+      "id": "188",
       "id_pzszach": "117979",
       "nazwisko_imie": "WARDĘCKI Szymon",
       "klasa_sedziowska": "MłODZIEŻOW",
@@ -1677,7 +1695,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "187",
+      "id": "189",
       "id_pzszach": "696",
       "nazwisko_imie": "+BUDNIK Kazimierz",
       "klasa_sedziowska": "P",
@@ -1686,7 +1704,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "188",
+      "id": "190",
       "id_pzszach": "701",
       "nazwisko_imie": "BRZEZIŃSKI Mateusz",
       "klasa_sedziowska": "P",
@@ -1695,7 +1713,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "189",
+      "id": "191",
       "id_pzszach": "871",
       "nazwisko_imie": "ŚLIWICKI Damian",
       "klasa_sedziowska": "P",
@@ -1704,7 +1722,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "190",
+      "id": "192",
       "id_pzszach": "887",
       "nazwisko_imie": "AUGUSTOWSKI Janusz",
       "klasa_sedziowska": "P",
@@ -1713,7 +1731,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "191",
+      "id": "193",
       "id_pzszach": "902",
       "nazwisko_imie": "+BOROCH Michał",
       "klasa_sedziowska": "P",
@@ -1722,7 +1740,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "192",
+      "id": "194",
       "id_pzszach": "928",
       "nazwisko_imie": "+DYRKA Hieronim",
       "klasa_sedziowska": "P",
@@ -1731,7 +1749,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "193",
+      "id": "195",
       "id_pzszach": "973",
       "nazwisko_imie": "+JABŁOŃSKI Jerzy",
       "klasa_sedziowska": "P",
@@ -1740,7 +1758,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "194",
+      "id": "196",
       "id_pzszach": "998",
       "nazwisko_imie": "KARPIŃSKI Andrzej",
       "klasa_sedziowska": "P",
@@ -1749,7 +1767,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "195",
+      "id": "197",
       "id_pzszach": "1045",
       "nazwisko_imie": "LEWANDOWSKA Krystyna",
       "klasa_sedziowska": "P",
@@ -1758,7 +1776,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "196",
+      "id": "198",
       "id_pzszach": "1072",
       "nazwisko_imie": "+MICHALSKI Andrzej",
       "klasa_sedziowska": "P",
@@ -1767,7 +1785,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "197",
+      "id": "199",
       "id_pzszach": "1146",
       "nazwisko_imie": "SOMMER Kazimierz",
       "klasa_sedziowska": "P",
@@ -1776,7 +1794,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "198",
+      "id": "200",
       "id_pzszach": "1188",
       "nazwisko_imie": "TURCZYNOWICZ Edward",
       "klasa_sedziowska": "P",
@@ -1785,7 +1803,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "199",
+      "id": "201",
       "id_pzszach": "1201",
       "nazwisko_imie": "WIERZBICKI Sławomir",
       "klasa_sedziowska": "P",
@@ -1794,7 +1812,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "200",
+      "id": "202",
       "id_pzszach": "2464",
       "nazwisko_imie": "JAROSZ Piotr",
       "klasa_sedziowska": "P",
@@ -1803,7 +1821,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "201",
+      "id": "203",
       "id_pzszach": "11711",
       "nazwisko_imie": "CHODOROWSKI Włodzimierz",
       "klasa_sedziowska": "P",
@@ -1812,7 +1830,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "202",
+      "id": "204",
       "id_pzszach": "11823",
       "nazwisko_imie": "DROZDOWSKI Konrad",
       "klasa_sedziowska": "P",
@@ -1821,7 +1839,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "203",
+      "id": "205",
       "id_pzszach": "31100",
       "nazwisko_imie": "WŁOCH Mikołaj",
       "klasa_sedziowska": "P",
@@ -1830,7 +1848,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "204",
+      "id": "206",
       "id_pzszach": "50307",
       "nazwisko_imie": "MATCZYŃSKI Mariusz",
       "klasa_sedziowska": "P",
@@ -1839,7 +1857,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "205",
+      "id": "207",
       "id_pzszach": "64241",
       "nazwisko_imie": "GÓRNY Maria",
       "klasa_sedziowska": "P",
@@ -1848,7 +1866,7 @@
       "wojewodztwo_zwiazek": "KP"
     },
     {
-      "id": "206",
+      "id": "208",
       "id_pzszach": "64296",
       "nazwisko_imie": "GÓRNY Jacek",
       "klasa_sedziowska": "P",
