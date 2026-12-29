@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-28T09:13:29.170Z",
+  "createdAt": "2026-12-29T09:01:08.196Z",
   "totalRecords": 500,
   "data": [
     {
@@ -341,7 +341,7 @@
       "nazwisko_imie": "BIELUSZEWSKI Piotr",
       "tytul_kategoria": "K+",
       "rank_fide": "2073",
-      "klub": "KSz CKTiS Biskupiec",
+      "klub": "",
       "wojewodztwo_zwiazek": "WM"
     },
     {
@@ -863,7 +863,7 @@
       "nazwisko_imie": "PAWLICKA Alicja",
       "tytul_kategoria": "I",
       "rank_fide": "1902",
-      "klub": "KSz CKTiS Biskupiec",
+      "klub": "",
       "wojewodztwo_zwiazek": "WM"
     },
     {
@@ -1266,7 +1266,7 @@
       "id": "141",
       "id_pzszach": "89242",
       "nazwisko_imie": "MIROSŁAW Miłosz",
-      "tytul_kategoria": "II",
+      "tytul_kategoria": "II+",
       "rank_fide": "1804",
       "klub": "KS Czarny Koń Nowe Miasto Lubawskie",
       "wojewodztwo_zwiazek": "WM"
@@ -1511,7 +1511,7 @@
       "nazwisko_imie": "INGIELEWICZ Konrad",
       "tytul_kategoria": "I",
       "rank_fide": "1758",
-      "klub": "KSz CKTiS Biskupiec",
+      "klub": "",
       "wojewodztwo_zwiazek": "WM"
     },
     {
@@ -2301,7 +2301,7 @@
       "id": "256",
       "id_pzszach": "154376",
       "nazwisko_imie": "RUCZYŃSKI Jan",
-      "tytul_kategoria": "III",
+      "tytul_kategoria": "II",
       "rank_fide": "1622",
       "klub": "KS Czarny Koń Nowe Miasto Lubawskie",
       "wojewodztwo_zwiazek": "WM"
