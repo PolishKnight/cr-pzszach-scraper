@@ -1,6 +1,6 @@
 {
-  "createdAt": "2027-01-01T09:10:19.476Z",
-  "totalRecords": 381,
+  "createdAt": "2027-01-02T08:44:06.023Z",
+  "totalRecords": 380,
   "data": [
     {
       "id": "1",
@@ -2767,15 +2767,6 @@
     },
     {
       "id": "308",
-      "id_pzszach": "46250",
-      "nazwisko_imie": "KRZYŻOSIAK Marta",
-      "klasa_sedziowska": "III",
-      "licencja_sedziowska": "",
-      "data_oplaty_licencji": "",
-      "wojewodztwo_zwiazek": "DS"
-    },
-    {
-      "id": "309",
       "id_pzszach": "46561",
       "nazwisko_imie": "MATELA Krzysztof",
       "klasa_sedziowska": "III",
@@ -2784,7 +2775,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "310",
+      "id": "309",
       "id_pzszach": "46568",
       "nazwisko_imie": "MADAJCZAK Piotr",
       "klasa_sedziowska": "III",
@@ -2793,7 +2784,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "311",
+      "id": "310",
       "id_pzszach": "49131",
       "nazwisko_imie": "MAZUREK Bartosz",
       "klasa_sedziowska": "III",
@@ -2802,7 +2793,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "312",
+      "id": "311",
       "id_pzszach": "49954",
       "nazwisko_imie": "SERWIN Krzysztof",
       "klasa_sedziowska": "III",
@@ -2811,7 +2802,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "313",
+      "id": "312",
       "id_pzszach": "50840",
       "nazwisko_imie": "KEJNA Piotr",
       "klasa_sedziowska": "III",
@@ -2820,7 +2811,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "314",
+      "id": "313",
       "id_pzszach": "51312",
       "nazwisko_imie": "WERNER Kacper",
       "klasa_sedziowska": "III",
@@ -2829,7 +2820,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "315",
+      "id": "314",
       "id_pzszach": "53044",
       "nazwisko_imie": "KLISOWSKI Bartosz",
       "klasa_sedziowska": "III",
@@ -2838,7 +2829,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "316",
+      "id": "315",
       "id_pzszach": "53045",
       "nazwisko_imie": "KLISOWSKI Szymon",
       "klasa_sedziowska": "III",
@@ -2847,7 +2838,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "317",
+      "id": "316",
       "id_pzszach": "55241",
       "nazwisko_imie": "SMUKOWSKI Bartosz",
       "klasa_sedziowska": "III",
@@ -2856,7 +2847,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "318",
+      "id": "317",
       "id_pzszach": "56209",
       "nazwisko_imie": "OLSZEWSKA Wiktoria",
       "klasa_sedziowska": "III",
@@ -2865,7 +2856,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "319",
+      "id": "318",
       "id_pzszach": "56601",
       "nazwisko_imie": "MITTELSTAEDT Jakub",
       "klasa_sedziowska": "III",
@@ -2874,7 +2865,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "320",
+      "id": "319",
       "id_pzszach": "56982",
       "nazwisko_imie": "JAROSZ Szymon",
       "klasa_sedziowska": "III",
@@ -2883,7 +2874,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "321",
+      "id": "320",
       "id_pzszach": "58337",
       "nazwisko_imie": "FIEDOREK Kamila",
       "klasa_sedziowska": "III",
@@ -2892,7 +2883,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "322",
+      "id": "321",
       "id_pzszach": "58577",
       "nazwisko_imie": "RYBKA Tatiana",
       "klasa_sedziowska": "III",
@@ -2901,7 +2892,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "323",
+      "id": "322",
       "id_pzszach": "59117",
       "nazwisko_imie": "GRZYB Anna",
       "klasa_sedziowska": "III",
@@ -2910,7 +2901,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "324",
+      "id": "323",
       "id_pzszach": "59127",
       "nazwisko_imie": "JANIKOWSKA Wiktoria",
       "klasa_sedziowska": "III",
@@ -2919,7 +2910,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "325",
+      "id": "324",
       "id_pzszach": "59155",
       "nazwisko_imie": "LAMBRECHT Tomasz",
       "klasa_sedziowska": "III",
@@ -2928,7 +2919,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "326",
+      "id": "325",
       "id_pzszach": "60858",
       "nazwisko_imie": "ŁOCHINA Justyna",
       "klasa_sedziowska": "III",
@@ -2937,7 +2928,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "327",
+      "id": "326",
       "id_pzszach": "61365",
       "nazwisko_imie": "KULCZYCKA Zofia",
       "klasa_sedziowska": "III",
@@ -2946,7 +2937,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "328",
+      "id": "327",
       "id_pzszach": "63493",
       "nazwisko_imie": "PIETRYK Joanna",
       "klasa_sedziowska": "III",
@@ -2955,7 +2946,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "329",
+      "id": "328",
       "id_pzszach": "64101",
       "nazwisko_imie": "GRZEBIENIOWSKI Michał",
       "klasa_sedziowska": "III",
@@ -2964,7 +2955,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "330",
+      "id": "329",
       "id_pzszach": "64205",
       "nazwisko_imie": "MIARECKA Natalia",
       "klasa_sedziowska": "III",
@@ -2973,7 +2964,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "331",
+      "id": "330",
       "id_pzszach": "65348",
       "nazwisko_imie": "WOJTANOWSKI Michał",
       "klasa_sedziowska": "III",
@@ -2982,7 +2973,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "332",
+      "id": "331",
       "id_pzszach": "66398",
       "nazwisko_imie": "MICHALAK Katarzyna",
       "klasa_sedziowska": "III",
@@ -2991,7 +2982,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "333",
+      "id": "332",
       "id_pzszach": "67176",
       "nazwisko_imie": "WILGOSZ Jan",
       "klasa_sedziowska": "III",
@@ -3000,7 +2991,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "334",
+      "id": "333",
       "id_pzszach": "67585",
       "nazwisko_imie": "WILGOSZ Szczepan",
       "klasa_sedziowska": "III",
@@ -3009,7 +3000,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "335",
+      "id": "334",
       "id_pzszach": "68058",
       "nazwisko_imie": "LIS Adrian",
       "klasa_sedziowska": "III",
@@ -3018,7 +3009,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "336",
+      "id": "335",
       "id_pzszach": "68429",
       "nazwisko_imie": "PRĘDKIEWICZ Paulina",
       "klasa_sedziowska": "III",
@@ -3027,7 +3018,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "337",
+      "id": "336",
       "id_pzszach": "69210",
       "nazwisko_imie": "PODGÓRSKI Jakub",
       "klasa_sedziowska": "III",
@@ -3036,7 +3027,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "338",
+      "id": "337",
       "id_pzszach": "70282",
       "nazwisko_imie": "CHYBALSKI Piotr",
       "klasa_sedziowska": "III",
@@ -3045,7 +3036,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "339",
+      "id": "338",
       "id_pzszach": "71081",
       "nazwisko_imie": "TWARDZIAK Jerzy",
       "klasa_sedziowska": "III",
@@ -3054,7 +3045,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "340",
+      "id": "339",
       "id_pzszach": "71371",
       "nazwisko_imie": "CIESZKOWSKI Rafał",
       "klasa_sedziowska": "III",
@@ -3063,7 +3054,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "341",
+      "id": "340",
       "id_pzszach": "71487",
       "nazwisko_imie": "MAKAŁOWSKI Paweł",
       "klasa_sedziowska": "III",
@@ -3072,7 +3063,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "342",
+      "id": "341",
       "id_pzszach": "71668",
       "nazwisko_imie": "SZESZYCKI Andrzej",
       "klasa_sedziowska": "III",
@@ -3081,7 +3072,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "343",
+      "id": "342",
       "id_pzszach": "72985",
       "nazwisko_imie": "CUDYK Łukasz",
       "klasa_sedziowska": "III",
@@ -3090,7 +3081,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "344",
+      "id": "343",
       "id_pzszach": "73165",
       "nazwisko_imie": "ZIOBROWSKA Maja",
       "klasa_sedziowska": "III",
@@ -3099,7 +3090,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "345",
+      "id": "344",
       "id_pzszach": "73209",
       "nazwisko_imie": "WILGOSZ Tomasz",
       "klasa_sedziowska": "III",
@@ -3108,7 +3099,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "346",
+      "id": "345",
       "id_pzszach": "73238",
       "nazwisko_imie": "KLISOWSKI Piotr",
       "klasa_sedziowska": "III",
@@ -3117,7 +3108,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "347",
+      "id": "346",
       "id_pzszach": "75201",
       "nazwisko_imie": "ZAWADA Radosław",
       "klasa_sedziowska": "III",
@@ -3126,7 +3117,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "348",
+      "id": "347",
       "id_pzszach": "77423",
       "nazwisko_imie": "POPCZYŃSKA Maja",
       "klasa_sedziowska": "III",
@@ -3135,7 +3126,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "349",
+      "id": "348",
       "id_pzszach": "77482",
       "nazwisko_imie": "CZAK Dominik",
       "klasa_sedziowska": "III",
@@ -3144,7 +3135,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "350",
+      "id": "349",
       "id_pzszach": "78702",
       "nazwisko_imie": "SUSZCZYŃSKI Dominik",
       "klasa_sedziowska": "III",
@@ -3153,7 +3144,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "351",
+      "id": "350",
       "id_pzszach": "82034",
       "nazwisko_imie": "CHOŁODY Wiktor",
       "klasa_sedziowska": "III",
@@ -3162,7 +3153,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "352",
+      "id": "351",
       "id_pzszach": "82883",
       "nazwisko_imie": "JÓŹWIAK Radosław",
       "klasa_sedziowska": "III",
@@ -3171,7 +3162,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "353",
+      "id": "352",
       "id_pzszach": "90789",
       "nazwisko_imie": "JANIC Paweł",
       "klasa_sedziowska": "III",
@@ -3180,7 +3171,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "354",
+      "id": "353",
       "id_pzszach": "94554",
       "nazwisko_imie": "STANKIEWICZ Szymon",
       "klasa_sedziowska": "III",
@@ -3189,7 +3180,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "355",
+      "id": "354",
       "id_pzszach": "94606",
       "nazwisko_imie": "SZULCZYK Jakub",
       "klasa_sedziowska": "III",
@@ -3198,7 +3189,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "356",
+      "id": "355",
       "id_pzszach": "94831",
       "nazwisko_imie": "KABAROWSKI Tomasz Maciej",
       "klasa_sedziowska": "III",
@@ -3207,7 +3198,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "357",
+      "id": "356",
       "id_pzszach": "95261",
       "nazwisko_imie": "GAJEC Róża",
       "klasa_sedziowska": "III",
@@ -3216,7 +3207,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "358",
+      "id": "357",
       "id_pzszach": "95337",
       "nazwisko_imie": "JAKUBCZYK Mikołaj",
       "klasa_sedziowska": "III",
@@ -3225,7 +3216,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "359",
+      "id": "358",
       "id_pzszach": "98866",
       "nazwisko_imie": "JABŁOŃSKI Jan",
       "klasa_sedziowska": "III",
@@ -3234,7 +3225,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "360",
+      "id": "359",
       "id_pzszach": "100760",
       "nazwisko_imie": "WERLE Tomasz",
       "klasa_sedziowska": "III",
@@ -3243,7 +3234,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "361",
+      "id": "360",
       "id_pzszach": "100953",
       "nazwisko_imie": "WERLE Piotr",
       "klasa_sedziowska": "III",
@@ -3252,7 +3243,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "362",
+      "id": "361",
       "id_pzszach": "104201",
       "nazwisko_imie": "KRAWCZYK Jan",
       "klasa_sedziowska": "III",
@@ -3261,7 +3252,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "363",
+      "id": "362",
       "id_pzszach": "106328",
       "nazwisko_imie": "KUDERA Łukasz",
       "klasa_sedziowska": "III",
@@ -3270,7 +3261,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "364",
+      "id": "363",
       "id_pzszach": "116955",
       "nazwisko_imie": "CIEŚLIK Kacper",
       "klasa_sedziowska": "III",
@@ -3279,7 +3270,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "365",
+      "id": "364",
       "id_pzszach": "119168",
       "nazwisko_imie": "LESZKOWICZ Jan",
       "klasa_sedziowska": "III",
@@ -3288,7 +3279,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "366",
+      "id": "365",
       "id_pzszach": "69151",
       "nazwisko_imie": "CZECZENKO Tymoteusz",
       "klasa_sedziowska": "MłODZIEŻOW",
@@ -3297,7 +3288,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "367",
+      "id": "366",
       "id_pzszach": "89273",
       "nazwisko_imie": "MATYKA Karol",
       "klasa_sedziowska": "MłODZIEŻOW",
@@ -3306,7 +3297,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "368",
+      "id": "367",
       "id_pzszach": "115971",
       "nazwisko_imie": "WOŹNIAK Bartosz",
       "klasa_sedziowska": "MłODZIEŻOW",
@@ -3315,7 +3306,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "369",
+      "id": "368",
       "id_pzszach": "117851",
       "nazwisko_imie": "BOJCZUK Radosław",
       "klasa_sedziowska": "MŁODZIEŻOW",
@@ -3324,7 +3315,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "370",
+      "id": "369",
       "id_pzszach": "166",
       "nazwisko_imie": "BROCZKOWSKI Leszek",
       "klasa_sedziowska": "P",
@@ -3333,7 +3324,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "371",
+      "id": "370",
       "id_pzszach": "223",
       "nazwisko_imie": "+JAGIEŁA Piotr",
       "klasa_sedziowska": "P",
@@ -3342,7 +3333,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "372",
+      "id": "371",
       "id_pzszach": "225",
       "nazwisko_imie": "JANOCHA Wiesław",
       "klasa_sedziowska": "P",
@@ -3351,7 +3342,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "373",
+      "id": "372",
       "id_pzszach": "227",
       "nazwisko_imie": "JANUSZEWSKI Tomasz",
       "klasa_sedziowska": "P",
@@ -3360,7 +3351,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "374",
+      "id": "373",
       "id_pzszach": "277",
       "nazwisko_imie": "KOPEĆ Mariusz",
       "klasa_sedziowska": "P",
@@ -3369,7 +3360,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "375",
+      "id": "374",
       "id_pzszach": "385",
       "nazwisko_imie": "+RUDAK Władysław",
       "klasa_sedziowska": "P",
@@ -3378,7 +3369,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "376",
+      "id": "375",
       "id_pzszach": "630",
       "nazwisko_imie": "GROMEK Marek",
       "klasa_sedziowska": "P",
@@ -3387,7 +3378,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "377",
+      "id": "376",
       "id_pzszach": "635",
       "nazwisko_imie": "JANICKI Jacek",
       "klasa_sedziowska": "P",
@@ -3396,7 +3387,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "378",
+      "id": "377",
       "id_pzszach": "642",
       "nazwisko_imie": "+KLUKIEWICZ Krzysztof",
       "klasa_sedziowska": "P",
@@ -3405,7 +3396,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "379",
+      "id": "378",
       "id_pzszach": "688",
       "nazwisko_imie": "SZYMASZEK Lucjan",
       "klasa_sedziowska": "P",
@@ -3414,7 +3405,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "380",
+      "id": "379",
       "id_pzszach": "695",
       "nazwisko_imie": "ZDZIARSKA-ZARĘBA Lidia",
       "klasa_sedziowska": "P",
@@ -3423,7 +3414,7 @@
       "wojewodztwo_zwiazek": "DS"
     },
     {
-      "id": "381",
+      "id": "380",
       "id_pzszach": "12788",
       "nazwisko_imie": "ADAMEK Artur",
       "klasa_sedziowska": "P",
